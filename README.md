@@ -232,6 +232,18 @@ npm run render:queue -- nature heat                        # préparation unique
 - La file `render:queue` ne connaît que `src/videos/catalog.json` ; les épisodes Marc, hologramme et bombe gardent
   leur `npm run render:<slug>` ou `npm run rendu`. Elle ne remplace un livrable qu'avec `--overwrite`.
 
+**Où atterrissent les fichiers** (`out/`, non versionné) — une règle : **un dossier par vidéo**, au nom du slug.
+
+| Dossier | Contenu |
+| --- | --- |
+| `out/<slug>/` | MP4 de la vidéo (épisodes et bases du catalogue), images de contrôle, versions précédentes |
+| `out/publication/<slug>/` | dossier prêt à publier (MP4, couverture, `publication.txt`) |
+| `out/stills/<Composition>/` | planches de `npm run stills` |
+| `out/brouillon/`, `out/rendu/` | sorties de `npm run rendu` |
+| `out/2.01/`, `out/benchmark/`, `out/compare-stills/`, `out/queue-reports/`, `out/audio-levels/`, `out/sfx/` | sorties des outils du même nom ; `out/editorial-report.md` |
+| `out/bibliotheque/` | rendus et vérifications des assets, personnages et ville (`render:assets`, `still:city`…) |
+| `out/archives/` | anciennes mesures et essais techniques, à consulter seulement |
+
 ## 9. Améliorer la rétention
 
 Skill [`montage-retention`](.claude/skills/montage-retention/SKILL.md). Pilote : `MarcGeantCourt`

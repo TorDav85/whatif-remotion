@@ -85,7 +85,7 @@ function copyVideo(item) {
   if (catalog.some((entry) => entry.id === id)) throw new Error(`Composition déjà existante : ${id}`);
   const next = {...item, slug: newSlug, id, title: title.join(' ') || newSlug,
     config: `src/videos/${newSlug}/${path.basename(item.config)}`,
-    entry: `src/videos/${newSlug}/${path.basename(item.entry)}`, output: `out/${newSlug}.mp4`};
+    entry: `src/videos/${newSlug}/${path.basename(item.entry)}`, output: `out/${newSlug}/${newSlug}.mp4`};
   // Same folder depth preserves imports to core/shared/assets and sibling videos.
   fs.cpSync(source, destination, {recursive: true, errorOnExist: true, force: false,
     filter: (file) => {if (fs.lstatSync(file).isSymbolicLink()) throw new Error('Lien symbolique dans la base.'); return true;}});

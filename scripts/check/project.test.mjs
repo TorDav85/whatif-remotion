@@ -33,7 +33,7 @@ test('copy a real base, compile it, keep original audio paths, reject collisions
     const catalog = path.join(fixture, 'src/videos/catalog.json');
     const entries = JSON.parse(fs.readFileSync(catalog, 'utf8'));
     assert.equal(entries.at(-1).id, 'VideoCopieTest');
-    assert.equal(entries.at(-1).output, 'out/copie-test.mp4');
+    assert.equal(entries.at(-1).output, 'out/copie-test/copie-test.mp4');
     const compile = spawnSync(process.execPath, [path.join(root, 'node_modules/typescript/bin/tsc'), '--project', path.join(fixture, 'tsconfig.json')], {encoding: 'utf8'});
     assert.equal(compile.status, 0, compile.stdout + compile.stderr);
     const savedCatalog = hash(catalog);
