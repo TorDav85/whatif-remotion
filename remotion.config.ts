@@ -1,7 +1,9 @@
 import {Config} from '@remotion/cli/config';
 
-// WebGL en rendu headless : "angle" marche sur la plupart des machines.
-// Si le rendu est noir ou plante, essaie "swangle" (CPU) ou "egl" (serveur GPU).
+// Optimisations pour GTX 1660 Ti (6GB VRAM)
 Config.setChromiumOpenGlRenderer((process.env.REMOTION_GL as 'angle' | 'swangle' | 'egl' | undefined) ?? 'angle');
-Config.setVideoImageFormat('jpeg');
+Config.setVideoImageFormat('jpeg'); // Moins de RAM que PNG
 Config.setOverwriteOutput(true);
+Config.setConcurrency(2); // 2 threads max pour éviter OOM sur 1660 Ti
+Config.setTimeout(120000); // 2min timeout
+Config.setPixelFormat('yuv420p'); // Compatible tous lecteurs
