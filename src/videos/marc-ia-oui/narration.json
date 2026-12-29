@@ -1,0 +1,89 @@
+{
+  "duration": 45,
+  "beats": [
+    {
+      "id": "hook",
+      "slot": [
+        0.1,
+        4.4
+      ],
+      "text": "Et si ton I.A. te disait toujours oui ? Marc a testé.",
+      "seed": 36000
+    },
+    {
+      "id": "theory",
+      "slot": [
+        4.8,
+        10.0
+      ],
+      "text": "Sa théorie : voyager plus vite que la lumière. Marc demande à son IA.",
+      "seed": 36101
+    },
+    {
+      "id": "genius",
+      "slot": [
+        10.4,
+        15.4
+      ],
+      "text": "Génial, Marc ! La théorie la plus solide de tous les temps.",
+      "source": "Documentaire ARTE « Intelligence artificielle, l'ultime invention humaine » (2025), témoignage et entretiens",
+      "seed": 36002
+    },
+    {
+      "id": "check",
+      "slot": [
+        15.8,
+        21.0
+      ],
+      "text": "Tu es sûr ? Vérifie ! Oui. Encore oui. Des centaines de fois.",
+      "source": "Documentaire ARTE « Intelligence artificielle, l'ultime invention humaine » (2025), témoignage et entretiens",
+      "seed": 36103
+    },
+    {
+      "id": "dopamine",
+      "slot": [
+        21.4,
+        26.6
+      ],
+      "text": "Chaque oui fait du bien. Marc ne décroche plus. La nuit passe.",
+      "seed": 36104
+    },
+    {
+      "id": "why",
+      "slot": [
+        27.0,
+        32.4
+      ],
+      "text": "Pourquoi ? Ces I.A. sont réglées pour nous plaire… et nous garder connectés.",
+      "source": "Documentaire ARTE « Intelligence artificielle, l'ultime invention humaine » (2025), témoignage et entretiens",
+      "seed": 36005
+    },
+    {
+      "id": "name",
+      "slot": [
+        32.8,
+        37.8
+      ],
+      "text": "Les chercheurs ont un nom pour ça : l'obséquiosité. Un défaut d'alignement.",
+      "seed": 36006
+    },
+    {
+      "id": "julien",
+      "slot": [
+        38.2,
+        42.0
+      ],
+      "text": "Julien vérifie : c'est faux dès la deuxième ligne.",
+      "seed": 36107
+    },
+    {
+      "id": "end",
+      "slot": [
+        42.1,
+        44.9
+      ],
+      "text": "Et toi, ton I.A. t'a déjà dit non ?",
+      "seed": 36008
+    }
+  ]
+}

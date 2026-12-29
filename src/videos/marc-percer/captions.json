@@ -1,0 +1,1438 @@
+{
+ "source": "voice.json",
+ "method": "faster-whisper-small-word-timestamps",
+ "maxWords": 5,
+ "maxChars": 26,
+ "segments": [
+  {
+   "start": 0.2,
+   "end": 1.46,
+   "text": "Marc poste une vidéo par",
+   "beat": "hook"
+  },
+  {
+   "start": 1.46,
+   "end": 2.28,
+   "text": "jour depuis un an.",
+   "beat": "hook"
+  },
+  {
+   "start": 2.54,
+   "end": 4.16,
+   "text": "Toujours douze vues.",
+   "beat": "hook"
+  },
+  {
+   "start": 5.0,
+   "end": 6.26,
+   "text": "Il accuse l'algorithme,",
+   "beat": "blame"
+  },
+  {
+   "start": 6.26,
+   "end": 7.8,
+   "text": "l'heure de publication,",
+   "beat": "blame"
+  },
+  {
+   "start": 7.8,
+   "end": 9.48,
+   "text": "et même la couleur de",
+   "beat": "blame"
+  },
+  {
+   "start": 9.48,
+   "end": 10.0,
+   "text": "son tee-shirt.",
+   "beat": "blame"
+  },
+  {
+   "start": 10.6,
+   "end": 11.42,
+   "text": "Regarde comment commence",
+   "beat": "open"
+  },
+  {
+   "start": 11.42,
+   "end": 12.44,
+   "text": "sa vidéo :",
+   "beat": "open"
+  },
+  {
+   "start": 12.44,
+   "end": 13.38,
+   "text": "salut tout le monde,",
+   "beat": "open"
+  },
+  {
+   "start": 14.06,
+   "end": 14.98,
+   "text": "alors aujourd'hui...",
+   "beat": "open"
+  },
+  {
+   "start": 15.4,
+   "end": 15.82,
+   "text": "Trop tard.",
+   "beat": "swipe"
+  },
+  {
+   "start": 16.42,
+   "end": 17.14,
+   "text": "Sur un fil,",
+   "beat": "swipe"
+  },
+  {
+   "start": 17.76,
+   "end": 18.66,
+   "text": "on décide en quelques",
+   "beat": "swipe"
+  },
+  {
+   "start": 18.66,
+   "end": 19.82,
+   "text": "secondes si on reste,",
+   "beat": "swipe"
+  },
+  {
+   "start": 19.82,
+   "end": 21.38,
+   "text": "ou si on fait défiler.",
+   "beat": "swipe"
+  },
+  {
+   "start": 21.8,
+   "end": 22.24,
+   "text": "Et c'est ce que la",
+   "beat": "signal"
+  },
+  {
+   "start": 22.24,
+   "end": 23.453,
+   "text": "plateforme observe :",
+   "beat": "signal"
+  },
+  {
+   "start": 23.453,
+   "end": 24.94,
+   "text": "est-ce qu'on reste ?",
+   "beat": "signal"
+  },
+  {
+   "start": 24.94,
+   "end": 25.78,
+   "text": "Est-ce qu'on regarde",
+   "beat": "signal"
+  },
+  {
+   "start": 25.78,
+   "end": 26.98,
+   "text": "jusqu'au bout ?",
+   "beat": "signal"
+  },
+  {
+   "start": 27.6,
+   "end": 28.62,
+   "text": "Alors Marc a une idée",
+   "beat": "buy"
+  },
+  {
+   "start": 28.62,
+   "end": 29.22,
+   "text": ":",
+   "beat": "buy"
+  },
+  {
+   "start": 29.22,
+   "end": 30.2,
+   "text": "il achète dix mille",
+   "beat": "buy"
+  },
+  {
+   "start": 30.2,
+   "end": 30.6,
+   "text": "abonnés.",
+   "beat": "buy"
+  },
+  {
+   "start": 31.2,
+   "end": 32.2,
+   "text": "Résultat :",
+   "beat": "nothing"
+  },
+  {
+   "start": 32.2,
+   "end": 32.62,
+   "text": "rien.",
+   "beat": "nothing"
+  },
+  {
+   "start": 32.62,
+   "end": 34.54,
+   "text": "TikTok l'écrit noir sur",
+   "beat": "nothing"
+  },
+  {
+   "start": 34.54,
+   "end": 35.3,
+   "text": "blanc :",
+   "beat": "nothing"
+  },
+  {
+   "start": 35.3,
+   "end": 36.66,
+   "text": "le nombre d'abonnés n'est",
+   "beat": "nothing"
+  },
+  {
+   "start": 36.66,
+   "end": 37.36,
+   "text": "pas un critère direct.",
+   "beat": "nothing"
+  },
+  {
+   "start": 38.0,
+   "end": 38.98,
+   "text": "Pire :",
+   "beat": "fake"
+  },
+  {
+   "start": 38.98,
+   "end": 40.46,
+   "text": "ces faux comptes ne",
+   "beat": "fake"
+  },
+  {
+   "start": 40.46,
+   "end": 41.28,
+   "text": "regardent jamais ses",
+   "beat": "fake"
+  },
+  {
+   "start": 41.28,
+   "end": 41.58,
+   "text": "vidéos.",
+   "beat": "fake"
+  },
+  {
+   "start": 42.12,
+   "end": 43.04,
+   "text": "Et c'est interdit par le",
+   "beat": "fake"
+  },
+  {
+   "start": 43.04,
+   "end": 43.38,
+   "text": "règlement.",
+   "beat": "fake"
+  },
+  {
+   "start": 43.8,
+   "end": 44.88,
+   "text": "Julien regarde sa vidéo",
+   "beat": "julien"
+  },
+  {
+   "start": 44.88,
+   "end": 45.62,
+   "text": "trois secondes,",
+   "beat": "julien"
+  },
+  {
+   "start": 45.66,
+   "end": 45.76,
+   "text": "puis",
+   "beat": "julien"
+  },
+  {
+   "start": 46.4,
+   "end": 47.54,
+   "text": "lui dit :",
+   "beat": "julien"
+  },
+  {
+   "start": 47.54,
+   "end": 48.34,
+   "text": "commence par la fin.",
+   "beat": "julien"
+  },
+  {
+   "start": 48.8,
+   "end": 49.7,
+   "text": "Marc refait sa vidéo.",
+   "beat": "redo"
+  },
+  {
+   "start": 50.36,
+   "end": 51.9,
+   "text": "Première seconde :",
+   "beat": "redo"
+  },
+  {
+   "start": 51.9,
+   "end": 53.72,
+   "text": "les dominos tombent.",
+   "beat": "redo"
+  },
+  {
+   "start": 53.74,
+   "end": 54.46,
+   "text": "Il explique après.",
+   "beat": "redo"
+  },
+  {
+   "start": 56.0,
+   "end": 57.16,
+   "text": "Les gens restent.",
+   "beat": "climb"
+  },
+  {
+   "start": 57.28,
+   "end": 59.22,
+   "text": "La plateforme la montre à",
+   "beat": "climb"
+  },
+  {
+   "start": 59.22,
+   "end": 60.06,
+   "text": "d'autres.",
+   "beat": "climb"
+  },
+  {
+   "start": 60.06,
+   "end": 61.3,
+   "text": "Puis à d'autres encore.",
+   "beat": "climb"
+  },
+  {
+   "start": 62.0,
+   "end": 62.36,
+   "text": "Le problème,",
+   "beat": "punch"
+  },
+  {
+   "start": 62.78,
+   "end": 63.84,
+   "text": "ce n'était pas",
+   "beat": "punch"
+  },
+  {
+   "start": 63.84,
+   "end": 64.46,
+   "text": "l'algorithme.",
+   "beat": "punch"
+  },
+  {
+   "start": 64.46,
+   "end": 65.96,
+   "text": "C'était ses trois",
+   "beat": "punch"
+  },
+  {
+   "start": 65.96,
+   "end": 66.8,
+   "text": "premières secondes.",
+   "beat": "punch"
+  },
+  {
+   "start": 67.6,
+   "end": 67.9,
+   "text": "Et toi,",
+   "beat": "cta"
+  },
+  {
+   "start": 68.76,
+   "end": 69.56,
+   "text": "au bout de combien de",
+   "beat": "cta"
+  },
+  {
+   "start": 69.56,
+   "end": 70.74,
+   "text": "secondes tu fais défiler ?",
+   "beat": "cta"
+  }
+ ],
+ "words": [
+  {
+   "beat": "hook",
+   "text": "Marc",
+   "start": 0.2,
+   "end": 0.38
+  },
+  {
+   "beat": "hook",
+   "text": "poste",
+   "start": 0.38,
+   "end": 0.88
+  },
+  {
+   "beat": "hook",
+   "text": "une",
+   "start": 0.88,
+   "end": 0.98
+  },
+  {
+   "beat": "hook",
+   "text": "vidéo",
+   "start": 0.98,
+   "end": 1.28
+  },
+  {
+   "beat": "hook",
+   "text": "par",
+   "start": 1.28,
+   "end": 1.46
+  },
+  {
+   "beat": "hook",
+   "text": "jour",
+   "start": 1.46,
+   "end": 1.66
+  },
+  {
+   "beat": "hook",
+   "text": "depuis",
+   "start": 1.66,
+   "end": 1.9
+  },
+  {
+   "beat": "hook",
+   "text": "un",
+   "start": 1.9,
+   "end": 2.12
+  },
+  {
+   "beat": "hook",
+   "text": "an.",
+   "start": 2.12,
+   "end": 2.28
+  },
+  {
+   "beat": "hook",
+   "text": "Toujours",
+   "start": 2.54,
+   "end": 3.28
+  },
+  {
+   "beat": "hook",
+   "text": "douze",
+   "start": 3.28,
+   "end": 3.68
+  },
+  {
+   "beat": "hook",
+   "text": "vues.",
+   "start": 3.68,
+   "end": 4.16
+  },
+  {
+   "beat": "blame",
+   "text": "Il",
+   "start": 5.0,
+   "end": 5.06
+  },
+  {
+   "beat": "blame",
+   "text": "accuse",
+   "start": 5.06,
+   "end": 5.36
+  },
+  {
+   "beat": "blame",
+   "text": "l'algorithme,",
+   "start": 5.36,
+   "end": 6.26
+  },
+  {
+   "beat": "blame",
+   "text": "l'heure",
+   "start": 6.26,
+   "end": 7.16
+  },
+  {
+   "beat": "blame",
+   "text": "de",
+   "start": 7.16,
+   "end": 7.28
+  },
+  {
+   "beat": "blame",
+   "text": "publication,",
+   "start": 7.28,
+   "end": 7.8
+  },
+  {
+   "beat": "blame",
+   "text": "et",
+   "start": 7.8,
+   "end": 8.78
+  },
+  {
+   "beat": "blame",
+   "text": "même",
+   "start": 8.78,
+   "end": 8.94
+  },
+  {
+   "beat": "blame",
+   "text": "la",
+   "start": 8.94,
+   "end": 9.08
+  },
+  {
+   "beat": "blame",
+   "text": "couleur",
+   "start": 9.08,
+   "end": 9.28
+  },
+  {
+   "beat": "blame",
+   "text": "de",
+   "start": 9.28,
+   "end": 9.48
+  },
+  {
+   "beat": "blame",
+   "text": "son",
+   "start": 9.48,
+   "end": 9.62
+  },
+  {
+   "beat": "blame",
+   "text": "tee-shirt.",
+   "start": 9.62,
+   "end": 10.0
+  },
+  {
+   "beat": "open",
+   "text": "Regarde",
+   "start": 10.6,
+   "end": 10.88
+  },
+  {
+   "beat": "open",
+   "text": "comment",
+   "start": 10.88,
+   "end": 11.08
+  },
+  {
+   "beat": "open",
+   "text": "commence",
+   "start": 11.08,
+   "end": 11.42
+  },
+  {
+   "beat": "open",
+   "text": "sa",
+   "start": 11.42,
+   "end": 11.6
+  },
+  {
+   "beat": "open",
+   "text": "vidéo",
+   "start": 11.6,
+   "end": 11.94
+  },
+  {
+   "beat": "open",
+   "text": ":",
+   "start": 11.94,
+   "end": 12.44
+  },
+  {
+   "beat": "open",
+   "text": "salut",
+   "start": 12.44,
+   "end": 12.88
+  },
+  {
+   "beat": "open",
+   "text": "tout",
+   "start": 12.88,
+   "end": 13.06
+  },
+  {
+   "beat": "open",
+   "text": "le",
+   "start": 13.06,
+   "end": 13.16
+  },
+  {
+   "beat": "open",
+   "text": "monde,",
+   "start": 13.16,
+   "end": 13.38
+  },
+  {
+   "beat": "open",
+   "text": "alors",
+   "start": 14.06,
+   "end": 14.28
+  },
+  {
+   "beat": "open",
+   "text": "aujourd'hui...",
+   "start": 14.28,
+   "end": 14.98
+  },
+  {
+   "beat": "swipe",
+   "text": "Trop",
+   "start": 15.4,
+   "end": 15.54
+  },
+  {
+   "beat": "swipe",
+   "text": "tard.",
+   "start": 15.54,
+   "end": 15.82
+  },
+  {
+   "beat": "swipe",
+   "text": "Sur",
+   "start": 16.42,
+   "end": 16.7
+  },
+  {
+   "beat": "swipe",
+   "text": "un",
+   "start": 16.7,
+   "end": 16.88
+  },
+  {
+   "beat": "swipe",
+   "text": "fil,",
+   "start": 16.88,
+   "end": 17.14
+  },
+  {
+   "beat": "swipe",
+   "text": "on",
+   "start": 17.76,
+   "end": 18.0
+  },
+  {
+   "beat": "swipe",
+   "text": "décide",
+   "start": 18.0,
+   "end": 18.42
+  },
+  {
+   "beat": "swipe",
+   "text": "en",
+   "start": 18.42,
+   "end": 18.52
+  },
+  {
+   "beat": "swipe",
+   "text": "quelques",
+   "start": 18.52,
+   "end": 18.66
+  },
+  {
+   "beat": "swipe",
+   "text": "secondes",
+   "start": 18.66,
+   "end": 19.26
+  },
+  {
+   "beat": "swipe",
+   "text": "si",
+   "start": 19.26,
+   "end": 19.4
+  },
+  {
+   "beat": "swipe",
+   "text": "on",
+   "start": 19.4,
+   "end": 19.52
+  },
+  {
+   "beat": "swipe",
+   "text": "reste,",
+   "start": 19.52,
+   "end": 19.82
+  },
+  {
+   "beat": "swipe",
+   "text": "ou",
+   "start": 19.82,
+   "end": 20.6
+  },
+  {
+   "beat": "swipe",
+   "text": "si",
+   "start": 20.6,
+   "end": 20.72
+  },
+  {
+   "beat": "swipe",
+   "text": "on",
+   "start": 20.72,
+   "end": 20.84
+  },
+  {
+   "beat": "swipe",
+   "text": "fait",
+   "start": 20.84,
+   "end": 21.0
+  },
+  {
+   "beat": "swipe",
+   "text": "défiler.",
+   "start": 21.0,
+   "end": 21.38
+  },
+  {
+   "beat": "signal",
+   "text": "Et",
+   "start": 21.8,
+   "end": 21.88
+  },
+  {
+   "beat": "signal",
+   "text": "c'est",
+   "start": 21.88,
+   "end": 22.04
+  },
+  {
+   "beat": "signal",
+   "text": "ce",
+   "start": 22.04,
+   "end": 22.08
+  },
+  {
+   "beat": "signal",
+   "text": "que",
+   "start": 22.08,
+   "end": 22.16
+  },
+  {
+   "beat": "signal",
+   "text": "la",
+   "start": 22.16,
+   "end": 22.24
+  },
+  {
+   "beat": "signal",
+   "text": "plateforme",
+   "start": 22.24,
+   "end": 22.64
+  },
+  {
+   "beat": "signal",
+   "text": "observe",
+   "start": 22.64,
+   "end": 23.12
+  },
+  {
+   "beat": "signal",
+   "text": ":",
+   "start": 23.12,
+   "end": 23.453
+  },
+  {
+   "beat": "signal",
+   "text": "est-ce",
+   "start": 23.453,
+   "end": 23.787
+  },
+  {
+   "beat": "signal",
+   "text": "qu'on",
+   "start": 23.787,
+   "end": 24.12
+  },
+  {
+   "beat": "signal",
+   "text": "reste",
+   "start": 24.12,
+   "end": 24.36
+  },
+  {
+   "beat": "signal",
+   "text": "?",
+   "start": 24.36,
+   "end": 24.94
+  },
+  {
+   "beat": "signal",
+   "text": "Est-ce",
+   "start": 24.94,
+   "end": 25.17
+  },
+  {
+   "beat": "signal",
+   "text": "qu'on",
+   "start": 25.17,
+   "end": 25.4
+  },
+  {
+   "beat": "signal",
+   "text": "regarde",
+   "start": 25.4,
+   "end": 25.78
+  },
+  {
+   "beat": "signal",
+   "text": "jusqu'au",
+   "start": 25.78,
+   "end": 26.34
+  },
+  {
+   "beat": "signal",
+   "text": "bout",
+   "start": 26.34,
+   "end": 26.48
+  },
+  {
+   "beat": "signal",
+   "text": "?",
+   "start": 26.48,
+   "end": 26.98
+  },
+  {
+   "beat": "buy",
+   "text": "Alors",
+   "start": 27.6,
+   "end": 27.78
+  },
+  {
+   "beat": "buy",
+   "text": "Marc",
+   "start": 27.78,
+   "end": 28.12
+  },
+  {
+   "beat": "buy",
+   "text": "a",
+   "start": 28.12,
+   "end": 28.26
+  },
+  {
+   "beat": "buy",
+   "text": "une",
+   "start": 28.26,
+   "end": 28.4
+  },
+  {
+   "beat": "buy",
+   "text": "idée",
+   "start": 28.4,
+   "end": 28.62
+  },
+  {
+   "beat": "buy",
+   "text": ":",
+   "start": 28.62,
+   "end": 29.22
+  },
+  {
+   "beat": "buy",
+   "text": "il",
+   "start": 29.22,
+   "end": 29.44
+  },
+  {
+   "beat": "buy",
+   "text": "achète",
+   "start": 29.44,
+   "end": 29.84
+  },
+  {
+   "beat": "buy",
+   "text": "dix",
+   "start": 29.84,
+   "end": 30.02
+  },
+  {
+   "beat": "buy",
+   "text": "mille",
+   "start": 30.02,
+   "end": 30.2
+  },
+  {
+   "beat": "buy",
+   "text": "abonnés.",
+   "start": 30.2,
+   "end": 30.6
+  },
+  {
+   "beat": "nothing",
+   "text": "Résultat",
+   "start": 31.2,
+   "end": 31.66
+  },
+  {
+   "beat": "nothing",
+   "text": ":",
+   "start": 31.66,
+   "end": 32.2
+  },
+  {
+   "beat": "nothing",
+   "text": "rien.",
+   "start": 32.2,
+   "end": 32.62
+  },
+  {
+   "beat": "nothing",
+   "text": "TikTok",
+   "start": 32.62,
+   "end": 33.4
+  },
+  {
+   "beat": "nothing",
+   "text": "l'écrit",
+   "start": 33.4,
+   "end": 34.18
+  },
+  {
+   "beat": "nothing",
+   "text": "noir",
+   "start": 34.18,
+   "end": 34.34
+  },
+  {
+   "beat": "nothing",
+   "text": "sur",
+   "start": 34.34,
+   "end": 34.54
+  },
+  {
+   "beat": "nothing",
+   "text": "blanc",
+   "start": 34.54,
+   "end": 34.74
+  },
+  {
+   "beat": "nothing",
+   "text": ":",
+   "start": 34.74,
+   "end": 35.3
+  },
+  {
+   "beat": "nothing",
+   "text": "le",
+   "start": 35.3,
+   "end": 35.5
+  },
+  {
+   "beat": "nothing",
+   "text": "nombre",
+   "start": 35.5,
+   "end": 35.72
+  },
+  {
+   "beat": "nothing",
+   "text": "d'abonnés",
+   "start": 35.72,
+   "end": 36.19
+  },
+  {
+   "beat": "nothing",
+   "text": "n'est",
+   "start": 36.19,
+   "end": 36.66
+  },
+  {
+   "beat": "nothing",
+   "text": "pas",
+   "start": 36.66,
+   "end": 36.78
+  },
+  {
+   "beat": "nothing",
+   "text": "un",
+   "start": 36.78,
+   "end": 36.92
+  },
+  {
+   "beat": "nothing",
+   "text": "critère",
+   "start": 36.92,
+   "end": 37.2
+  },
+  {
+   "beat": "nothing",
+   "text": "direct.",
+   "start": 37.2,
+   "end": 37.36
+  },
+  {
+   "beat": "fake",
+   "text": "Pire",
+   "start": 38.0,
+   "end": 38.36
+  },
+  {
+   "beat": "fake",
+   "text": ":",
+   "start": 38.36,
+   "end": 38.98
+  },
+  {
+   "beat": "fake",
+   "text": "ces",
+   "start": 38.98,
+   "end": 39.18
+  },
+  {
+   "beat": "fake",
+   "text": "faux",
+   "start": 39.18,
+   "end": 39.36
+  },
+  {
+   "beat": "fake",
+   "text": "comptes",
+   "start": 39.36,
+   "end": 40.36
+  },
+  {
+   "beat": "fake",
+   "text": "ne",
+   "start": 40.36,
+   "end": 40.46
+  },
+  {
+   "beat": "fake",
+   "text": "regardent",
+   "start": 40.46,
+   "end": 40.86
+  },
+  {
+   "beat": "fake",
+   "text": "jamais",
+   "start": 40.86,
+   "end": 41.04
+  },
+  {
+   "beat": "fake",
+   "text": "ses",
+   "start": 41.04,
+   "end": 41.28
+  },
+  {
+   "beat": "fake",
+   "text": "vidéos.",
+   "start": 41.28,
+   "end": 41.58
+  },
+  {
+   "beat": "fake",
+   "text": "Et",
+   "start": 42.12,
+   "end": 42.3
+  },
+  {
+   "beat": "fake",
+   "text": "c'est",
+   "start": 42.3,
+   "end": 42.44
+  },
+  {
+   "beat": "fake",
+   "text": "interdit",
+   "start": 42.44,
+   "end": 42.82
+  },
+  {
+   "beat": "fake",
+   "text": "par",
+   "start": 42.82,
+   "end": 42.96
+  },
+  {
+   "beat": "fake",
+   "text": "le",
+   "start": 42.96,
+   "end": 43.04
+  },
+  {
+   "beat": "fake",
+   "text": "règlement.",
+   "start": 43.04,
+   "end": 43.38
+  },
+  {
+   "beat": "julien",
+   "text": "Julien",
+   "start": 43.8,
+   "end": 44.14
+  },
+  {
+   "beat": "julien",
+   "text": "regarde",
+   "start": 44.14,
+   "end": 44.38
+  },
+  {
+   "beat": "julien",
+   "text": "sa",
+   "start": 44.38,
+   "end": 44.64
+  },
+  {
+   "beat": "julien",
+   "text": "vidéo",
+   "start": 44.64,
+   "end": 44.88
+  },
+  {
+   "beat": "julien",
+   "text": "trois",
+   "start": 44.88,
+   "end": 45.14
+  },
+  {
+   "beat": "julien",
+   "text": "secondes,",
+   "start": 45.14,
+   "end": 45.62
+  },
+  {
+   "beat": "julien",
+   "text": "puis",
+   "start": 45.66,
+   "end": 45.76
+  },
+  {
+   "beat": "julien",
+   "text": "lui",
+   "start": 46.4,
+   "end": 46.72
+  },
+  {
+   "beat": "julien",
+   "text": "dit",
+   "start": 46.72,
+   "end": 46.9
+  },
+  {
+   "beat": "julien",
+   "text": ":",
+   "start": 46.9,
+   "end": 47.54
+  },
+  {
+   "beat": "julien",
+   "text": "commence",
+   "start": 47.54,
+   "end": 47.88
+  },
+  {
+   "beat": "julien",
+   "text": "par",
+   "start": 47.88,
+   "end": 48.16
+  },
+  {
+   "beat": "julien",
+   "text": "la",
+   "start": 48.16,
+   "end": 48.3
+  },
+  {
+   "beat": "julien",
+   "text": "fin.",
+   "start": 48.3,
+   "end": 48.34
+  },
+  {
+   "beat": "redo",
+   "text": "Marc",
+   "start": 48.8,
+   "end": 48.98
+  },
+  {
+   "beat": "redo",
+   "text": "refait",
+   "start": 48.98,
+   "end": 49.3
+  },
+  {
+   "beat": "redo",
+   "text": "sa",
+   "start": 49.3,
+   "end": 49.4
+  },
+  {
+   "beat": "redo",
+   "text": "vidéo.",
+   "start": 49.4,
+   "end": 49.7
+  },
+  {
+   "beat": "redo",
+   "text": "Première",
+   "start": 50.36,
+   "end": 50.7
+  },
+  {
+   "beat": "redo",
+   "text": "seconde",
+   "start": 50.7,
+   "end": 51.82
+  },
+  {
+   "beat": "redo",
+   "text": ":",
+   "start": 51.82,
+   "end": 51.9
+  },
+  {
+   "beat": "redo",
+   "text": "les",
+   "start": 51.9,
+   "end": 52.14
+  },
+  {
+   "beat": "redo",
+   "text": "dominos",
+   "start": 52.14,
+   "end": 52.56
+  },
+  {
+   "beat": "redo",
+   "text": "tombent.",
+   "start": 52.56,
+   "end": 53.72
+  },
+  {
+   "beat": "redo",
+   "text": "Il",
+   "start": 53.74,
+   "end": 53.88
+  },
+  {
+   "beat": "redo",
+   "text": "explique",
+   "start": 53.88,
+   "end": 54.26
+  },
+  {
+   "beat": "redo",
+   "text": "après.",
+   "start": 54.26,
+   "end": 54.46
+  },
+  {
+   "beat": "climb",
+   "text": "Les",
+   "start": 56.0,
+   "end": 56.08
+  },
+  {
+   "beat": "climb",
+   "text": "gens",
+   "start": 56.08,
+   "end": 56.2
+  },
+  {
+   "beat": "climb",
+   "text": "restent.",
+   "start": 56.2,
+   "end": 57.16
+  },
+  {
+   "beat": "climb",
+   "text": "La",
+   "start": 57.28,
+   "end": 57.44
+  },
+  {
+   "beat": "climb",
+   "text": "plateforme",
+   "start": 57.44,
+   "end": 57.96
+  },
+  {
+   "beat": "climb",
+   "text": "la",
+   "start": 57.96,
+   "end": 58.84
+  },
+  {
+   "beat": "climb",
+   "text": "montre",
+   "start": 58.84,
+   "end": 59.08
+  },
+  {
+   "beat": "climb",
+   "text": "à",
+   "start": 59.08,
+   "end": 59.22
+  },
+  {
+   "beat": "climb",
+   "text": "d'autres.",
+   "start": 59.22,
+   "end": 60.06
+  },
+  {
+   "beat": "climb",
+   "text": "Puis",
+   "start": 60.06,
+   "end": 60.5
+  },
+  {
+   "beat": "climb",
+   "text": "à",
+   "start": 60.5,
+   "end": 60.82
+  },
+  {
+   "beat": "climb",
+   "text": "d'autres",
+   "start": 60.82,
+   "end": 61.04
+  },
+  {
+   "beat": "climb",
+   "text": "encore.",
+   "start": 61.04,
+   "end": 61.3
+  },
+  {
+   "beat": "punch",
+   "text": "Le",
+   "start": 62.0,
+   "end": 62.06
+  },
+  {
+   "beat": "punch",
+   "text": "problème,",
+   "start": 62.06,
+   "end": 62.36
+  },
+  {
+   "beat": "punch",
+   "text": "ce",
+   "start": 62.78,
+   "end": 63.44
+  },
+  {
+   "beat": "punch",
+   "text": "n'était",
+   "start": 63.44,
+   "end": 63.64
+  },
+  {
+   "beat": "punch",
+   "text": "pas",
+   "start": 63.64,
+   "end": 63.84
+  },
+  {
+   "beat": "punch",
+   "text": "l'algorithme.",
+   "start": 63.84,
+   "end": 64.46
+  },
+  {
+   "beat": "punch",
+   "text": "C'était",
+   "start": 64.46,
+   "end": 65.08
+  },
+  {
+   "beat": "punch",
+   "text": "ses",
+   "start": 65.08,
+   "end": 65.7
+  },
+  {
+   "beat": "punch",
+   "text": "trois",
+   "start": 65.7,
+   "end": 65.96
+  },
+  {
+   "beat": "punch",
+   "text": "premières",
+   "start": 65.96,
+   "end": 66.38
+  },
+  {
+   "beat": "punch",
+   "text": "secondes.",
+   "start": 66.38,
+   "end": 66.8
+  },
+  {
+   "beat": "cta",
+   "text": "Et",
+   "start": 67.6,
+   "end": 67.68
+  },
+  {
+   "beat": "cta",
+   "text": "toi,",
+   "start": 67.68,
+   "end": 67.9
+  },
+  {
+   "beat": "cta",
+   "text": "au",
+   "start": 68.76,
+   "end": 68.84
+  },
+  {
+   "beat": "cta",
+   "text": "bout",
+   "start": 68.84,
+   "end": 68.96
+  },
+  {
+   "beat": "cta",
+   "text": "de",
+   "start": 68.96,
+   "end": 69.08
+  },
+  {
+   "beat": "cta",
+   "text": "combien",
+   "start": 69.08,
+   "end": 69.36
+  },
+  {
+   "beat": "cta",
+   "text": "de",
+   "start": 69.36,
+   "end": 69.56
+  },
+  {
+   "beat": "cta",
+   "text": "secondes",
+   "start": 69.56,
+   "end": 70.02
+  },
+  {
+   "beat": "cta",
+   "text": "tu",
+   "start": 70.02,
+   "end": 70.1
+  },
+  {
+   "beat": "cta",
+   "text": "fais",
+   "start": 70.1,
+   "end": 70.28
+  },
+  {
+   "beat": "cta",
+   "text": "défiler",
+   "start": 70.28,
+   "end": 70.74
+  },
+  {
+   "beat": "cta",
+   "text": "?",
+   "start": 70.74,
+   "end": 70.74
+  }
+ ]
+}

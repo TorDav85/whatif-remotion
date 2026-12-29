@@ -1,0 +1,83 @@
+{
+  "voice": "morpheus",
+  "ambience": "poule-oeuf/ambience.wav",
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Cette poule fabrique un œuf en vingt-cinq heures. Même sans coq.",
+      "start": 0.05,
+      "duration": 3.566,
+      "end": 3.616,
+      "speed": 1.1167,
+      "seed": 63000,
+      "audio": "poule-oeuf/hook.wav",
+      "sha256": "4ad28136d462c8f26531b73c3d51b61e32469445e8f410934aa850ea9ee533f9"
+    },
+    {
+      "id": "yolk",
+      "text": "Tout commence par le jaune. Il plonge dans un long tube.",
+      "start": 3.9,
+      "duration": 3.7764,
+      "end": 7.6764,
+      "speed": 1.0,
+      "seed": 63001,
+      "audio": "poule-oeuf/yolk.wav",
+      "sha256": "5cb46439fbc7ef4b1b5cbbc509a3ecb96ea23f5266ab2af3978f585ae81abd26"
+    },
+    {
+      "id": "white",
+      "text": "Trois heures pour le blanc. L'œuf tourne sur lui-même, comme une pelote.",
+      "start": 8.3,
+      "duration": 4.316,
+      "end": 12.616,
+      "speed": 1.0323,
+      "seed": 63002,
+      "audio": "poule-oeuf/white.wav",
+      "sha256": "1af6ef5dcaaa1a49dfe61b6ca4c73bac2e03e294d00c348cdda426c3bc52d210"
+    },
+    {
+      "id": "membranes",
+      "text": "Une heure pour deux fines membranes.",
+      "start": 12.9,
+      "duration": 1.6403,
+      "end": 14.5403,
+      "speed": 1.0,
+      "seed": 63003,
+      "audio": "poule-oeuf/membranes.wav",
+      "sha256": "22a690e584b71d5b1f6b552f0d3339792db895723e2a2d347e2e3dd71a5e52bf"
+    },
+    {
+      "id": "shell",
+      "text": "Puis vingt heures pour la coquille. Environ un tiers du calcium vient de ses propres os.",
+      "start": 16.5,
+      "duration": 5.1964,
+      "end": 21.6964,
+      "speed": 1.0,
+      "seed": 63204,
+      "audio": "poule-oeuf/shell.wav",
+      "sha256": "37037fef7d0afb4ce1f114eda274c7da4924e5f937b59bc6125b9dfdf59ca4e3"
+    },
+    {
+      "id": "laid",
+      "text": "L'œuf sort. Et moins d'une heure après, le jaune suivant est déjà parti.",
+      "start": 22.7,
+      "duration": 4.1141,
+      "end": 26.8141,
+      "speed": 1.1035,
+      "seed": 63005,
+      "audio": "poule-oeuf/laid.wav",
+      "sha256": "e6faa8ed691bdc4c062c349ebe6742c14f59c749a2ee8593cad3cdfd476d32f3"
+    },
+    {
+      "id": "end",
+      "text": "Alors, l'œuf ou la poule : qui était là en premier ?",
+      "start": 27.1,
+      "duration": 3.5176,
+      "end": 30.6176,
+      "speed": 1.2156,
+      "seed": 63006,
+      "audio": "poule-oeuf/end.wav",
+      "sha256": "cbf40ccbaf6b512d6ad71bde12db0cbc7500f394e7942888a08b4e6471220883"
+    }
+  ]
+}

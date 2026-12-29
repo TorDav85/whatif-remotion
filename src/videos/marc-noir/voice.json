@@ -1,0 +1,149 @@
+{
+  "voice": "morpheus",
+  "ambience": "marc-noir/ambience.wav",
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Marc voit dans le noir. Le jour, presque plus rien.",
+      "start": 0.2,
+      "duration": 3.6034,
+      "end": 3.8034,
+      "speed": 1.0,
+      "seed": 31000,
+      "audio": "marc-noir/hook.wav",
+      "sha256": "e786130e4fd6b0ab6fc446728b23ee1193cde8fc3f87239810410c7c96a0e55b"
+    },
+    {
+      "id": "night",
+      "text": "Minuit, panne de courant. Julien est aveugle. Marc, lui, voit tout.",
+      "start": 4.8,
+      "duration": 5.2186,
+      "end": 10.0186,
+      "speed": 1.0,
+      "seed": 31201,
+      "audio": "marc-noir/night.wav",
+      "sha256": "ead336dfc0c1d3dc294e5c1fd46cfc4297fd12c62c27b31d21d728f786a5a1e9"
+    },
+    {
+      "id": "eyes",
+      "text": "Julien allume son téléphone. Marc a des yeux de chat !",
+      "start": 10.8,
+      "duration": 3.9165,
+      "end": 14.7165,
+      "speed": 1.0,
+      "seed": 31202,
+      "audio": "marc-noir/eyes.wav",
+      "sha256": "5d5042a9a03650fa077fe273156312d3266d140a0e7dfecaa6f3d446f334e81d"
+    },
+    {
+      "id": "mirror",
+      "text": "Derrière sa rétine, une couche miroir renvoie la lumière une deuxième fois.",
+      "start": 16.4,
+      "duration": 3.966,
+      "end": 20.366,
+      "speed": 1.0,
+      "seed": 31003,
+      "audio": "marc-noir/mirror.wav",
+      "sha256": "3196d3f31be5b3a0b31b37a050e289e6d28ab6e087849cdefee057b67c1ea9b0"
+    },
+    {
+      "id": "rods",
+      "text": "Et sa rétine est pleine de bâtonnets : les cellules de la nuit.",
+      "start": 23.6,
+      "duration": 3.0254,
+      "end": 26.6254,
+      "speed": 1.0,
+      "seed": 31004,
+      "audio": "marc-noir/rods.wav",
+      "sha256": "af399bfb4ea673142424baa8e24938e10c692d244ef0ca0f9bdb190ab14df4ba"
+    },
+    {
+      "id": "gray",
+      "text": "Mais les bâtonnets ne voient pas les couleurs. Tout est gris.",
+      "start": 30.6,
+      "duration": 2.9733,
+      "end": 33.5733,
+      "speed": 1.0,
+      "seed": 31005,
+      "audio": "marc-noir/gray.wav",
+      "sha256": "115b5691f1c5dbdf65bacb35ae89ae8b38e36983e9cb6b25261ec1e79c35976b"
+    },
+    {
+      "id": "blur",
+      "text": "Et ils voient flou : il colle son téléphone contre son nez.",
+      "start": 36.6,
+      "duration": 2.9757,
+      "end": 39.5757,
+      "speed": 1.0,
+      "seed": 31006,
+      "audio": "marc-noir/blur.wav",
+      "sha256": "ee628cc394665b3f86487f61a205343af922dabbb9656b800ef0e04cf1d06c25"
+    },
+    {
+      "id": "dawn",
+      "text": "Le soleil se lève. Un million de fois plus lumineux que la lune.",
+      "start": 42.4,
+      "duration": 3.459,
+      "end": 45.859,
+      "speed": 1.0,
+      "seed": 31007,
+      "audio": "marc-noir/dawn.wav",
+      "sha256": "52effbbae2d95870decc394438d377c9182c623fb3f73b0b56fea63ee7a43ad1"
+    },
+    {
+      "id": "dazzle",
+      "text": "Ses bâtonnets saturent. L'image devient blanche. Marc est ébloui, presque aveugle.",
+      "start": 49.2,
+      "duration": 5.3444,
+      "end": 54.5444,
+      "speed": 1.0,
+      "seed": 31008,
+      "audio": "marc-noir/dazzle.wav",
+      "sha256": "2be653dde8be2dc27904a4a139d1ff03dce623f4e895747fc3259e93531c94ee"
+    },
+    {
+      "id": "glasses",
+      "text": "Comme les personnes achromates, il sort avec des lunettes presque noires.",
+      "start": 56.0,
+      "duration": 3.3207,
+      "end": 59.3207,
+      "speed": 1.0,
+      "seed": 31009,
+      "audio": "marc-noir/glasses.wav",
+      "sha256": "cf5a8fa72bf5265de3d344d58a897e2f906e908d69d6dddd251366c8ae94da38"
+    },
+    {
+      "id": "owl",
+      "text": "Il dort le jour. Il vit la nuit. Comme une chouette.",
+      "start": 61.8,
+      "duration": 3.212,
+      "end": 65.012,
+      "speed": 1.0,
+      "seed": 31010,
+      "audio": "marc-noir/owl.wav",
+      "sha256": "530d6b0d139305a6b33c683ec374827d3a4580241cd2005bf7932a535c1bcc0e"
+    },
+    {
+      "id": "punch",
+      "text": "Voir la nuit, c'est perdre le jour.",
+      "start": 67.0,
+      "duration": 2.5118,
+      "end": 69.5118,
+      "speed": 1.0,
+      "seed": 31011,
+      "audio": "marc-noir/punch.wav",
+      "sha256": "e763914cc03375d6588f90c2ac1ce1ce9f0864f024ee2dd5a16cfd34fa02dd83"
+    },
+    {
+      "id": "cta",
+      "text": "Et toi : tu vivrais la nuit, sans couleurs ?",
+      "start": 70.8,
+      "duration": 2.7395,
+      "end": 73.5395,
+      "speed": 1.0,
+      "seed": 31012,
+      "audio": "marc-noir/cta.wav",
+      "sha256": "a6619a3c143782f0e46d0809ac4cca80b213427c49485338e82de9ef6ff6e943"
+    }
+  ]
+}

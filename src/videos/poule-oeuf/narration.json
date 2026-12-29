@@ -1,0 +1,12 @@
+{
+  "duration": 31,
+  "beats": [
+    {"id": "hook", "slot": [0.05, 3.6], "text": "Cette poule fabrique un œuf en vingt-cinq heures. Même sans coq.", "source": "formation ≈ 24–26 h (Hy-Line, Egg Quality ; The Poultry Site, Egg Quality Handbook) ; un œuf non fécondé est pondu sans coq (œufs du commerce)"},
+    {"id": "yolk", "slot": [3.9, 8.0], "text": "Tout commence par le jaune. Il plonge dans un long tube.", "source": "ovulation du jaune, capté par l'infundibulum (15–30 min) ; oviducte de la pondeuse ≈ 60–70 cm (ordre de grandeur)"},
+    {"id": "white", "slot": [8.3, 12.6], "text": "Trois heures pour le blanc. L'œuf tourne sur lui-même, comme une pelote.", "source": "magnum : 2–3 h, dépôt de l'albumen ; la rotation de l'œuf torsade les chalazes (Hy-Line ; CPIF Science of Egg Quality)"},
+    {"id": "membranes", "slot": [12.9, 16.2], "text": "Une heure pour deux fines membranes.", "source": "isthme : ≈ 1 h, membranes coquillières interne et externe (The Poultry Site)"},
+    {"id": "shell", "seed": 63204, "slot": [16.5, 22.4], "text": "Puis vingt heures pour la coquille. Environ un tiers du calcium vient de ses propres os.", "source": "glande coquillière (utérus) : 18–21 h ; ≈ 1/3 du calcium de la coquille vient de l'os médullaire (Frontiers in Physiology 2021 ; 20–40 % selon Frontiers in Physiology 2023)"},
+    {"id": "laid", "slot": [22.7, 26.8], "text": "L'œuf sort. Et moins d'une heure après, le jaune suivant est déjà parti.", "source": "ovulation suivante ≈ 30–75 min après la ponte (Curbstone Valley d'après la littérature avicole ; ordre de grandeur)"},
+    {"id": "end", "slot": [27.1, 30.6], "text": "Alors, l'œuf ou la poule : qui était là en premier ?", "source": "question finale"}
+  ]
+}

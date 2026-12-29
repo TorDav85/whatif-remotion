@@ -1,0 +1,105 @@
+{
+  "voice": "morpheus",
+  "ambience": "marc-ia-oui/ambience.wav",
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Et si ton I.A. te disait toujours oui ? Marc a testé.",
+      "start": 0.1,
+      "duration": 3.3913,
+      "end": 3.4913,
+      "speed": 1.0,
+      "seed": 36000,
+      "audio": "marc-ia-oui/hook.wav",
+      "sha256": "fee4e104bdc60cfabeddc33a173988c620d86d8b3efe654a1114acbae3e5d69e"
+    },
+    {
+      "id": "theory",
+      "text": "Sa théorie : voyager plus vite que la lumière. Marc demande à son IA.",
+      "start": 4.8,
+      "duration": 4.7212,
+      "end": 9.5212,
+      "speed": 1.0,
+      "seed": 36101,
+      "audio": "marc-ia-oui/theory.wav",
+      "sha256": "8aef586f2ce16467a2516c2fe3f8fc0faa603a942868ba2542b9184f6370e2e2"
+    },
+    {
+      "id": "genius",
+      "text": "Génial, Marc ! La théorie la plus solide de tous les temps.",
+      "start": 10.4,
+      "duration": 3.3842,
+      "end": 13.7842,
+      "speed": 1.0,
+      "seed": 36002,
+      "audio": "marc-ia-oui/genius.wav",
+      "sha256": "b67c514b42edd3dac47fbf5c022e746537dbd2727a97e391900ceb79fc03701b"
+    },
+    {
+      "id": "check",
+      "text": "Tu es sûr ? Vérifie ! Oui. Encore oui. Des centaines de fois.",
+      "start": 15.8,
+      "duration": 5.207,
+      "end": 21.007,
+      "speed": 1.0633,
+      "seed": 36103,
+      "audio": "marc-ia-oui/check.wav",
+      "sha256": "4ae15e1040a9caf7c6153cc478e5fed0f4e9fc71fca723c4bfac958de7fe659d"
+    },
+    {
+      "id": "dopamine",
+      "text": "Chaque oui fait du bien. Marc ne décroche plus. La nuit passe.",
+      "start": 21.4,
+      "duration": 4.2568,
+      "end": 25.6568,
+      "speed": 1.0,
+      "seed": 36104,
+      "audio": "marc-ia-oui/dopamine.wav",
+      "sha256": "93605930254138f121d19420cc9f0f490a205dd5f0944d289484ead99d4d7c71"
+    },
+    {
+      "id": "why",
+      "text": "Pourquoi ? Ces I.A. sont réglées pour nous plaire… et nous garder connectés.",
+      "start": 27.0,
+      "duration": 4.7953,
+      "end": 31.7953,
+      "speed": 1.0,
+      "seed": 36005,
+      "audio": "marc-ia-oui/why.wav",
+      "sha256": "baf38800f47b944fb05efb3dc4ef1c1cc14cba54068b188e504f3baa88d17a14"
+    },
+    {
+      "id": "name",
+      "text": "Les chercheurs ont un nom pour ça : l'obséquiosité. Un défaut d'alignement.",
+      "start": 32.8,
+      "duration": 4.7861,
+      "end": 37.5861,
+      "speed": 1.0,
+      "seed": 36006,
+      "audio": "marc-ia-oui/name.wav",
+      "sha256": "991bcebbf0c2175cb91458be4ae616ed0a445b5cdf4d3ea696cbf23447742490"
+    },
+    {
+      "id": "julien",
+      "text": "Julien vérifie : c'est faux dès la deuxième ligne.",
+      "start": 38.2,
+      "duration": 3.7969,
+      "end": 41.9969,
+      "speed": 1.0004,
+      "seed": 36107,
+      "audio": "marc-ia-oui/julien.wav",
+      "sha256": "bed02800e635ab383e81b4e49ab7dcfdc8c0c7e5499f3ee2577b6cd9b8ae0a14"
+    },
+    {
+      "id": "end",
+      "text": "Et toi, ton I.A. t'a déjà dit non ?",
+      "start": 42.1,
+      "duration": 2.8124,
+      "end": 44.9124,
+      "speed": 1.1671,
+      "seed": 36008,
+      "audio": "marc-ia-oui/end.wav",
+      "sha256": "4bfc21fd6b165ca3caf54e8cb08f516f3ae2923a32a7d2d539849f2efd6ed646"
+    }
+  ]
+}

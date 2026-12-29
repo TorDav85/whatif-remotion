@@ -1,0 +1,13 @@
+# Dépendances installées et artefacts générés : jamais formatés.
+node_modules/
+.cache/
+.venv/
+out/
+review/
+public/
+coverage/
+dist/
+
+# Fichiers gérés hors prettier (lockfile, documentation).
+package-lock.json
+*.md

@@ -1,5 +1,6 @@
 {
   "title": "Marc face au froid",
+  "duration": 61.166666666666664,
   "beats": [
     {"id":"hook","text":"Et si Paris perdait dix degrés chaque minute ?","caption":"−10 °C chaque minute ?","pause":0.15},
     {"id":"normal","text":"Au Trocadéro, Marc prend une photo devant la tour Eiffel.","caption":"Marc à Paris.","pause":0.15},

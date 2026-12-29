@@ -30,8 +30,10 @@ escalade, une chute et une seule question finale. Mettre les instants clés en c
 `Scene3D.tsx` et les **recopier** en tête du script audio (ils pilotent les bruitages).
 
 ## 3. Voix et ambiance
-Copier `scripts/audio/marc-deux-lunes.py` → `scripts/audio/marc-<sujet>.py` (changer `SLUG`, la graine
-de base `XX000 + i`, les événements et `ambience()`). Lancer
+Copier `scripts/audio/marc-deux-lunes.py` → `scripts/audio/marc-<sujet>.py` (changer `SLUG`, les
+événements, `ambience()` et, dans l'appel `run(...)` final, la graine de base `seed_base=XX000`, unique par
+vidéo ; `fix_gain=True` corrige le gain des prises courtes). Les prises de voix, le calage sur les créneaux
+et les sons de base (`pluck`, `thud`, `smooth`…) viennent de `scripts/audio/episode.py`. Lancer
 `node scripts/audio/python.mjs scripts/audio/marc-<sujet>.py --voice morpheus`, puis transcrire
 et corriger (skill `voix-xtts`). Sous-titres synchronisés : `npm run captions -- marc-<sujet>`.
 

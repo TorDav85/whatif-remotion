@@ -1,0 +1,50 @@
+{
+  "slug": "marc-ia-oui",
+  "title": "Et si ton IA te disait toujours oui ?",
+  "composition": "MarcIaOui",
+  "source": "out/marc-ia-oui/marc-ia-oui-45s.mp4",
+  "coverTime": 12,
+  "coverHighlight": [
+    "TOUJOURS OUI"
+  ],
+  "description": "Marc demande des centaines de fois à son IA si sa théorie tient. Réponse : oui. Toujours oui. Inspiré du documentaire ARTE « Intelligence artificielle, l'ultime invention humaine ».",
+  "hashtags": "#etsi #whatif #ia #intelligenceartificielle #chatgpt",
+  "notice": "Scénario fictif inspiré du documentaire ARTE « Intelligence artificielle, l'ultime invention humaine ». Voix de synthèse.",
+  "hookVariant": "question",
+  "editVariant": "original",
+  "durationSeconds": 45,
+  "publications": [
+    {
+      "platform": "youtube-shorts",
+      "url": null,
+      "publishedAt": null,
+      "metrics": {
+        "views": null,
+        "engagedViews": null,
+        "stayedToWatchPct": null,
+        "averageViewDurationSeconds": null,
+        "averagePercentageViewed": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "subscribersGained": null
+      }
+    },
+    {
+      "platform": "tiktok",
+      "url": null,
+      "publishedAt": null,
+      "metrics": {
+        "views": null,
+        "averageWatchTimeSeconds": null,
+        "watchedFullVideoPct": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
+        "newFollowers": null
+      }
+    }
+  ],
+  "dropOffs": []
+}

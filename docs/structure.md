@@ -5,8 +5,8 @@ src/
   index.ts                 entrée Remotion
   Root.tsx                 dossiers Videos et Bibliotheque dans le Studio
   videos/
-    catalog.json           liste des bases, scénarios, sorties et scripts d'ambiance
-    registry.tsx           imports Remotion générés depuis le catalogue
+    catalog.json          43 bases : entrée, export, config, audio, sortie
+    registry.tsx          42 compositions générées par npm run video:sync
     whatif/                trou noir original, narration XTTS
     nature/                humanité disparue V1
     nature-v2/             humanité disparue V2, importée de 1.01
@@ -40,7 +40,7 @@ scripts/
     xtts/                 préparation, génération, utilitaires, dépendances Python
   assets/                 téléchargement des planètes et préparation géographique
   export/                 scénario, SRT et texte de publication TikTok
-  check/                  contrôle des pistes et du MP4 XTTS
+  check/                  validation des scénarios, parité du catalogue, pistes et MP4 XTTS
 docs/                     guides courts, historique, provenance des imports
 public/                   ressources utilisées par Remotion
 out/                      images et vidéos rendues
@@ -53,9 +53,31 @@ Le JSON contrôle les textes, timings, sons et paramètres de mise en scène. Le
 `WhatIf…tsx`, `Nature.tsx`, `Heat.tsx` ou `Gravity.tsx` assemble les scènes. Le décor et
 l'habillage de cette vidéo restent à côté du scénario.
 
-`catalog.json` indique le fichier exact à ouvrir pour chaque base. Les dimensions et la
-durée du Studio sont lues directement dans ces JSON : inutile de les recopier dans `Root.tsx`.
-Après une modification manuelle du catalogue, lancer `npm run video:sync`.
+`catalog.json` est l'unique source de vérité des compositions du dossier `Videos` : il liste les
+42 bases de `src/videos/`, avec pour chacune `entry`/`export`, `config`, `ambience`, `audioKind`,
+`audioCommand`, `output`, et `frame` (facultatif : aperçu au milieu de la vidéo à défaut). Les
+dimensions et la durée du Studio sont lues dans le `config` JSON de chaque base : inutile de les
+recopier dans `Root.tsx`. `registry.tsx` est généré (41 compositions) et `Root.tsx` ne garde que
+les compositions hors catalogue : `Couverture` (image unique), les 12 aperçus `Bibliotheque`, et
+`AudioFirstBridge` (`manual: true` dans le catalogue, car sa durée vient d'`calculateMetadata` et
+non de `Math.round(duration × fps)`). Après une modification du catalogue : `npm run video:sync`.
+
+Audio : `audioKind: "ambience"` (défaut, `ambience` est un `.mjs` régénéré par `npm run prepare`)
+ou `audioKind: "python"` (`ambience` est un `scripts/audio/<slug>.py` ; `prepare` saute alors la
+préparation et le pipeline se lance à la demande avec `audioCommand`, ex. `npm run voice:marc-geant`).
+`catalog.json` reste tolérant : `ambience` est optionnel, `frame` et `manual` aussi.
+
+Vérification de la source unique (aucun rendu nécessaire) : `npm run check:catalog`, exécuté par
+`npm test` et par la CI (1 dossier = 1 entrée, ids uniques, parité de
+`registry.tsx`, aucun id déclaré deux fois entre `Root.tsx`, `registry.tsx` et le registre
+v2.01) ; les mêmes invariants tournent dans `tests/catalog.test.ts`, qui verrouille les valeurs
+(42/42/42). Un dossier sans `.tsx`
+(ébauche d'épisode) est ignoré du catalogue et signalé en avertissement, jamais en erreur.
+
+Effet de bord assumé : le dossier Studio `Videos-2-01` liste `releaseVideos201` = overrides
+explicites + catalogue filtré, il passe donc de 20 à 42 compositions avec la migration. Les
+variantes `-V201` dont l'id n'était pas connu de `src/releases/v2-01/camera-lock.json` héritent
+d'un cadrage par défaut : aucune de ces 22 nouvelles variantes n'a encore été rendue.
 
 ## Ce qui est partagé
 
@@ -76,6 +98,8 @@ Depuis 1.12, les éléments empruntés d'une vidéo à l'autre vivent hors des d
 | Four géant, ex-`marc-four` | `src/shared/sets/Oven.tsx` |
 | Liste de plans `SHOTS` / `CUTS` | `src/shared/three/shots.ts` |
 | Ville de référence : monde figé, lieux, cadrages, API épisode ([guide](ville-reference.md)) | `src/assets/city/reference/`, `public/city-layouts/ville-reference.json` |
+| Style hologramme néon / X-ray (kit, oiseau, ligne HT) ([guide](style-hologramme.md)) | `src/shared/holo/`, `src/assets/holo/` |
+| Films « blocs » façon Roblox (moteur, figurines, rue, ville Blender, montage à la voix) ([guide](../src/blocs/README.md)) | `src/blocs/`, `scripts/blocs/`, `public/blocs/` |
 | Projection 3D → écran, bulles de dialogue | `src/shared/three/projection.ts`, `src/shared/ui/SpeechBubble.tsx` |
 
 **Règle d'imports.** Une vidéo n'importe pas le dossier d'une autre vidéo, sauf une version
@@ -87,3 +111,4 @@ Vérification : `grep -rn "from '\.\./[a-z0-9-]*/" src/videos` ne liste que ces 
 Les anciens chemins sont dans [path-migration.json](path-migration.json).
 Une sauvegarde de l'état avant réorganisation est conservée localement sous
 `.cache/backups/before-layout-1.01/`.
+

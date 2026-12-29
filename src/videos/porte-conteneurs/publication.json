@@ -1,0 +1,32 @@
+{
+  "slug": "porte-conteneurs",
+  "title": "Et si on chargeait trop un porte-conteneurs ?",
+  "composition": "PorteConteneurs",
+  "source": "out/porte-conteneurs/porte-conteneurs-45s.mp4",
+  "coverTime": 2.0,
+  "coverHighlight": [
+    "TROP",
+    "PORTE-CONTENEURS"
+  ],
+  "description": "200 000 tonnes à bord, une coque en acier… et il flotte. Archimède, la coque creuse et la ligne de charge expliqués en hologramme. Sources : dimensions de la classe MSC Irina (24 346 EVP) ; Convention internationale sur les lignes de charge (OMI, 1966).",
+  "hashtags": "#etsi #whatif #science #physique #bateau",
+  "notice": "",
+  "hookVariant": "paradox",
+  "editVariant": "short",
+  "durationSeconds": 45,
+  "publications": [
+    {
+      "platform": "youtube-shorts",
+      "url": null,
+      "publishedAt": null,
+      "metrics": {}
+    },
+    {
+      "platform": "tiktok",
+      "url": null,
+      "publishedAt": null,
+      "metrics": {}
+    }
+  ],
+  "dropOffs": []
+}

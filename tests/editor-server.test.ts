@@ -32,7 +32,8 @@ after(() => {
   fs.rmSync(dir, {recursive: true, force: true});
 });
 
-const put = (name: string, body: string) => fetch(`${base}/api/layouts/${name}`, {method: 'PUT', body, headers: {'Content-Type': 'application/json'}});
+const put = (name: string, body: string) =>
+  fetch(`${base}/api/layouts/${name}`, {method: 'PUT', body, headers: {'Content-Type': 'application/json'}});
 const layout = {version: 1, name: 'x', items: [{id: 'a', type: 'tree', x: 1, y: 0, z: 2, ry: 0, props: {}}], camera: {shots: []}};
 
 test('enregistrer puis relire une ville', async () => {
@@ -66,9 +67,15 @@ test('ville absente : 404', async () => {
 });
 
 test('npm run stills --shots : une image au milieu de chaque plan', () => {
-  const shots = [{name: 'A', duration: 4}, {name: 'B', duration: 2}, {name: 'C', duration: 0}];
+  const shots = [
+    {name: 'A', duration: 4},
+    {name: 'B', duration: 2},
+    {name: 'C', duration: 0},
+  ];
   assert.deepEqual(shotFrames({camera: {shots}}, 30), [
-    {frame: 60, label: 'A'}, {frame: 150, label: 'B'}, {frame: 182, label: 'C'},
+    {frame: 60, label: 'A'},
+    {frame: 150, label: 'B'},
+    {frame: 182, label: 'C'},
   ]);
   assert.deepEqual(shotFrames({}, 30), []);
 });

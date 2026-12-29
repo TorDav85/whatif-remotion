@@ -45,7 +45,8 @@ parle de monétisation.
 - `npm run audio:levels -- <slug> [mp4]` : LUFS de chaque réplique, écart entre répliques, atténuation
   de l'ambiance sous la voix, LUFS et crête du MP4.
 - Cibles : écart ≤ 3 LU (le loudnorm en une passe est imprécis sur les répliques courtes : ajouter une
-  correction de gain mesurée, cf. `even_out` dans `scripts/audio/marc-geant-court.py`) ; ambiance
+  correction de gain mesurée : `fix_gain=True` ou `even=True` dans l'appel `run(...)` du script,
+  cf. `scripts/audio/episode.py`) ; ambiance
   baissée d'au moins 4 dB sous la voix ; mix ≈ −16 à −17 LUFS, crête ≤ −1 dB.
 
 ## Ambiance procédurale

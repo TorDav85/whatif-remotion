@@ -1,0 +1,46 @@
+{
+  "slug": "marc-noir",
+  "title": "Et si Marc voyait dans le noir ?",
+  "composition": "MarcNoir",
+  "source": "out/marc-noir/marc-noir-75s.mp4",
+  "coverTime": 12.6,
+  "description": "Des yeux de chat… mais plus de couleurs, une vue floue, et le soleil qui l’aveugle.",
+  "hashtags": "#etsi #whatif #vision #science #nuit",
+  "hookVariant": "conséquence immédiate",
+  "editVariant": "original",
+  "durationSeconds": 75,
+  "publications": [
+    {
+      "platform": "youtube-shorts",
+      "url": null,
+      "publishedAt": null,
+      "metrics": {
+        "views": null,
+        "engagedViews": null,
+        "stayedToWatchPct": null,
+        "averageViewDurationSeconds": null,
+        "averagePercentageViewed": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "subscribersGained": null
+      }
+    },
+    {
+      "platform": "tiktok",
+      "url": null,
+      "publishedAt": null,
+      "metrics": {
+        "views": null,
+        "averageWatchTimeSeconds": null,
+        "watchedFullVideoPct": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
+        "newFollowers": null
+      }
+    }
+  ],
+  "dropOffs": []
+}

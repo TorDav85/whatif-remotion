@@ -1,0 +1,105 @@
+{
+  "voice": "morpheus",
+  "ambience": "horizon/ambience.wav",
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Si un trou noir apparaissait dans ce parc, tu entendrais quoi ?",
+      "start": 0.12,
+      "duration": 3.5765,
+      "end": 3.6965,
+      "speed": 1.0,
+      "seed": 47110,
+      "audio": "horizon/hook.wav",
+      "sha256": "106c36847dcbbc40294114e6a63db4cff61e75d106b318cb0516d2c3155bc07e"
+    },
+    {
+      "id": "bille",
+      "text": "Regarde bien. Il fait à peine deux centimètres de diamètre.",
+      "start": 4.55,
+      "duration": 3.2807,
+      "end": 7.8308,
+      "speed": 1.0,
+      "seed": 47111,
+      "audio": "horizon/bille.wav",
+      "sha256": "00bf6c7e3f3ee2fe656c1b0caaf99f56969719400100b1d3fe7bb5466c5f14c3"
+    },
+    {
+      "id": "masse",
+      "text": "Pourtant, il pèse autant que la Terre entière.",
+      "start": 8.6,
+      "duration": 1.596,
+      "end": 10.196,
+      "speed": 1.0,
+      "seed": 47112,
+      "audio": "horizon/masse.wav",
+      "sha256": "7d7a05e783585c30476f0b4bf6b84d98b43d71f398e43c304008358bd14f505e"
+    },
+    {
+      "id": "parc",
+      "text": "Toi, tu es à cinquante mètres, au bout de l’allée.",
+      "start": 13,
+      "duration": 3.4965,
+      "end": 16.4965,
+      "speed": 1.0,
+      "seed": 47113,
+      "audio": "horizon/parc.wav",
+      "sha256": "470d62f16086ad526823001e1eb459d18e692bce128bf6cfb4a1d5d356fa8d97"
+    },
+    {
+      "id": "chute",
+      "text": "On ralentit la scène un million de fois.",
+      "start": 17,
+      "duration": 1.8773,
+      "end": 18.8773,
+      "speed": 1.0,
+      "seed": 47114,
+      "audio": "horizon/chute.wav",
+      "sha256": "56b03daf012a1b82ca3bbaaf03d570c21ec99e2dde7bf6201af2f8b4cb7933df"
+    },
+    {
+      "id": "feuille",
+      "text": "Tu vois cette feuille ? Elle tombe de côté. Et toi aussi.",
+      "start": 21,
+      "duration": 3.3958,
+      "end": 24.3957,
+      "speed": 1.0,
+      "seed": 47115,
+      "audio": "horizon/feuille.wav",
+      "sha256": "c2895ff745b7f5aeb2403fccd1af9d65bced12a7844c531a3352b3de667f679a"
+    },
+    {
+      "id": "maree",
+      "text": "Le bord le plus proche tombe plus vite. La feuille se déchire.",
+      "start": 25.45,
+      "duration": 3.181,
+      "end": 28.631,
+      "speed": 1.0,
+      "seed": 47116,
+      "audio": "horizon/maree.wav",
+      "sha256": "78c5dfdf9d9e6797b0e4af25177874ac0e5b14c1e4b0a4994d302b4ca1c768df"
+    },
+    {
+      "id": "chrono",
+      "text": "En vingt microsecondes à peine, tu as traversé toute l’allée.",
+      "start": 30.05,
+      "duration": 2.8783,
+      "end": 32.9283,
+      "speed": 1.0,
+      "seed": 47117,
+      "audio": "horizon/chrono.wav",
+      "sha256": "3d18ca4652ae541d45b51f4dff93b0559a419d04d68630bdd95199f3e7d9ce4e"
+    },
+    {
+      "id": "bruit",
+      "text": "Et le bruit ? Dans l’air, il aurait parcouru sept millimètres.",
+      "start": 34.65,
+      "duration": 4.0181,
+      "end": 38.6681,
+      "speed": 1.0,
+      "seed": 47118,
+      "audio": "horizon/bruit.wav",
+      "sha256": "49ee97f7ccee2ca3b516fdf1a5c6c538b5f2e383a3858706c74686322543ea60"
+    }
+  ]
+}

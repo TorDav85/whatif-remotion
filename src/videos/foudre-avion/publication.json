@@ -1,0 +1,32 @@
+{
+  "slug": "foudre-avion",
+  "title": "Et si la foudre frappait un avion ?",
+  "composition": "FoudreAvion",
+  "source": "out/foudre-avion/foudre-avion-49s.mp4",
+  "coverTime": 1.0,
+  "coverHighlight": [
+    "FOUDRE",
+    "AVION"
+  ],
+  "description": "30 000 ampères sur un avion de ligne… et à bord, personne n'est blessé. La peau en métal, la cage de Faraday et le seul vrai danger, expliqués en hologramme. Sources : National Weather Service (foudre et avions) ; Boeing AERO QTR_04.12 ; rapport du Civil Aeronautics Board sur le vol Pan Am 214 (1963).",
+  "hashtags": "#etsi #whatif #science #physique #avion",
+  "notice": "",
+  "hookVariant": "paradox",
+  "editVariant": "short",
+  "durationSeconds": 49,
+  "publications": [
+    {
+      "platform": "youtube-shorts",
+      "url": null,
+      "publishedAt": null,
+      "metrics": {}
+    },
+    {
+      "platform": "tiktok",
+      "url": null,
+      "publishedAt": null,
+      "metrics": {}
+    }
+  ],
+  "dropOffs": []
+}

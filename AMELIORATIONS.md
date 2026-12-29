@@ -1,5 +1,30 @@
 # Améliorations à effectuer — feuille de route
 
+## `1.13` (10/11/2026) : dépouillage et remise à niveau technique
+
+Passe d'équipe (4 agents + Lead) sur la dette structurelle. Détail, mesures et limites :
+[consolidation-1.13.md](docs/consolidation-1.13.md). **Aucun changement visuel** : le sandbox de
+la session interdisait tout rendu, la non-régression est prouvée par les métadonnées de composition
+(63 ids identiques, écart 0) et les SHA-256 des fichiers de scène.
+
+| Point | État | Où |
+| --- | --- | --- |
+| Catalogue unique : 10 épisodes sur 42 → tous (43/43), `Root.tsx` généré | Fait | `src/videos/catalog.json`, `scripts/check/catalog-parity.mjs` |
+| Bug latent : 9 compositions `-V201` en double dès qu'un épisode entrait au catalogue | Corrigé | `src/releases/v2-01/registry.tsx`, `tests/catalog.test.ts` |
+| Horloge narrative TS ↔ Python recopiée sans contrôle (17 paires) | Garde-fou : 15 paires, 198 valeurs | `tests/story-clock.test.ts` |
+| JSON d'épisode non typés | Schémas zod + validation de forme | `src/core/schemas.mjs`, `npm run validate` |
+| Aucun linter, aucun formateur | ESLint + Prettier (0 erreur, 97 avertissements) | `eslint.config.mjs`, `npm run lint` |
+| `tests/` jamais typés | Fait : `npm run typecheck:tests`, 3 erreurs réelles corrigées | `tsconfig.test.json`, CI |
+| 270 Mo de WAV générés commités | 242 fichiers hors index (−267,5 Mo), politique .gitignore unique | `docs/nettoyage-depot.md` |
+| Fichiers encombrants à la racine | `50scenariomarc.txt` → `docs/idees/`, `QWEN.md` supprimé, `voix-morpheus.mp3` → `voice-samples/` | — |
+| Rattrapage Prettier (288 fichiers) | **Non fait** : à lancer après une vérification pixel | §6 de la consolidation |
+| Purge d'historique Git, `review/` (1,75 Go LFS), `LICENSE` | **Non fait** : décisions du propriétaire, commandes prêtes | `docs/nettoyage-depot.md` |
+| `EpisodeShell` (12 shells `Marc*` identiques, 169 couleurs en dur) | **Reporté** : risqué sans comparaison pixel | §6 de la consolidation |
+
+Priorité suivante inchangée : publier le pilote `MarcGeantCourt`, remplir `publication.json`, lire
+la rétention. Sur les 30 vidéos, le rapport éditorial compte encore 15 épisodes en sous-titres
+bloc, 21 sans appel à l'action et 29 « non publiée » : c'est là qu'est le gain, pas dans le code.
+
 ## `1.12` (03/11/2026) : feuille de route historique traitée
 
 | Point (audit 1.03-test2) | État | Où |
@@ -15,7 +40,7 @@
 | P4.13 — CI | Fait : GitHub Actions | .github/workflows/ci.yml |
 | P4.14 — protéger `main` | Reste à appliquer dans les réglages GitHub | docs/versions/1.12.md |
 | 15 — `Actor`, `SHOTS`/`CUTS` partagés | Fait | src/shared/ |
-| 16 — `internet-off` au catalogue | Non fait : sa narration fixe passe par le validateur, pas par `video.mjs` | — |
+| 16 — `internet-off` au catalogue | Clos en 1.13 : les 42 épisodes y sont | `src/videos/catalog.json` |
 | 17 — bulles ancrées | Fait | InternetOffV1 |
 | 18 — cadrage du plan à 72 s | Non revu dans 1.12 | — |
 | 19 — Whisper GPU | Fait | scripts/audio/whisper_device.py |
@@ -177,3 +202,4 @@ chaîne vocale par profils. `main` ne doit être mis à jour qu'après validatio
 P0 (validation locale) → P1.4 (dépendances) → P1.6 (voix) → P2.8 (contenu) → P3/P4.
 Ne pas créer de nouvelle variante graphique avant la fin du P0 : chaque nouvelle base
 copie l'état du code, défauts compris.
+

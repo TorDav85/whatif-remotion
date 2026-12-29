@@ -1,0 +1,15 @@
+{
+  "duration": 45,
+  "beats": [
+    {"id": "hook", "seed": 41000, "slot": [0.2, 5.4], "text": "Deux tonnes et demie. Un toit qui tourne. Et ça vole.", "source": "H125 : masse maximale au décollage 2 250 kg, rotor Ø 10,69 m (fiche Airbus Helicopters)"},
+    {"id": "rotor", "seed": 41037, "slot": [5.9, 12.2], "text": "Une pale, c'est une aile. Elle jette l'air vers le bas, et l'air la repousse.", "source": "Portance = déviation de l'écoulement vers le bas (3e loi de Newton) ; une pale de rotor est une aile en rotation (FAA-H-8083-21B ch. 3)"},
+    {"id": "speed", "seed": 41002, "slot": [12.7, 19.0], "text": "Mais le bout de pale fuse : plus de deux cents mètres par seconde.", "source": "V = ω·r ; rayon 5,345 m pour un rotor de 10,69 m ; 394 tr/min × 2π × 5,345 m / 60 ≈ 221 m/s, soit Mach ≈ 0,65"},
+    {"id": "dissym", "seed": 41003, "slot": [19.5, 25.8], "text": "La pale qui avance porte plus que celle qui recule. Alors elles battent, à chaque tour.", "source": "Dissymétrie de portance en vol translaté, compensée par le battement des pales et le débattement cyclique (FAA-H-8083-21B ch. 3)"},
+    {"id": "cyclic", "seed": 41004, "slot": [26.3, 32.6], "text": "Inclinez le disque : la poussée bascule. L'appareil avance au lieu de monter.", "source": "Le cyclique incline le plan du rotor : la poussée prend une composante horizontale (FAA-H-8083-21B ch. 3)"},
+    {"id": "torque", "seed": 41005, "slot": [33.1, 39.4], "text": "Le rotor pousse le fuselage dans l'autre sens. Le rotor de queue annule ce couple.", "source": "Couple de réaction du rotor principal, contrebalancé par la poussée latérale du rotor de queue (FAA-H-8083-21B ch. 3 et 4)"},
+    {"id": "autorot", "seed": 41006, "slot": [40.0, 44.7], "text": "Et si le moteur s'arrêtait ? Le rotor tourne encore, poussé par l'air qui monte.", "source": "Autorotation : le rotor est entraîné par le flux d'air ascendant, sans puissance moteur (FAA-H-8083-21B ch. 11)"}
+  ]
+}
+
+
+

@@ -1,0 +1,784 @@
+{
+ "source": "voice.json",
+ "method": "faster-whisper-small-word-timestamps",
+ "maxWords": 5,
+ "maxChars": 26,
+ "segments": [
+  {
+   "start": 0.2,
+   "end": 1.78,
+   "text": "Deux tonnes et demie.",
+   "beat": "hook"
+  },
+  {
+   "start": 1.78,
+   "end": 3.32,
+   "text": "Un toit qui tourne.",
+   "beat": "hook"
+  },
+  {
+   "start": 3.32,
+   "end": 3.94,
+   "text": "Et ça vole.",
+   "beat": "hook"
+  },
+  {
+   "start": 5.9,
+   "end": 6.48,
+   "text": "Une pale,",
+   "beat": "rotor"
+  },
+  {
+   "start": 6.48,
+   "end": 7.82,
+   "text": "c'est une aile.",
+   "beat": "rotor"
+  },
+  {
+   "start": 8.38,
+   "end": 9.42,
+   "text": "Elle jette l'air vers le",
+   "beat": "rotor"
+  },
+  {
+   "start": 9.42,
+   "end": 9.64,
+   "text": "bas,",
+   "beat": "rotor"
+  },
+  {
+   "start": 9.64,
+   "end": 11.24,
+   "text": "et l'air la repousse.",
+   "beat": "rotor"
+  },
+  {
+   "start": 12.7,
+   "end": 13.34,
+   "text": "Mais le bout de pale",
+   "beat": "speed"
+  },
+  {
+   "start": 13.34,
+   "end": 14.14,
+   "text": "fuse :",
+   "beat": "speed"
+  },
+  {
+   "start": 14.14,
+   "end": 15.58,
+   "text": "plus de deux cents mètres",
+   "beat": "speed"
+  },
+  {
+   "start": 15.58,
+   "end": 16.2,
+   "text": "par seconde.",
+   "beat": "speed"
+  },
+  {
+   "start": 19.5,
+   "end": 20.66,
+   "text": "La pale qui avance porte",
+   "beat": "dissym"
+  },
+  {
+   "start": 20.66,
+   "end": 22.14,
+   "text": "plus que celle qui recule.",
+   "beat": "dissym"
+  },
+  {
+   "start": 22.62,
+   "end": 23.78,
+   "text": "Alors elles battent,",
+   "beat": "dissym"
+  },
+  {
+   "start": 23.78,
+   "end": 25.14,
+   "text": "à chaque tour.",
+   "beat": "dissym"
+  },
+  {
+   "start": 26.3,
+   "end": 27.64,
+   "text": "Inclinez le disque :",
+   "beat": "cyclic"
+  },
+  {
+   "start": 27.64,
+   "end": 28.6,
+   "text": "la poussée bascule.",
+   "beat": "cyclic"
+  },
+  {
+   "start": 28.6,
+   "end": 30.42,
+   "text": "L'appareil avance au lieu",
+   "beat": "cyclic"
+  },
+  {
+   "start": 30.42,
+   "end": 30.76,
+   "text": "de monter.",
+   "beat": "cyclic"
+  },
+  {
+   "start": 33.1,
+   "end": 34.0,
+   "text": "Le rotor pousse le",
+   "beat": "torque"
+  },
+  {
+   "start": 34.0,
+   "end": 34.7,
+   "text": "fuselage dans l'autre",
+   "beat": "torque"
+  },
+  {
+   "start": 34.7,
+   "end": 35.08,
+   "text": "sens.",
+   "beat": "torque"
+  },
+  {
+   "start": 35.68,
+   "end": 38.02,
+   "text": "Le rotor de queue annule",
+   "beat": "torque"
+  },
+  {
+   "start": 38.02,
+   "end": 38.5,
+   "text": "ce couple.",
+   "beat": "torque"
+  },
+  {
+   "start": 40.0,
+   "end": 41.24,
+   "text": "Et si le moteur s'arrêtait",
+   "beat": "autorot"
+  },
+  {
+   "start": 41.24,
+   "end": 41.8,
+   "text": "?",
+   "beat": "autorot"
+  },
+  {
+   "start": 41.8,
+   "end": 43.08,
+   "text": "Le rotor tourne encore,",
+   "beat": "autorot"
+  },
+  {
+   "start": 43.08,
+   "end": 44.36,
+   "text": "poussé par l'air qui",
+   "beat": "autorot"
+  },
+  {
+   "start": 44.36,
+   "end": 44.5,
+   "text": "monte.",
+   "beat": "autorot"
+  }
+ ],
+ "words": [
+  {
+   "beat": "hook",
+   "text": "Deux",
+   "start": 0.2,
+   "end": 0.39
+  },
+  {
+   "beat": "hook",
+   "text": "tonnes",
+   "start": 0.39,
+   "end": 0.58
+  },
+  {
+   "beat": "hook",
+   "text": "et",
+   "start": 0.58,
+   "end": 0.76
+  },
+  {
+   "beat": "hook",
+   "text": "demie.",
+   "start": 0.76,
+   "end": 1.78
+  },
+  {
+   "beat": "hook",
+   "text": "Un",
+   "start": 1.78,
+   "end": 1.92
+  },
+  {
+   "beat": "hook",
+   "text": "toit",
+   "start": 1.92,
+   "end": 2.2
+  },
+  {
+   "beat": "hook",
+   "text": "qui",
+   "start": 2.2,
+   "end": 2.32
+  },
+  {
+   "beat": "hook",
+   "text": "tourne.",
+   "start": 2.32,
+   "end": 3.32
+  },
+  {
+   "beat": "hook",
+   "text": "Et",
+   "start": 3.32,
+   "end": 3.46
+  },
+  {
+   "beat": "hook",
+   "text": "ça",
+   "start": 3.46,
+   "end": 3.66
+  },
+  {
+   "beat": "hook",
+   "text": "vole.",
+   "start": 3.66,
+   "end": 3.94
+  },
+  {
+   "beat": "rotor",
+   "text": "Une",
+   "start": 5.9,
+   "end": 6.0
+  },
+  {
+   "beat": "rotor",
+   "text": "pale,",
+   "start": 6.0,
+   "end": 6.48
+  },
+  {
+   "beat": "rotor",
+   "text": "c'est",
+   "start": 6.48,
+   "end": 7.38
+  },
+  {
+   "beat": "rotor",
+   "text": "une",
+   "start": 7.38,
+   "end": 7.56
+  },
+  {
+   "beat": "rotor",
+   "text": "aile.",
+   "start": 7.56,
+   "end": 7.82
+  },
+  {
+   "beat": "rotor",
+   "text": "Elle",
+   "start": 8.38,
+   "end": 8.72
+  },
+  {
+   "beat": "rotor",
+   "text": "jette",
+   "start": 8.72,
+   "end": 8.98
+  },
+  {
+   "beat": "rotor",
+   "text": "l'air",
+   "start": 8.98,
+   "end": 9.14
+  },
+  {
+   "beat": "rotor",
+   "text": "vers",
+   "start": 9.14,
+   "end": 9.28
+  },
+  {
+   "beat": "rotor",
+   "text": "le",
+   "start": 9.28,
+   "end": 9.42
+  },
+  {
+   "beat": "rotor",
+   "text": "bas,",
+   "start": 9.42,
+   "end": 9.64
+  },
+  {
+   "beat": "rotor",
+   "text": "et",
+   "start": 9.64,
+   "end": 10.52
+  },
+  {
+   "beat": "rotor",
+   "text": "l'air",
+   "start": 10.52,
+   "end": 10.66
+  },
+  {
+   "beat": "rotor",
+   "text": "la",
+   "start": 10.66,
+   "end": 10.8
+  },
+  {
+   "beat": "rotor",
+   "text": "repousse.",
+   "start": 10.8,
+   "end": 11.24
+  },
+  {
+   "beat": "speed",
+   "text": "Mais",
+   "start": 12.7,
+   "end": 12.78
+  },
+  {
+   "beat": "speed",
+   "text": "le",
+   "start": 12.78,
+   "end": 12.88
+  },
+  {
+   "beat": "speed",
+   "text": "bout",
+   "start": 12.88,
+   "end": 12.98
+  },
+  {
+   "beat": "speed",
+   "text": "de",
+   "start": 12.98,
+   "end": 13.1
+  },
+  {
+   "beat": "speed",
+   "text": "pale",
+   "start": 13.1,
+   "end": 13.34
+  },
+  {
+   "beat": "speed",
+   "text": "fuse",
+   "start": 13.34,
+   "end": 13.62
+  },
+  {
+   "beat": "speed",
+   "text": ":",
+   "start": 13.62,
+   "end": 14.14
+  },
+  {
+   "beat": "speed",
+   "text": "plus",
+   "start": 14.14,
+   "end": 14.7
+  },
+  {
+   "beat": "speed",
+   "text": "de",
+   "start": 14.7,
+   "end": 14.84
+  },
+  {
+   "beat": "speed",
+   "text": "deux",
+   "start": 14.84,
+   "end": 15.02
+  },
+  {
+   "beat": "speed",
+   "text": "cents",
+   "start": 15.02,
+   "end": 15.2
+  },
+  {
+   "beat": "speed",
+   "text": "mètres",
+   "start": 15.2,
+   "end": 15.58
+  },
+  {
+   "beat": "speed",
+   "text": "par",
+   "start": 15.58,
+   "end": 15.76
+  },
+  {
+   "beat": "speed",
+   "text": "seconde.",
+   "start": 15.76,
+   "end": 16.2
+  },
+  {
+   "beat": "dissym",
+   "text": "La",
+   "start": 19.5,
+   "end": 19.6
+  },
+  {
+   "beat": "dissym",
+   "text": "pale",
+   "start": 19.6,
+   "end": 19.86
+  },
+  {
+   "beat": "dissym",
+   "text": "qui",
+   "start": 19.86,
+   "end": 20.0
+  },
+  {
+   "beat": "dissym",
+   "text": "avance",
+   "start": 20.0,
+   "end": 20.36
+  },
+  {
+   "beat": "dissym",
+   "text": "porte",
+   "start": 20.36,
+   "end": 20.66
+  },
+  {
+   "beat": "dissym",
+   "text": "plus",
+   "start": 20.66,
+   "end": 21.02
+  },
+  {
+   "beat": "dissym",
+   "text": "que",
+   "start": 21.02,
+   "end": 21.24
+  },
+  {
+   "beat": "dissym",
+   "text": "celle",
+   "start": 21.24,
+   "end": 21.44
+  },
+  {
+   "beat": "dissym",
+   "text": "qui",
+   "start": 21.44,
+   "end": 21.62
+  },
+  {
+   "beat": "dissym",
+   "text": "recule.",
+   "start": 21.62,
+   "end": 22.14
+  },
+  {
+   "beat": "dissym",
+   "text": "Alors",
+   "start": 22.62,
+   "end": 23.04
+  },
+  {
+   "beat": "dissym",
+   "text": "elles",
+   "start": 23.04,
+   "end": 23.41
+  },
+  {
+   "beat": "dissym",
+   "text": "battent,",
+   "start": 23.41,
+   "end": 23.78
+  },
+  {
+   "beat": "dissym",
+   "text": "à",
+   "start": 23.78,
+   "end": 24.54
+  },
+  {
+   "beat": "dissym",
+   "text": "chaque",
+   "start": 24.54,
+   "end": 24.74
+  },
+  {
+   "beat": "dissym",
+   "text": "tour.",
+   "start": 24.74,
+   "end": 25.14
+  },
+  {
+   "beat": "cyclic",
+   "text": "Inclinez",
+   "start": 26.3,
+   "end": 26.66
+  },
+  {
+   "beat": "cyclic",
+   "text": "le",
+   "start": 26.66,
+   "end": 26.72
+  },
+  {
+   "beat": "cyclic",
+   "text": "disque",
+   "start": 26.72,
+   "end": 27.14
+  },
+  {
+   "beat": "cyclic",
+   "text": ":",
+   "start": 27.14,
+   "end": 27.64
+  },
+  {
+   "beat": "cyclic",
+   "text": "la",
+   "start": 27.64,
+   "end": 27.9
+  },
+  {
+   "beat": "cyclic",
+   "text": "poussée",
+   "start": 27.9,
+   "end": 28.14
+  },
+  {
+   "beat": "cyclic",
+   "text": "bascule.",
+   "start": 28.14,
+   "end": 28.6
+  },
+  {
+   "beat": "cyclic",
+   "text": "L'appareil",
+   "start": 28.6,
+   "end": 29.78
+  },
+  {
+   "beat": "cyclic",
+   "text": "avance",
+   "start": 29.78,
+   "end": 30.16
+  },
+  {
+   "beat": "cyclic",
+   "text": "au",
+   "start": 30.16,
+   "end": 30.3
+  },
+  {
+   "beat": "cyclic",
+   "text": "lieu",
+   "start": 30.3,
+   "end": 30.42
+  },
+  {
+   "beat": "cyclic",
+   "text": "de",
+   "start": 30.42,
+   "end": 30.54
+  },
+  {
+   "beat": "cyclic",
+   "text": "monter.",
+   "start": 30.54,
+   "end": 30.76
+  },
+  {
+   "beat": "torque",
+   "text": "Le",
+   "start": 33.1,
+   "end": 33.18
+  },
+  {
+   "beat": "torque",
+   "text": "rotor",
+   "start": 33.18,
+   "end": 33.46
+  },
+  {
+   "beat": "torque",
+   "text": "pousse",
+   "start": 33.46,
+   "end": 33.88
+  },
+  {
+   "beat": "torque",
+   "text": "le",
+   "start": 33.88,
+   "end": 34.0
+  },
+  {
+   "beat": "torque",
+   "text": "fuselage",
+   "start": 34.0,
+   "end": 34.42
+  },
+  {
+   "beat": "torque",
+   "text": "dans",
+   "start": 34.42,
+   "end": 34.54
+  },
+  {
+   "beat": "torque",
+   "text": "l'autre",
+   "start": 34.54,
+   "end": 34.7
+  },
+  {
+   "beat": "torque",
+   "text": "sens.",
+   "start": 34.7,
+   "end": 35.08
+  },
+  {
+   "beat": "torque",
+   "text": "Le",
+   "start": 35.68,
+   "end": 36.14
+  },
+  {
+   "beat": "torque",
+   "text": "rotor",
+   "start": 36.14,
+   "end": 36.42
+  },
+  {
+   "beat": "torque",
+   "text": "de",
+   "start": 36.42,
+   "end": 36.56
+  },
+  {
+   "beat": "torque",
+   "text": "queue",
+   "start": 36.56,
+   "end": 36.88
+  },
+  {
+   "beat": "torque",
+   "text": "annule",
+   "start": 36.88,
+   "end": 38.02
+  },
+  {
+   "beat": "torque",
+   "text": "ce",
+   "start": 38.02,
+   "end": 38.2
+  },
+  {
+   "beat": "torque",
+   "text": "couple.",
+   "start": 38.2,
+   "end": 38.5
+  },
+  {
+   "beat": "autorot",
+   "text": "Et",
+   "start": 40.0,
+   "end": 40.08
+  },
+  {
+   "beat": "autorot",
+   "text": "si",
+   "start": 40.08,
+   "end": 40.2
+  },
+  {
+   "beat": "autorot",
+   "text": "le",
+   "start": 40.2,
+   "end": 40.32
+  },
+  {
+   "beat": "autorot",
+   "text": "moteur",
+   "start": 40.32,
+   "end": 40.68
+  },
+  {
+   "beat": "autorot",
+   "text": "s'arrêtait",
+   "start": 40.68,
+   "end": 41.24
+  },
+  {
+   "beat": "autorot",
+   "text": "?",
+   "start": 41.24,
+   "end": 41.8
+  },
+  {
+   "beat": "autorot",
+   "text": "Le",
+   "start": 41.8,
+   "end": 42.08
+  },
+  {
+   "beat": "autorot",
+   "text": "rotor",
+   "start": 42.08,
+   "end": 42.36
+  },
+  {
+   "beat": "autorot",
+   "text": "tourne",
+   "start": 42.36,
+   "end": 42.74
+  },
+  {
+   "beat": "autorot",
+   "text": "encore,",
+   "start": 42.74,
+   "end": 43.08
+  },
+  {
+   "beat": "autorot",
+   "text": "poussé",
+   "start": 43.08,
+   "end": 43.88
+  },
+  {
+   "beat": "autorot",
+   "text": "par",
+   "start": 43.88,
+   "end": 44.02
+  },
+  {
+   "beat": "autorot",
+   "text": "l'air",
+   "start": 44.02,
+   "end": 44.2
+  },
+  {
+   "beat": "autorot",
+   "text": "qui",
+   "start": 44.2,
+   "end": 44.36
+  },
+  {
+   "beat": "autorot",
+   "text": "monte.",
+   "start": 44.36,
+   "end": 44.5
+  }
+ ]
+}

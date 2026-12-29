@@ -1,0 +1,10 @@
+config,rep,concurrency,seconds,ms_per_frame
+main-defaut,1,6,40.39,336.5,rc=0
+main-c2,1,2,31.12,259.3,rc=0
+pr4-corrigee,1,2,29.58,246.5,rc=0
+main-defaut,2,6,40.53,337.7,rc=0
+main-c2,2,2,27.61,230.1,rc=0
+pr4-corrigee,2,2,30.34,252.8,rc=0
+main-defaut,3,6,39.92,332.6,rc=0
+main-c2,3,2,29.54,246.2,rc=0
+pr4-corrigee,3,2,30.83,256.9,rc=0

@@ -1,0 +1,1138 @@
+{
+ "source": "voice.json",
+ "method": "faster-whisper-small-word-timestamps",
+ "maxWords": 5,
+ "maxChars": 26,
+ "segments": [
+  {
+   "start": 0.2,
+   "end": 1.36,
+   "text": "Marc voit dans le noir.",
+   "beat": "hook"
+  },
+  {
+   "start": 2.0,
+   "end": 2.56,
+   "text": "Le jour,",
+   "beat": "hook"
+  },
+  {
+   "start": 2.98,
+   "end": 3.78,
+   "text": "presque plus rien.",
+   "beat": "hook"
+  },
+  {
+   "start": 4.8,
+   "end": 5.82,
+   "text": "Minuit,",
+   "beat": "night"
+  },
+  {
+   "start": 5.82,
+   "end": 6.54,
+   "text": "panne de courant.",
+   "beat": "night"
+  },
+  {
+   "start": 7.18,
+   "end": 8.36,
+   "text": "Julien est aveugle.",
+   "beat": "night"
+  },
+  {
+   "start": 8.36,
+   "end": 9.04,
+   "text": "Marc,",
+   "beat": "night"
+  },
+  {
+   "start": 9.04,
+   "end": 9.58,
+   "text": "lui,",
+   "beat": "night"
+  },
+  {
+   "start": 9.58,
+   "end": 9.98,
+   "text": "voit tout.",
+   "beat": "night"
+  },
+  {
+   "start": 10.8,
+   "end": 11.58,
+   "text": "Julien allume son",
+   "beat": "eyes"
+  },
+  {
+   "start": 11.58,
+   "end": 11.98,
+   "text": "téléphone.",
+   "beat": "eyes"
+  },
+  {
+   "start": 13.14,
+   "end": 14.5,
+   "text": "Marc a des yeux de",
+   "beat": "eyes"
+  },
+  {
+   "start": 14.5,
+   "end": 14.68,
+   "text": "chat !",
+   "beat": "eyes"
+  },
+  {
+   "start": 16.4,
+   "end": 17.24,
+   "text": "Derrière sa rétine,",
+   "beat": "mirror"
+  },
+  {
+   "start": 17.92,
+   "end": 19.14,
+   "text": "une couche miroir renvoie",
+   "beat": "mirror"
+  },
+  {
+   "start": 19.14,
+   "end": 20.02,
+   "text": "la lumière une deuxième",
+   "beat": "mirror"
+  },
+  {
+   "start": 20.02,
+   "end": 20.34,
+   "text": "fois.",
+   "beat": "mirror"
+  },
+  {
+   "start": 23.6,
+   "end": 24.46,
+   "text": "Et sa rétine est pleine",
+   "beat": "rods"
+  },
+  {
+   "start": 24.46,
+   "end": 25.72,
+   "text": "de bâtonnets :",
+   "beat": "rods"
+  },
+  {
+   "start": 25.72,
+   "end": 26.6,
+   "text": "les cellules de la nuit.",
+   "beat": "rods"
+  },
+  {
+   "start": 30.6,
+   "end": 31.48,
+   "text": "Mais les bâtonnets ne",
+   "beat": "gray"
+  },
+  {
+   "start": 31.48,
+   "end": 32.72,
+   "text": "voient pas les couleurs.",
+   "beat": "gray"
+  },
+  {
+   "start": 32.94,
+   "end": 33.54,
+   "text": "Tout est gris.",
+   "beat": "gray"
+  },
+  {
+   "start": 36.6,
+   "end": 37.86,
+   "text": "Et ils voient flou :",
+   "beat": "blur"
+  },
+  {
+   "start": 37.86,
+   "end": 38.84,
+   "text": "il colle son téléphone",
+   "beat": "blur"
+  },
+  {
+   "start": 38.84,
+   "end": 39.54,
+   "text": "contre son nez.",
+   "beat": "blur"
+  },
+  {
+   "start": 42.4,
+   "end": 43.22,
+   "text": "Le soleil se lève.",
+   "beat": "dawn"
+  },
+  {
+   "start": 43.9,
+   "end": 44.92,
+   "text": "Un million de fois plus",
+   "beat": "dawn"
+  },
+  {
+   "start": 44.92,
+   "end": 45.8,
+   "text": "lumineux que la lune.",
+   "beat": "dawn"
+  },
+  {
+   "start": 49.2,
+   "end": 50.84,
+   "text": "Ses bâtonnets saturent.",
+   "beat": "dazzle"
+  },
+  {
+   "start": 50.84,
+   "end": 52.02,
+   "text": "L'image devient blanche.",
+   "beat": "dazzle"
+  },
+  {
+   "start": 52.46,
+   "end": 53.42,
+   "text": "Marc est ébloui,",
+   "beat": "dazzle"
+  },
+  {
+   "start": 53.94,
+   "end": 54.52,
+   "text": "presque aveugle.",
+   "beat": "dazzle"
+  },
+  {
+   "start": 56.0,
+   "end": 56.48,
+   "text": "Comme les personnes",
+   "beat": "glasses"
+  },
+  {
+   "start": 56.48,
+   "end": 57.7,
+   "text": "achromates,",
+   "beat": "glasses"
+  },
+  {
+   "start": 57.7,
+   "end": 58.54,
+   "text": "il sort avec des lunettes",
+   "beat": "glasses"
+  },
+  {
+   "start": 58.54,
+   "end": 59.24,
+   "text": "presque noires.",
+   "beat": "glasses"
+  },
+  {
+   "start": 61.8,
+   "end": 62.38,
+   "text": "Il dort le jour.",
+   "beat": "owl"
+  },
+  {
+   "start": 63.32,
+   "end": 63.8,
+   "text": "Il vit la nuit.",
+   "beat": "owl"
+  },
+  {
+   "start": 64.36,
+   "end": 64.98,
+   "text": "Comme une chouette.",
+   "beat": "owl"
+  },
+  {
+   "start": 67.0,
+   "end": 67.52,
+   "text": "Voir la nuit,",
+   "beat": "punch"
+  },
+  {
+   "start": 67.52,
+   "end": 69.3,
+   "text": "c'est perdre le jour.",
+   "beat": "punch"
+  },
+  {
+   "start": 70.8,
+   "end": 71.9,
+   "text": "Et toi :",
+   "beat": "cta"
+  },
+  {
+   "start": 71.9,
+   "end": 72.82,
+   "text": "tu vivrais la nuit,",
+   "beat": "cta"
+  },
+  {
+   "start": 72.82,
+   "end": 73.5,
+   "text": "sans couleurs ?",
+   "beat": "cta"
+  }
+ ],
+ "words": [
+  {
+   "beat": "hook",
+   "text": "Marc",
+   "start": 0.2,
+   "end": 0.48
+  },
+  {
+   "beat": "hook",
+   "text": "voit",
+   "start": 0.48,
+   "end": 0.76
+  },
+  {
+   "beat": "hook",
+   "text": "dans",
+   "start": 0.76,
+   "end": 0.92
+  },
+  {
+   "beat": "hook",
+   "text": "le",
+   "start": 0.92,
+   "end": 1.04
+  },
+  {
+   "beat": "hook",
+   "text": "noir.",
+   "start": 1.04,
+   "end": 1.36
+  },
+  {
+   "beat": "hook",
+   "text": "Le",
+   "start": 2.0,
+   "end": 2.32
+  },
+  {
+   "beat": "hook",
+   "text": "jour,",
+   "start": 2.32,
+   "end": 2.56
+  },
+  {
+   "beat": "hook",
+   "text": "presque",
+   "start": 2.98,
+   "end": 3.26
+  },
+  {
+   "beat": "hook",
+   "text": "plus",
+   "start": 3.26,
+   "end": 3.56
+  },
+  {
+   "beat": "hook",
+   "text": "rien.",
+   "start": 3.56,
+   "end": 3.78
+  },
+  {
+   "beat": "night",
+   "text": "Minuit,",
+   "start": 4.8,
+   "end": 5.82
+  },
+  {
+   "beat": "night",
+   "text": "panne",
+   "start": 5.82,
+   "end": 6.1
+  },
+  {
+   "beat": "night",
+   "text": "de",
+   "start": 6.1,
+   "end": 6.18
+  },
+  {
+   "beat": "night",
+   "text": "courant.",
+   "start": 6.18,
+   "end": 6.54
+  },
+  {
+   "beat": "night",
+   "text": "Julien",
+   "start": 7.18,
+   "end": 7.58
+  },
+  {
+   "beat": "night",
+   "text": "est",
+   "start": 7.58,
+   "end": 7.7
+  },
+  {
+   "beat": "night",
+   "text": "aveugle.",
+   "start": 7.7,
+   "end": 8.36
+  },
+  {
+   "beat": "night",
+   "text": "Marc,",
+   "start": 8.36,
+   "end": 9.04
+  },
+  {
+   "beat": "night",
+   "text": "lui,",
+   "start": 9.04,
+   "end": 9.58
+  },
+  {
+   "beat": "night",
+   "text": "voit",
+   "start": 9.58,
+   "end": 9.82
+  },
+  {
+   "beat": "night",
+   "text": "tout.",
+   "start": 9.82,
+   "end": 9.98
+  },
+  {
+   "beat": "eyes",
+   "text": "Julien",
+   "start": 10.8,
+   "end": 11.22
+  },
+  {
+   "beat": "eyes",
+   "text": "allume",
+   "start": 11.22,
+   "end": 11.46
+  },
+  {
+   "beat": "eyes",
+   "text": "son",
+   "start": 11.46,
+   "end": 11.58
+  },
+  {
+   "beat": "eyes",
+   "text": "téléphone.",
+   "start": 11.58,
+   "end": 11.98
+  },
+  {
+   "beat": "eyes",
+   "text": "Marc",
+   "start": 13.14,
+   "end": 13.62
+  },
+  {
+   "beat": "eyes",
+   "text": "a",
+   "start": 13.62,
+   "end": 14.1
+  },
+  {
+   "beat": "eyes",
+   "text": "des",
+   "start": 14.1,
+   "end": 14.24
+  },
+  {
+   "beat": "eyes",
+   "text": "yeux",
+   "start": 14.24,
+   "end": 14.4
+  },
+  {
+   "beat": "eyes",
+   "text": "de",
+   "start": 14.4,
+   "end": 14.5
+  },
+  {
+   "beat": "eyes",
+   "text": "chat",
+   "start": 14.5,
+   "end": 14.68
+  },
+  {
+   "beat": "eyes",
+   "text": "!",
+   "start": 14.68,
+   "end": 14.68
+  },
+  {
+   "beat": "mirror",
+   "text": "Derrière",
+   "start": 16.4,
+   "end": 16.7
+  },
+  {
+   "beat": "mirror",
+   "text": "sa",
+   "start": 16.7,
+   "end": 16.86
+  },
+  {
+   "beat": "mirror",
+   "text": "rétine,",
+   "start": 16.86,
+   "end": 17.24
+  },
+  {
+   "beat": "mirror",
+   "text": "une",
+   "start": 17.92,
+   "end": 18.16
+  },
+  {
+   "beat": "mirror",
+   "text": "couche",
+   "start": 18.16,
+   "end": 18.44
+  },
+  {
+   "beat": "mirror",
+   "text": "miroir",
+   "start": 18.44,
+   "end": 18.86
+  },
+  {
+   "beat": "mirror",
+   "text": "renvoie",
+   "start": 18.86,
+   "end": 19.14
+  },
+  {
+   "beat": "mirror",
+   "text": "la",
+   "start": 19.14,
+   "end": 19.24
+  },
+  {
+   "beat": "mirror",
+   "text": "lumière",
+   "start": 19.24,
+   "end": 19.52
+  },
+  {
+   "beat": "mirror",
+   "text": "une",
+   "start": 19.52,
+   "end": 19.74
+  },
+  {
+   "beat": "mirror",
+   "text": "deuxième",
+   "start": 19.74,
+   "end": 20.02
+  },
+  {
+   "beat": "mirror",
+   "text": "fois.",
+   "start": 20.02,
+   "end": 20.34
+  },
+  {
+   "beat": "rods",
+   "text": "Et",
+   "start": 23.6,
+   "end": 23.68
+  },
+  {
+   "beat": "rods",
+   "text": "sa",
+   "start": 23.68,
+   "end": 23.82
+  },
+  {
+   "beat": "rods",
+   "text": "rétine",
+   "start": 23.82,
+   "end": 24.16
+  },
+  {
+   "beat": "rods",
+   "text": "est",
+   "start": 24.16,
+   "end": 24.26
+  },
+  {
+   "beat": "rods",
+   "text": "pleine",
+   "start": 24.26,
+   "end": 24.46
+  },
+  {
+   "beat": "rods",
+   "text": "de",
+   "start": 24.46,
+   "end": 24.54
+  },
+  {
+   "beat": "rods",
+   "text": "bâtonnets",
+   "start": 24.54,
+   "end": 25.04
+  },
+  {
+   "beat": "rods",
+   "text": ":",
+   "start": 25.04,
+   "end": 25.72
+  },
+  {
+   "beat": "rods",
+   "text": "les",
+   "start": 25.72,
+   "end": 25.92
+  },
+  {
+   "beat": "rods",
+   "text": "cellules",
+   "start": 25.92,
+   "end": 26.26
+  },
+  {
+   "beat": "rods",
+   "text": "de",
+   "start": 26.26,
+   "end": 26.34
+  },
+  {
+   "beat": "rods",
+   "text": "la",
+   "start": 26.34,
+   "end": 26.44
+  },
+  {
+   "beat": "rods",
+   "text": "nuit.",
+   "start": 26.44,
+   "end": 26.6
+  },
+  {
+   "beat": "gray",
+   "text": "Mais",
+   "start": 30.6,
+   "end": 30.7
+  },
+  {
+   "beat": "gray",
+   "text": "les",
+   "start": 30.7,
+   "end": 30.78
+  },
+  {
+   "beat": "gray",
+   "text": "bâtonnets",
+   "start": 30.78,
+   "end": 31.34
+  },
+  {
+   "beat": "gray",
+   "text": "ne",
+   "start": 31.34,
+   "end": 31.48
+  },
+  {
+   "beat": "gray",
+   "text": "voient",
+   "start": 31.48,
+   "end": 31.66
+  },
+  {
+   "beat": "gray",
+   "text": "pas",
+   "start": 31.66,
+   "end": 31.78
+  },
+  {
+   "beat": "gray",
+   "text": "les",
+   "start": 31.78,
+   "end": 31.92
+  },
+  {
+   "beat": "gray",
+   "text": "couleurs.",
+   "start": 31.92,
+   "end": 32.72
+  },
+  {
+   "beat": "gray",
+   "text": "Tout",
+   "start": 32.94,
+   "end": 33.18
+  },
+  {
+   "beat": "gray",
+   "text": "est",
+   "start": 33.18,
+   "end": 33.34
+  },
+  {
+   "beat": "gray",
+   "text": "gris.",
+   "start": 33.34,
+   "end": 33.54
+  },
+  {
+   "beat": "blur",
+   "text": "Et",
+   "start": 36.6,
+   "end": 36.66
+  },
+  {
+   "beat": "blur",
+   "text": "ils",
+   "start": 36.66,
+   "end": 36.77
+  },
+  {
+   "beat": "blur",
+   "text": "voient",
+   "start": 36.77,
+   "end": 36.88
+  },
+  {
+   "beat": "blur",
+   "text": "flou",
+   "start": 36.88,
+   "end": 37.22
+  },
+  {
+   "beat": "blur",
+   "text": ":",
+   "start": 37.22,
+   "end": 37.86
+  },
+  {
+   "beat": "blur",
+   "text": "il",
+   "start": 37.86,
+   "end": 38.08
+  },
+  {
+   "beat": "blur",
+   "text": "colle",
+   "start": 38.08,
+   "end": 38.28
+  },
+  {
+   "beat": "blur",
+   "text": "son",
+   "start": 38.28,
+   "end": 38.46
+  },
+  {
+   "beat": "blur",
+   "text": "téléphone",
+   "start": 38.46,
+   "end": 38.84
+  },
+  {
+   "beat": "blur",
+   "text": "contre",
+   "start": 38.84,
+   "end": 39.12
+  },
+  {
+   "beat": "blur",
+   "text": "son",
+   "start": 39.12,
+   "end": 39.34
+  },
+  {
+   "beat": "blur",
+   "text": "nez.",
+   "start": 39.34,
+   "end": 39.54
+  },
+  {
+   "beat": "dawn",
+   "text": "Le",
+   "start": 42.4,
+   "end": 42.46
+  },
+  {
+   "beat": "dawn",
+   "text": "soleil",
+   "start": 42.46,
+   "end": 42.72
+  },
+  {
+   "beat": "dawn",
+   "text": "se",
+   "start": 42.72,
+   "end": 42.88
+  },
+  {
+   "beat": "dawn",
+   "text": "lève.",
+   "start": 42.88,
+   "end": 43.22
+  },
+  {
+   "beat": "dawn",
+   "text": "Un",
+   "start": 43.9,
+   "end": 44.16
+  },
+  {
+   "beat": "dawn",
+   "text": "million",
+   "start": 44.16,
+   "end": 44.4
+  },
+  {
+   "beat": "dawn",
+   "text": "de",
+   "start": 44.4,
+   "end": 44.54
+  },
+  {
+   "beat": "dawn",
+   "text": "fois",
+   "start": 44.54,
+   "end": 44.7
+  },
+  {
+   "beat": "dawn",
+   "text": "plus",
+   "start": 44.7,
+   "end": 44.92
+  },
+  {
+   "beat": "dawn",
+   "text": "lumineux",
+   "start": 44.92,
+   "end": 45.38
+  },
+  {
+   "beat": "dawn",
+   "text": "que",
+   "start": 45.38,
+   "end": 45.46
+  },
+  {
+   "beat": "dawn",
+   "text": "la",
+   "start": 45.46,
+   "end": 45.6
+  },
+  {
+   "beat": "dawn",
+   "text": "lune.",
+   "start": 45.6,
+   "end": 45.8
+  },
+  {
+   "beat": "dazzle",
+   "text": "Ses",
+   "start": 49.2,
+   "end": 49.32
+  },
+  {
+   "beat": "dazzle",
+   "text": "bâtonnets",
+   "start": 49.32,
+   "end": 49.74
+  },
+  {
+   "beat": "dazzle",
+   "text": "saturent.",
+   "start": 49.74,
+   "end": 50.84
+  },
+  {
+   "beat": "dazzle",
+   "text": "L'image",
+   "start": 50.84,
+   "end": 51.24
+  },
+  {
+   "beat": "dazzle",
+   "text": "devient",
+   "start": 51.24,
+   "end": 51.48
+  },
+  {
+   "beat": "dazzle",
+   "text": "blanche.",
+   "start": 51.48,
+   "end": 52.02
+  },
+  {
+   "beat": "dazzle",
+   "text": "Marc",
+   "start": 52.46,
+   "end": 52.72
+  },
+  {
+   "beat": "dazzle",
+   "text": "est",
+   "start": 52.72,
+   "end": 52.96
+  },
+  {
+   "beat": "dazzle",
+   "text": "ébloui,",
+   "start": 52.96,
+   "end": 53.42
+  },
+  {
+   "beat": "dazzle",
+   "text": "presque",
+   "start": 53.94,
+   "end": 54.06
+  },
+  {
+   "beat": "dazzle",
+   "text": "aveugle.",
+   "start": 54.06,
+   "end": 54.52
+  },
+  {
+   "beat": "glasses",
+   "text": "Comme",
+   "start": 56.0,
+   "end": 56.1
+  },
+  {
+   "beat": "glasses",
+   "text": "les",
+   "start": 56.1,
+   "end": 56.22
+  },
+  {
+   "beat": "glasses",
+   "text": "personnes",
+   "start": 56.22,
+   "end": 56.48
+  },
+  {
+   "beat": "glasses",
+   "text": "achromates,",
+   "start": 56.48,
+   "end": 57.7
+  },
+  {
+   "beat": "glasses",
+   "text": "il",
+   "start": 57.7,
+   "end": 57.8
+  },
+  {
+   "beat": "glasses",
+   "text": "sort",
+   "start": 57.8,
+   "end": 57.96
+  },
+  {
+   "beat": "glasses",
+   "text": "avec",
+   "start": 57.96,
+   "end": 58.14
+  },
+  {
+   "beat": "glasses",
+   "text": "des",
+   "start": 58.14,
+   "end": 58.26
+  },
+  {
+   "beat": "glasses",
+   "text": "lunettes",
+   "start": 58.26,
+   "end": 58.54
+  },
+  {
+   "beat": "glasses",
+   "text": "presque",
+   "start": 58.54,
+   "end": 58.8
+  },
+  {
+   "beat": "glasses",
+   "text": "noires.",
+   "start": 58.8,
+   "end": 59.24
+  },
+  {
+   "beat": "owl",
+   "text": "Il",
+   "start": 61.8,
+   "end": 61.86
+  },
+  {
+   "beat": "owl",
+   "text": "dort",
+   "start": 61.86,
+   "end": 62.02
+  },
+  {
+   "beat": "owl",
+   "text": "le",
+   "start": 62.02,
+   "end": 62.16
+  },
+  {
+   "beat": "owl",
+   "text": "jour.",
+   "start": 62.16,
+   "end": 62.38
+  },
+  {
+   "beat": "owl",
+   "text": "Il",
+   "start": 63.32,
+   "end": 63.34
+  },
+  {
+   "beat": "owl",
+   "text": "vit",
+   "start": 63.34,
+   "end": 63.48
+  },
+  {
+   "beat": "owl",
+   "text": "la",
+   "start": 63.48,
+   "end": 63.62
+  },
+  {
+   "beat": "owl",
+   "text": "nuit.",
+   "start": 63.62,
+   "end": 63.8
+  },
+  {
+   "beat": "owl",
+   "text": "Comme",
+   "start": 64.36,
+   "end": 64.62
+  },
+  {
+   "beat": "owl",
+   "text": "une",
+   "start": 64.62,
+   "end": 64.74
+  },
+  {
+   "beat": "owl",
+   "text": "chouette.",
+   "start": 64.74,
+   "end": 64.98
+  },
+  {
+   "beat": "punch",
+   "text": "Voir",
+   "start": 67.0,
+   "end": 67.16
+  },
+  {
+   "beat": "punch",
+   "text": "la",
+   "start": 67.16,
+   "end": 67.26
+  },
+  {
+   "beat": "punch",
+   "text": "nuit,",
+   "start": 67.26,
+   "end": 67.52
+  },
+  {
+   "beat": "punch",
+   "text": "c'est",
+   "start": 67.52,
+   "end": 68.54
+  },
+  {
+   "beat": "punch",
+   "text": "perdre",
+   "start": 68.54,
+   "end": 68.86
+  },
+  {
+   "beat": "punch",
+   "text": "le",
+   "start": 68.86,
+   "end": 69.08
+  },
+  {
+   "beat": "punch",
+   "text": "jour.",
+   "start": 69.08,
+   "end": 69.3
+  },
+  {
+   "beat": "cta",
+   "text": "Et",
+   "start": 70.8,
+   "end": 70.88
+  },
+  {
+   "beat": "cta",
+   "text": "toi",
+   "start": 70.88,
+   "end": 71.1
+  },
+  {
+   "beat": "cta",
+   "text": ":",
+   "start": 71.1,
+   "end": 71.9
+  },
+  {
+   "beat": "cta",
+   "text": "tu",
+   "start": 71.9,
+   "end": 72.06
+  },
+  {
+   "beat": "cta",
+   "text": "vivrais",
+   "start": 72.06,
+   "end": 72.48
+  },
+  {
+   "beat": "cta",
+   "text": "la",
+   "start": 72.48,
+   "end": 72.6
+  },
+  {
+   "beat": "cta",
+   "text": "nuit,",
+   "start": 72.6,
+   "end": 72.82
+  },
+  {
+   "beat": "cta",
+   "text": "sans",
+   "start": 72.82,
+   "end": 73.04
+  },
+  {
+   "beat": "cta",
+   "text": "couleurs",
+   "start": 73.04,
+   "end": 73.34
+  },
+  {
+   "beat": "cta",
+   "text": "?",
+   "start": 73.34,
+   "end": 73.5
+  }
+ ]
+}

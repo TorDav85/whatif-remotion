@@ -1,5 +1,6 @@
 {
   "title": "La meilleure place au soleil",
+  "duration": 58.56666666666667,
   "beats": [
     {"id":"hook","text":"Et si la température baissait de dix degrés chaque minute ?","caption":"−10 °C chaque minute ?"},
     {"id":"normal","text":"À vingt degrés, Marc prend son café en terrasse.","caption":"Le café de Marc."},

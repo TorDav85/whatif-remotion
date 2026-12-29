@@ -1,0 +1,127 @@
+{
+  "voice": "morpheus",
+  "ambience": "marc-micro-ondes-v2/ambience.wav",
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Et si Julien enfermait Marc dans un micro-ondes géant ?",
+      "start": 0.12,
+      "duration": 3.1552,
+      "end": 3.2752,
+      "speed": 1.0,
+      "seed": 61300,
+      "audio": "marc-micro-ondes-v2/hook.wav",
+      "sha256": "e505197b0496f7605598cd0a02513e69f7577e4665d30f05f0f62b2c7c73981b"
+    },
+    {
+      "id": "cafe",
+      "text": "Trente secondes. Juste le temps de réchauffer son café.",
+      "start": 4,
+      "duration": 3.0277,
+      "end": 7.0277,
+      "speed": 1.0,
+      "seed": 61301,
+      "audio": "marc-micro-ondes-v2/cafe.wav",
+      "sha256": "7e82ea58813c3010d6a9ba0c81fdd9c9bbae90afa93c6cd5936335fa6e40db3f"
+    },
+    {
+      "id": "tour",
+      "text": "Le plateau se met à tourner. Marc aussi.",
+      "start": 7.95,
+      "duration": 2.633,
+      "end": 10.583,
+      "speed": 1.0,
+      "seed": 61302,
+      "audio": "marc-micro-ondes-v2/tour.wav",
+      "sha256": "e10089a238926fe9d5498f02e7e25f6eb147aaad02630a5551871525654be7cd"
+    },
+    {
+      "id": "ondes",
+      "text": "Les ondes rebondissent sur les parois en métal.",
+      "start": 12,
+      "duration": 2.0167,
+      "end": 14.0167,
+      "speed": 1.0,
+      "seed": 61303,
+      "audio": "marc-micro-ondes-v2/ondes.wav",
+      "sha256": "c68e96484511916b936a94946cda805ad25e0c84da62c703466c7f2dc356d1a6"
+    },
+    {
+      "id": "eau",
+      "text": "Elles agitent les molécules d’eau. Et ça chauffe.",
+      "start": 16.55,
+      "duration": 3.4135,
+      "end": 19.9635,
+      "speed": 1.0,
+      "seed": 61304,
+      "audio": "marc-micro-ondes-v2/eau.wav",
+      "sha256": "1750f3c06943722c4f7d4f3ab5c8c73ed1b1fa7fa178426d4fd1de8c0f7ceaf6"
+    },
+    {
+      "id": "chaud",
+      "text": "Le problème, c’est que Marc aussi contient beaucoup d’eau.",
+      "start": 21.45,
+      "duration": 3.4442,
+      "end": 24.8942,
+      "speed": 1.0,
+      "seed": 61305,
+      "audio": "marc-micro-ondes-v2/chaud.wav",
+      "sha256": "f2d109f3ff706763e1d765e467b22da49045027a4653cf345b222cbc48cbb6b6"
+    },
+    {
+      "id": "poches",
+      "text": "Et dans sa poche, il a oublié un truc.",
+      "start": 26.05,
+      "duration": 1.6521,
+      "end": 27.7021,
+      "speed": 1.0,
+      "seed": 61306,
+      "audio": "marc-micro-ondes-v2/poches.wav",
+      "sha256": "16ff930cb12db0a59c1974a87eb2d3f4ad5613fb6160903057f167695493f2d7"
+    },
+    {
+      "id": "cles",
+      "text": "Ses clés ! Ça fait des étincelles !",
+      "start": 30.05,
+      "duration": 2.1598,
+      "end": 32.2098,
+      "speed": 1.0,
+      "seed": 61432,
+      "audio": "marc-micro-ondes-v2/cles.wav",
+      "sha256": "e02eaeffc49a28b611dfa80a11dec7c9920f123a37c1d04eb04842c6bdac05ef"
+    },
+    {
+      "id": "porte",
+      "text": "Marc pousse la porte. Dès qu’elle s’ouvre, la sécurité coupe les ondes.",
+      "start": 33.7,
+      "duration": 5.1621,
+      "end": 38.8621,
+      "speed": 1.0119,
+      "seed": 61916,
+      "audio": "marc-micro-ondes-v2/porte.wav",
+      "sha256": "39cdd6ce52e3f68860743bf4577d4bf7ed953624536dd018ad53dc4403ba2a95"
+    },
+    {
+      "id": "sortie",
+      "text": "Marc sort, regarde Julien, et lui demande…",
+      "start": 39.1,
+      "duration": 3.7692,
+      "end": 42.8693,
+      "speed": 1.1589,
+      "seed": 61309,
+      "audio": "marc-micro-ondes-v2/sortie.wav",
+      "sha256": "8e44fc2aa7177256fc69c96e982929a52c74a3603f571dab93610a44a3515e5a"
+    },
+    {
+      "id": "chute",
+      "text": "Ton café… tu comptais le mettre quand ?",
+      "start": 43.05,
+      "duration": 2.2522,
+      "end": 45.3022,
+      "speed": 1.0,
+      "seed": 61310,
+      "audio": "marc-micro-ondes-v2/chute.wav",
+      "sha256": "f6fb0a975bb5aa18ca94d34c847e14963bdadc9cb89b5efe0896b238d67b9413"
+    }
+  ]
+}

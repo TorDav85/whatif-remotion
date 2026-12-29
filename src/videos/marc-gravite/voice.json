@@ -1,0 +1,105 @@
+{
+  "voice": "morpheus",
+  "ambience": "marc-gravite/ambience.wav",
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Et si la gravité de Marc s'inversait ? Direction : le ciel.",
+      "start": 0.1,
+      "duration": 4.3044,
+      "end": 4.4044,
+      "speed": 1.048,
+      "seed": 34101,
+      "audio": "marc-gravite/hook.wav",
+      "sha256": "abfbec496e81fc8a5ab942a300867ee48f14a36177546f1c298e6b5bf76ad210"
+    },
+    {
+      "id": "let",
+      "text": "Il lâche. Dix secondes plus tard, il dépasse déjà la tour Eiffel.",
+      "start": 4.8,
+      "duration": 4.2985,
+      "end": 9.0985,
+      "speed": 1.0,
+      "seed": 34001,
+      "audio": "marc-gravite/let.wav",
+      "sha256": "fb1acfaea6aa1e7b32f31c78e801aaa7dd90b7712b7b88a8b32526e15fdb56be"
+    },
+    {
+      "id": "speed",
+      "text": "L'air le freine, comme un parachutiste. Une minute : trois kilomètres.",
+      "start": 10.2,
+      "duration": 5.2134,
+      "end": 15.4134,
+      "speed": 1.0254,
+      "seed": 34002,
+      "audio": "marc-gravite/speed.wav",
+      "sha256": "4332ed518463c4293e287f5d7526838d756ed3bbc3d3490427d62f6b1f789f54"
+    },
+    {
+      "id": "half",
+      "text": "Cinq kilomètres et demi : la moitié de l'air est sous ses pieds.",
+      "start": 15.8,
+      "duration": 4.1052,
+      "end": 19.9052,
+      "speed": 1.0,
+      "seed": 34003,
+      "audio": "marc-gravite/half.wav",
+      "sha256": "d56a6a1cf91b998d498329468c304b154335c87b669bf88e8b25082db30b8e7d"
+    },
+    {
+      "id": "everest",
+      "text": "Plus haut que le mont Everest. Sans oxygène, il lui reste deux minutes.",
+      "start": 21.2,
+      "duration": 4.7355,
+      "end": 25.9355,
+      "speed": 1.0,
+      "seed": 34004,
+      "audio": "marc-gravite/everest.wav",
+      "sha256": "8107533360c8af67019370d44d47c22ad3ca2264febf30dba9ce4056871eef86"
+    },
+    {
+      "id": "plane",
+      "text": "Dix kilomètres, moins cinquante degrés, il croise un avion de ligne.",
+      "start": 26.6,
+      "duration": 4.8107,
+      "end": 31.4108,
+      "speed": 1.0177,
+      "seed": 34005,
+      "audio": "marc-gravite/plane.wav",
+      "sha256": "61b0c7bbb35f2c33baa0052fef8b07eec86d4c0e58ae5dc7ef23e9120b991344"
+    },
+    {
+      "id": "armstrong",
+      "text": "Dix-neuf kilomètres, la limite d'Armstrong : sa salive se met à bouillir.",
+      "start": 31.8,
+      "duration": 4.8316,
+      "end": 36.6316,
+      "speed": 1.0,
+      "seed": 34006,
+      "audio": "marc-gravite/armstrong.wav",
+      "sha256": "2174d79e369007c4dcc5a197b55f0324e0d9409e552a43afc66d920d14a458dc"
+    },
+    {
+      "id": "space",
+      "text": "Cent kilomètres, l'espace ; plus rien ne le retient, il ne redescendra jamais.",
+      "start": 37.2,
+      "duration": 4.8121,
+      "end": 42.0121,
+      "speed": 1.1732,
+      "seed": 34007,
+      "audio": "marc-gravite/space.wav",
+      "sha256": "29aa36d6539fd258cf149676d9cfc932403720fcfc0afcf4bae79fd7424efbe0"
+    },
+    {
+      "id": "end",
+      "text": "Toi, tu aurais lâché ?",
+      "start": 42.4,
+      "duration": 1.7577,
+      "end": 44.1577,
+      "speed": 1.0,
+      "seed": 34008,
+      "audio": "marc-gravite/end.wav",
+      "sha256": "9502d8d04b5844615d72b85d80ef7e5d732fe55b94eb5b115a4ac22b98240e4b"
+    }
+  ]
+}

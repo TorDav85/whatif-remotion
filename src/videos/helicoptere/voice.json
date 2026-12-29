@@ -1,0 +1,83 @@
+{
+  "voice": "morpheus",
+  "ambience": "helicoptere/ambience.wav",
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Deux tonnes et demie. Un toit qui tourne. Et ça vole.",
+      "start": 0.2,
+      "duration": 3.8663,
+      "end": 4.0663,
+      "speed": 1.0,
+      "seed": 41000,
+      "audio": "helicoptere/hook.wav",
+      "sha256": "c53960a07bfcc4b0ae542efacc42f3858f24ccce73e017747362a42aa48d2601"
+    },
+    {
+      "id": "rotor",
+      "text": "Une pale, c'est une aile. Elle jette l'air vers le bas, et l'air la repousse.",
+      "start": 5.9,
+      "duration": 5.5176,
+      "end": 11.4176,
+      "speed": 1.0,
+      "seed": 41037,
+      "audio": "helicoptere/rotor.wav",
+      "sha256": "eb35ee52a36ca8e818a9899634179b468526a84895834ccf3593c65f3e2df139"
+    },
+    {
+      "id": "speed",
+      "text": "Mais le bout de pale fuse : plus de deux cents mètres par seconde.",
+      "start": 12.7,
+      "duration": 3.537,
+      "end": 16.237,
+      "speed": 1.0,
+      "seed": 41002,
+      "audio": "helicoptere/speed.wav",
+      "sha256": "690e9bb2fdbc664aae18977c40ab2e239b91a2630dd075a203d53aa3b7f425eb"
+    },
+    {
+      "id": "dissym",
+      "text": "La pale qui avance porte plus que celle qui recule. Alors elles battent, à chaque tour.",
+      "start": 19.5,
+      "duration": 5.7624,
+      "end": 25.2624,
+      "speed": 1.0,
+      "seed": 41003,
+      "audio": "helicoptere/dissym.wav",
+      "sha256": "b030932d703c0827a84dc8d520bb93b6f48a9771c458906f0e6ba81577db3de3"
+    },
+    {
+      "id": "cyclic",
+      "text": "Inclinez le disque : la poussée bascule. L'appareil avance au lieu de monter.",
+      "start": 26.3,
+      "duration": 4.6137,
+      "end": 30.9137,
+      "speed": 1.0,
+      "seed": 41004,
+      "audio": "helicoptere/cyclic.wav",
+      "sha256": "8dbe9051233a26d1cf50cea4e489661fae59b694c279a79d5d05f6994c51bcff"
+    },
+    {
+      "id": "torque",
+      "text": "Le rotor pousse le fuselage dans l'autre sens. Le rotor de queue annule ce couple.",
+      "start": 33.1,
+      "duration": 5.5386,
+      "end": 38.6386,
+      "speed": 1.0,
+      "seed": 41005,
+      "audio": "helicoptere/torque.wav",
+      "sha256": "2a4aa09129ae54549f7234720f784df985cbf15b411415f2d61507ddba847f27"
+    },
+    {
+      "id": "autorot",
+      "text": "Et si le moteur s'arrêtait ? Le rotor tourne encore, poussé par l'air qui monte.",
+      "start": 40.0,
+      "duration": 4.6637,
+      "end": 44.6637,
+      "speed": 1.0,
+      "seed": 41006,
+      "audio": "helicoptere/autorot.wav",
+      "sha256": "77b1ac24c9e6b4f048dec08723f82f5a9b3975d8a40456f25b6da7f4b777fb8a"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "duration": 75,
+  "beats": [
+    {
+      "id": "hook",
+      "slot": [
+        0.2,
+        4.4
+      ],
+      "text": "Marc voit dans le noir. Le jour, presque plus rien.",
+      "source": "règle fictive ; conséquence : vision de bâtonnets seule, comme l'achromatopsie complète (cécité de jour)"
+    },
+    {
+      "id": "night",
+      "slot": [
+        4.8,
+        10.4
+      ],
+      "text": "Minuit, panne de courant. Julien est aveugle. Marc, lui, voit tout.",
+      "source": "mise en scène",
+      "seed": 31201
+    },
+    {
+      "id": "eyes",
+      "slot": [
+        10.8,
+        16.0
+      ],
+      "text": "Julien allume son téléphone. Marc a des yeux de chat !",
+      "source": "reflet du tapetum lucidum (eyeshine) : la lumière renvoyée et non absorbée ressort de l'œil ; jaune-vert chez le chat",
+      "seed": 31202
+    },
+    {
+      "id": "mirror",
+      "slot": [
+        16.4,
+        23.2
+      ],
+      "text": "Derrière sa rétine, une couche miroir renvoie la lumière une deuxième fois.",
+      "source": "tapetum lucidum : couche réfléchissante derrière la rétine qui renvoie la lumière à travers les photorécepteurs (Ollivier et al., Veterinary Ophthalmology, 2004)"
+    },
+    {
+      "id": "rods",
+      "slot": [
+        23.6,
+        30.2
+      ],
+      "text": "Et sa rétine est pleine de bâtonnets : les cellules de la nuit.",
+      "source": "rétine humaine : ≈ 92 millions de bâtonnets pour 4,6 millions de cônes (Curcio et al., J. Comp. Neurol., 1990) ; règle fictive : 100 % de bâtonnets"
+    },
+    {
+      "id": "gray",
+      "slot": [
+        30.6,
+        36.2
+      ],
+      "text": "Mais les bâtonnets ne voient pas les couleurs. Tout est gris.",
+      "source": "un seul pigment (rhodopsine) : vision scotopique sans couleurs ; les achromates complets voient en noir, blanc et gris (GeneReviews, Achromatopsia)"
+    },
+    {
+      "id": "blur",
+      "slot": [
+        36.6,
+        42.0
+      ],
+      "text": "Et ils voient flou : il colle son téléphone contre son nez.",
+      "source": "acuité des achromates complets : 20/200 ou moins, soit environ dix fois moins net (GeneReviews, Achromatopsia)"
+    },
+    {
+      "id": "dawn",
+      "slot": [
+        42.4,
+        48.8
+      ],
+      "text": "Le soleil se lève. Un million de fois plus lumineux que la lune.",
+      "source": "éclairement : pleine lune ≈ 0,1 lux, plein soleil ≈ 100 000 lux ; 100 000 / 0,1 = 10⁶ (ordre de grandeur)"
+    },
+    {
+      "id": "dazzle",
+      "slot": [
+        49.2,
+        55.6
+      ],
+      "text": "Ses bâtonnets saturent. L'image devient blanche. Marc est ébloui, presque aveugle.",
+      "source": "les bâtonnets saturent en lumière de jour (Aguilar et Stiles, 1954) ; photophobie extrême et « cécité de jour » des achromates (University of Arizona, Inherited Eye Disorders)"
+    },
+    {
+      "id": "glasses",
+      "slot": [
+        56.0,
+        61.4
+      ],
+      "text": "Comme les personnes achromates, il sort avec des lunettes presque noires.",
+      "source": "verres très foncés ou filtrants contre la photophobie (GeneReviews, Achromatopsia ; NORD)"
+    },
+    {
+      "id": "owl",
+      "slot": [
+        61.8,
+        66.6
+      ],
+      "text": "Il dort le jour. Il vit la nuit. Comme une chouette.",
+      "source": "conséquence (mise en scène) ; rétine des chouettes très riche en bâtonnets"
+    },
+    {
+      "id": "punch",
+      "slot": [
+        67.0,
+        70.2
+      ],
+      "text": "Voir la nuit, c'est perdre le jour.",
+      "source": "chute"
+    },
+    {
+      "id": "cta",
+      "slot": [
+        70.8,
+        74.6
+      ],
+      "text": "Et toi : tu vivrais la nuit, sans couleurs ?",
+      "source": "question finale"
+    }
+  ]
+}

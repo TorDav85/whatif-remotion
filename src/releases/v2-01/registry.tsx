@@ -28,7 +28,7 @@ const dimensions = (c: {fps: number; width: number; height: number; duration: nu
   fps: c.fps, width: c.width, height: c.height, durationInFrames: Math.round(c.duration * c.fps),
 });
 const timeline = readTimeline(compiled);
-const sources: Story[] = [
+const explicitSources: Story[] = [
   {id: 'MarcGeant', component: Story0, ...dimensions(Config0)},
   {id: 'MarcMini', component: Story1, ...dimensions(Config1)},
   {id: 'AsteroideParis', component: Story2, ...dimensions(Config2)},
@@ -38,7 +38,12 @@ const sources: Story[] = [
   {id: 'BusCold', component: Story6, ...dimensions(Config6)},
   {id: 'CafeCold', component: Story7, ...dimensions(Config7)},
   {id: 'CafeColdV2', component: Story8, ...dimensions(Config8)},
-  ...videos,
+];
+const explicitIds = new Set(explicitSources.map((source) => source.id));
+const sources: Story[] = [
+  ...explicitSources,
+  // Les overrides explicites priment sur le catalogue : sinon deux compositions -V201 de même id.
+  ...videos.filter((video) => !explicitIds.has(video.id)),
   {id: 'AudioFirstBridge', component: AudioFirstBridge, ...timelineMetadata(timeline), defaultProps: {timeline}},
 ];
 const finish = (Component: React.ComponentType<any>): React.FC<any> => {

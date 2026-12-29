@@ -1,0 +1,18 @@
+{
+  "duration": 75,
+  "beats": [
+    {"id": "hook", "slot": [0.2, 4.6], "text": "Marc poste une vidéo par jour depuis un an. Toujours douze vues.", "source": "règle fictive"},
+    {"id": "blame", "slot": [5.0, 10.2], "text": "Il accuse l'algorithme, l'heure de publication, et même la couleur de son tee-shirt.", "source": "mise en scène"},
+    {"id": "open", "seed": 41202, "slot": [10.6, 15.0], "text": "Regarde comment commence sa vidéo : salut tout le monde, alors aujourd'hui...", "source": "mise en scène"},
+    {"id": "swipe", "slot": [15.4, 21.4], "text": "Trop tard. Sur un fil, on décide en quelques secondes si on reste, ou si on fait défiler.", "source": "ordre de grandeur assumé ; YouTube Studio mesure pour chaque Short la part « regardé / balayé » (viewed vs. swiped away)"},
+    {"id": "signal", "slot": [21.8, 27.2], "text": "Et c'est ce que la plateforme observe : est-ce qu'on reste ? Est-ce qu'on regarde jusqu'au bout ?", "source": "TikTok Newsroom, « How TikTok recommends videos #ForYou », 18 juin 2020 : regarder une vidéo du début à la fin est un signal d'intérêt fort, pondéré davantage"},
+    {"id": "buy", "slot": [27.6, 30.8], "text": "Alors Marc a une idée : il achète dix mille abonnés.", "source": "mise en scène"},
+    {"id": "nothing", "seed": 41306, "slot": [31.2, 37.6], "text": "Résultat : rien. TikTok l'écrit noir sur blanc : le nombre d'abonnés n'est pas un critère direct.", "source": "TikTok Newsroom, 18 juin 2020 : « neither follower count nor whether the account has had previous high-performing videos are direct factors »"},
+    {"id": "fake", "seed": 41307, "slot": [38.0, 43.4], "text": "Pire : ces faux comptes ne regardent jamais ses vidéos. Et c'est interdit par le règlement.", "source": "raisonnement (des comptes inactifs ne génèrent aucun visionnage) ; Règles communautaires TikTok, section intégrité et authenticité : faux engagement interdit"},
+    {"id": "julien", "slot": [43.8, 48.4], "text": "Julien regarde sa vidéo trois secondes, puis lui dit : commence par la fin.", "source": "mise en scène"},
+    {"id": "redo", "slot": [48.8, 55.6], "text": "Marc refait sa vidéo. Première seconde : les dominos tombent. Il explique après.", "source": "mise en scène"},
+    {"id": "climb", "slot": [56.0, 61.6], "text": "Les gens restent. La plateforme la montre à d'autres. Puis à d'autres encore.", "source": "même source TikTok 2020 : les interactions (dont le visionnage complet) pilotent la recommandation ; chiffres de vues à l'écran fictifs"},
+    {"id": "punch", "slot": [62.0, 67.2], "text": "Le problème, ce n'était pas l'algorithme. C'était ses trois premières secondes.", "source": "chute"},
+    {"id": "cta", "slot": [67.6, 70.8], "text": "Et toi, au bout de combien de secondes tu fais défiler ?", "source": "question finale"}
+  ]
+}
