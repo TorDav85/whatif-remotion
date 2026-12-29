@@ -1,0 +1,13 @@
+{
+  "duration": 45,
+  "beats": [
+    {"id": "hook", "seed": 52100, "slot": [0.2, 4.6], "text": "Deux cent mille tonnes à bord. Et pourtant, ce géant d'acier flotte.", "source": "MSC Irina (2023) : 399,99 m × 61,3 m, 24 346 EVP, port en lourd ≈ 240 000 t selon les sources (gCaptain, Offshore Energy) ; « plus de 200 000 t » arrondi prudent"},
+    {"id": "steel", "seed": 52301, "slot": [5.0, 10.4], "text": "L'acier est près de huit fois plus dense que l'eau. Un bloc plein irait droit au fond.", "source": "acier ≈ 7 850 kg/m³, eau de mer ≈ 1 025 kg/m³ → 7 850 ÷ 1 025 ≈ 7,7"},
+    {"id": "push", "slot": [10.8, 16.0], "text": "Mais l'eau pousse vers le haut. Autant que le poids de l'eau écartée par la coque.", "source": "principe d'Archimède : poussée = ρ_eau × g × volume immergé"},
+    {"id": "air", "seed": 52303, "slot": [16.4, 22.6], "text": "Le secret : sa coque est creuse, pleine d'air. Au total, il est moins dense que l'eau.", "source": "un corps flotte si sa masse ÷ son volume extérieur < 1 025 kg/m³ ; la coque est une peau d'acier autour d'un grand volume d'air et de cargaison"},
+    {"id": "load", "slot": [22.8, 28.6], "text": "Chaque conteneur l'enfonce un peu. Deux cents tonnes de plus : un centimètre.", "source": "tonnes par centimètre d'immersion = 1,025 t/m³ × surface de flottaison × 0,01 m ; flottaison ≈ 0,8–0,9 × 400 m × 61 m ≈ 19 500–22 000 m² → ≈ 200–225 t/cm (ordre de grandeur)"},
+    {"id": "line", "seed": 52305, "slot": [29.0, 34.4], "text": "Jusqu'à une marque sur la coque : la ligne de charge. Au-delà, c'est interdit.", "source": "marque de franc-bord (Plimsoll) : Convention internationale sur les lignes de charge, 1966 (OMI)"},
+    {"id": "leak", "slot": [34.8, 40.6], "text": "Mais si la coque se perce, l'eau prend la place de l'air. Et là, il coule.", "source": "l'eau qui envahit la coque ajoute du poids sans ajouter de volume extérieur : la poussée ne compense plus (mise en scène simplifiée, sans cloisons étanches)"},
+    {"id": "end", "slot": [41.0, 44.6], "text": "Et un bateau en béton, il flotterait ?", "source": "question finale ; des navires en béton armé ont réellement navigué (ex. SS Faith, 1918)"}
+  ]
+}

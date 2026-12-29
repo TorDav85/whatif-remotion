@@ -1,0 +1,50 @@
+{
+  "slug": "marc-percer",
+  "title": "Et si Marc comprenait enfin pourquoi il ne perce pas ?",
+  "composition": "MarcPercer",
+  "source": "out/marc-percer/marc-percer-75s.mp4",
+  "coverTime": 2.4,
+  "description": "365 vidéos, 12 vues. Marc accuse l'algorithme… jusqu'à ce que Julien regarde ses trois premières secondes. Sources : TikTok Newsroom, « How TikTok recommends videos #ForYou » (18 juin 2020) ; règles communautaires TikTok (faux engagement).",
+  "hashtags": "#etsi #whatif #tiktok #algorithme #createur",
+  "hookVariant": "danger annoncé",
+  "editVariant": "original",
+  "durationSeconds": 75,
+  "publications": [
+    {
+      "platform": "youtube-shorts",
+      "url": null,
+      "publishedAt": null,
+      "metrics": {
+        "views": null,
+        "engagedViews": null,
+        "stayedToWatchPct": null,
+        "averageViewDurationSeconds": null,
+        "averagePercentageViewed": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "subscribersGained": null
+      }
+    },
+    {
+      "platform": "tiktok",
+      "url": null,
+      "publishedAt": null,
+      "metrics": {
+        "views": null,
+        "averageWatchTimeSeconds": null,
+        "watchedFullVideoPct": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
+        "newFollowers": null
+      }
+    }
+  ],
+  "dropOffs": [],
+  "coverHighlight": [
+    "Marc",
+    "perce"
+  ]
+}

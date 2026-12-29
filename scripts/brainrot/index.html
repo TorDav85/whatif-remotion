@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Brainrot Studio · Dans cette ville</title>
+    <link rel="stylesheet" href="/studio.css" />
+    <script type="module" src="/app.mjs"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <div class="brand"><span class="logo" data-icon="video"></span>Brainrot Studio</div>
+        <div class="tools">
+          <span id="status">Mode local</span><button id="history" aria-label="Historique" data-icon="history">Historique</button
+          ><button class="ink" id="export" aria-label="Exporter le ZIP" data-icon="download">Exporter le ZIP</button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="hero">
+        <svg class="sky" viewBox="0 0 1200 200" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+          <defs>
+            <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.25" fill="#4186ce" /></pattern>
+            <pattern id="windows" width="16" height="22" patternUnits="userSpaceOnUse">
+              <rect x="3" y="6" width="8" height="11" fill="#c6f4ff" />
+            </pattern>
+            <path
+              id="city"
+              d="M0 94h38v25h54V87h55v78h42v-42h31v22h87v-35h47v35h64v-13h46v29h53v-46h35V78h32v-20h17v20h31v82h54v-36h33v35h55v-43h47v55h120v-50h80V93h47v55h60V88h41v-21h53v85h40v-43h32v-32h55v140H0Z"
+            />
+            <path id="spark" d="M0 -23Q3 -3 18 0Q3 3 0 23Q-3 3 -18 0Q-3 -3 0 -23Z" stroke="#1b1925" stroke-width="3" fill="#fff" />
+          </defs>
+          <path
+            fill="#fff"
+            opacity=".8"
+            d="M-20 100q10-53 53-41q34-50 74-8q33-1 35 25q33 0 40 24ZM428 139q10-29 36-25q20-48 59-21q44-53 82 7q47-11 60 39ZM994 98q16-45 63-28q30-65 76-19q17-42 71-25v72Z"
+          />
+          <use href="#city" fill="#589fe3" opacity=".75" />
+          <use href="#city" fill="url(#windows)" opacity=".55" />
+          <path fill="url(#dots)" opacity=".38" d="M0 0h490L0 89Zm1200 0H830l370 95ZM0 200v-55l440 55Zm1200 0v-72l-488 72Z" />
+          <use href="#spark" transform="translate(550 48) rotate(9) scale(.8)" />
+          <use href="#spark" transform="translate(1115 60) scale(.55)" />
+          <use href="#spark" transform="translate(35 149) scale(.65)" />
+          <path d="M692 11l-50 31 21 5-28 33 65-42-24-3Z" fill="#ffdb39" stroke="#211b29" stroke-width="3" stroke-linejoin="round" />
+        </svg>
+        <div class="heroText">
+          <div class="tag">Série · Marc &amp; Momo</div>
+          <h1>Dans cette <em>ville…</em></h1>
+        </div>
+        <img src="/duo.webp" alt="Marc surpris et Momo, le singe en rollers de la série" />
+      </div>
+      <div class="layout">
+        <aside>
+          <form id="form" class="card">
+            <h2 data-icon="sliders">Nouvel épisode</h2>
+            <fieldset id="fields">
+              <label for="tone">Style du récit</label>
+              <select id="tone">
+                <option value="suspense">Suspense · Mystère et révélation</option>
+                <option value="classic">Comédie · Règle absurde et gag</option>
+              </select>
+              <div class="row">
+                <label for="rule">La règle de la ville</label
+                ><button type="button" class="link" id="shuffle" data-icon="dice">Au hasard</button>
+              </div>
+              <textarea required id="rule" rows="3" maxlength="240" placeholder="Dans cette ville, personne n’a le droit de…"></textarea>
+              <div id="chips"></div>
+              <label for="twist">Détail ou chute <small>Facultatif</small></label>
+              <textarea id="twist" rows="2" maxlength="450" placeholder="Ex. Le maire cache un secret dans ses chaussures…"></textarea>
+              <div class="label">Durée cible</div>
+              <div class="choice">
+                <label><input type="radio" name="seconds" value="45" /><span>45 s</span></label
+                ><label><input type="radio" name="seconds" value="80" checked /><span>1 min 20</span></label>
+                <label id="long"><input type="radio" name="seconds" value="160" /><span>2 min 40</span></label>
+              </div>
+              <label for="mode">Écriture</label>
+              <select id="mode">
+                <option value="instant">Instantanée · Scénarios du studio</option>
+                <option value="ai">Idée libre · Qwen local</option>
+              </select>
+              <button type="submit" class="primary" data-icon="spark">Générer l’épisode</button>
+              <details class="external">
+                <summary>Utiliser un autre assistant</summary>
+                <p>Copie le prompt, puis colle la réponse JSON de ton assistant ici.</p>
+                <button type="button" class="link" data-icon="copy" id="writing">Copier le prompt d’écriture</button>
+                <textarea id="json" aria-label="Réponse JSON" rows="3" maxlength="40000" placeholder="Colle la réponse JSON…"></textarea>
+                <button id="import" type="button">Importer l’épisode</button>
+              </details>
+            </fieldset>
+            <div id="running" hidden><span id="progress" role="status"></span><button type="button" id="cancel">Annuler</button></div>
+            <p role="alert" id="error"></p>
+          </form>
+        </aside>
+        <section class="card result">
+          <nav aria-label="Contenu de l’épisode">
+            <button data-tab="script" data-icon="script">Script</button>
+            <button data-tab="prompts" data-icon="video">Prompts vidéo</button>
+            <button data-tab="realisation" data-icon="clap">Réalisation</button>
+          </nav>
+          <div class="content">
+            <div class="row top">
+              <div class="stats"><span data-icon="time" id="time"></span><span id="words"></span><span id="plans"></span></div>
+              <button id="copy" data-icon="copy">Copier</button>
+            </div>
+            <div id="warning" role="alert"></div>
+            <label id="thread"><input id="show-notes" type="checkbox" /> Afficher le fil du suspense <small>Hors voix off</small></label>
+            <div id="script"></div>
+            <div id="prompts" hidden></div>
+            <div id="realisation" hidden>
+              <h2>Prompt pour Remotion</h2>
+              <p>À coller dans ton assistant de code, à la racine du projet. Le script et les indications de chaque plan sont inclus.</p>
+              <pre id="master"></pre>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+    <dialog>
+      <div class="row">
+        <h2>Historique local</h2>
+        <button aria-label="Fermer" id="close" data-icon="close"></button>
+      </div>
+      <p>Les 20 derniers épisodes de ce navigateur, modifications comprises.</p>
+      <div id="drafts"></div>
+    </dialog>
+    <div role="status" id="toast" hidden></div>
+  </body>
+</html>

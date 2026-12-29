@@ -1,0 +1,820 @@
+{
+ "source": "voice.json",
+ "method": "faster-whisper-small-word-timestamps",
+ "maxWords": 5,
+ "maxChars": 26,
+ "segments": [
+  {
+   "start": 0.1,
+   "end": 0.9,
+   "text": "Et si la gravité de",
+   "beat": "hook"
+  },
+  {
+   "start": 0.9,
+   "end": 2.64,
+   "text": "Marc s'inversait ?",
+   "beat": "hook"
+  },
+  {
+   "start": 2.64,
+   "end": 3.68,
+   "text": "Direction :",
+   "beat": "hook"
+  },
+  {
+   "start": 3.68,
+   "end": 4.18,
+   "text": "le ciel.",
+   "beat": "hook"
+  },
+  {
+   "start": 4.8,
+   "end": 5.28,
+   "text": "Il lâche.",
+   "beat": "let"
+  },
+  {
+   "start": 6.0,
+   "end": 6.9,
+   "text": "Dix secondes plus tard,",
+   "beat": "let"
+  },
+  {
+   "start": 7.44,
+   "end": 8.74,
+   "text": "il dépasse déjà la tour",
+   "beat": "let"
+  },
+  {
+   "start": 8.74,
+   "end": 9.06,
+   "text": "Eiffel.",
+   "beat": "let"
+  },
+  {
+   "start": 10.2,
+   "end": 10.78,
+   "text": "L'air le freine,",
+   "beat": "speed"
+  },
+  {
+   "start": 10.78,
+   "end": 12.52,
+   "text": "comme un parachutiste.",
+   "beat": "speed"
+  },
+  {
+   "start": 13.12,
+   "end": 14.38,
+   "text": "Une minute :",
+   "beat": "speed"
+  },
+  {
+   "start": 14.38,
+   "end": 15.3,
+   "text": "trois kilomètres.",
+   "beat": "speed"
+  },
+  {
+   "start": 15.8,
+   "end": 17.7,
+   "text": "Cinq kilomètres et demi :",
+   "beat": "half"
+  },
+  {
+   "start": 17.7,
+   "end": 19.4,
+   "text": "la moitié de l'air est",
+   "beat": "half"
+  },
+  {
+   "start": 19.4,
+   "end": 19.88,
+   "text": "sous ses pieds.",
+   "beat": "half"
+  },
+  {
+   "start": 21.2,
+   "end": 21.92,
+   "text": "Plus haut que le mont",
+   "beat": "everest"
+  },
+  {
+   "start": 21.92,
+   "end": 23.08,
+   "text": "Everest.",
+   "beat": "everest"
+  },
+  {
+   "start": 23.08,
+   "end": 24.06,
+   "text": "Sans oxygène,",
+   "beat": "everest"
+  },
+  {
+   "start": 24.68,
+   "end": 25.68,
+   "text": "il lui reste deux minutes.",
+   "beat": "everest"
+  },
+  {
+   "start": 26.6,
+   "end": 27.3,
+   "text": "Dix kilomètres,",
+   "beat": "plane"
+  },
+  {
+   "start": 27.88,
+   "end": 29.76,
+   "text": "moins cinquante degrés,",
+   "beat": "plane"
+  },
+  {
+   "start": 29.76,
+   "end": 31.12,
+   "text": "il croise un avion de",
+   "beat": "plane"
+  },
+  {
+   "start": 31.12,
+   "end": 31.28,
+   "text": "ligne.",
+   "beat": "plane"
+  },
+  {
+   "start": 31.8,
+   "end": 33.3,
+   "text": "Dix-neuf kilomètres,",
+   "beat": "armstrong"
+  },
+  {
+   "start": 33.3,
+   "end": 34.92,
+   "text": "la limite d'Armstrong :",
+   "beat": "armstrong"
+  },
+  {
+   "start": 34.92,
+   "end": 36.18,
+   "text": "sa salive se met à",
+   "beat": "armstrong"
+  },
+  {
+   "start": 36.18,
+   "end": 36.54,
+   "text": "bouillir.",
+   "beat": "armstrong"
+  },
+  {
+   "start": 37.2,
+   "end": 38.4,
+   "text": "Cent kilomètres,",
+   "beat": "space"
+  },
+  {
+   "start": 38.4,
+   "end": 39.6,
+   "text": "l'espace ;",
+   "beat": "space"
+  },
+  {
+   "start": 39.6,
+   "end": 40.52,
+   "text": "plus rien ne le retient,",
+   "beat": "space"
+  },
+  {
+   "start": 41.08,
+   "end": 41.86,
+   "text": "il ne redescendra jamais.",
+   "beat": "space"
+  },
+  {
+   "start": 42.4,
+   "end": 42.76,
+   "text": "Toi,",
+   "beat": "end"
+  },
+  {
+   "start": 43.06,
+   "end": 44.12,
+   "text": "tu aurais lâché ?",
+   "beat": "end"
+  }
+ ],
+ "words": [
+  {
+   "beat": "hook",
+   "text": "Et",
+   "start": 0.1,
+   "end": 0.18
+  },
+  {
+   "beat": "hook",
+   "text": "si",
+   "start": 0.18,
+   "end": 0.28
+  },
+  {
+   "beat": "hook",
+   "text": "la",
+   "start": 0.28,
+   "end": 0.42
+  },
+  {
+   "beat": "hook",
+   "text": "gravité",
+   "start": 0.42,
+   "end": 0.78
+  },
+  {
+   "beat": "hook",
+   "text": "de",
+   "start": 0.78,
+   "end": 0.9
+  },
+  {
+   "beat": "hook",
+   "text": "Marc",
+   "start": 0.9,
+   "end": 1.48
+  },
+  {
+   "beat": "hook",
+   "text": "s'inversait",
+   "start": 1.48,
+   "end": 2.06
+  },
+  {
+   "beat": "hook",
+   "text": "?",
+   "start": 2.06,
+   "end": 2.64
+  },
+  {
+   "beat": "hook",
+   "text": "Direction",
+   "start": 2.64,
+   "end": 3.1
+  },
+  {
+   "beat": "hook",
+   "text": ":",
+   "start": 3.1,
+   "end": 3.68
+  },
+  {
+   "beat": "hook",
+   "text": "le",
+   "start": 3.68,
+   "end": 4.0
+  },
+  {
+   "beat": "hook",
+   "text": "ciel.",
+   "start": 4.0,
+   "end": 4.18
+  },
+  {
+   "beat": "let",
+   "text": "Il",
+   "start": 4.8,
+   "end": 4.88
+  },
+  {
+   "beat": "let",
+   "text": "lâche.",
+   "start": 4.88,
+   "end": 5.28
+  },
+  {
+   "beat": "let",
+   "text": "Dix",
+   "start": 6.0,
+   "end": 6.18
+  },
+  {
+   "beat": "let",
+   "text": "secondes",
+   "start": 6.18,
+   "end": 6.48
+  },
+  {
+   "beat": "let",
+   "text": "plus",
+   "start": 6.48,
+   "end": 6.62
+  },
+  {
+   "beat": "let",
+   "text": "tard,",
+   "start": 6.62,
+   "end": 6.9
+  },
+  {
+   "beat": "let",
+   "text": "il",
+   "start": 7.44,
+   "end": 7.8
+  },
+  {
+   "beat": "let",
+   "text": "dépasse",
+   "start": 7.8,
+   "end": 8.16
+  },
+  {
+   "beat": "let",
+   "text": "déjà",
+   "start": 8.16,
+   "end": 8.4
+  },
+  {
+   "beat": "let",
+   "text": "la",
+   "start": 8.4,
+   "end": 8.56
+  },
+  {
+   "beat": "let",
+   "text": "tour",
+   "start": 8.56,
+   "end": 8.74
+  },
+  {
+   "beat": "let",
+   "text": "Eiffel.",
+   "start": 8.74,
+   "end": 9.06
+  },
+  {
+   "beat": "speed",
+   "text": "L'air",
+   "start": 10.2,
+   "end": 10.32
+  },
+  {
+   "beat": "speed",
+   "text": "le",
+   "start": 10.32,
+   "end": 10.44
+  },
+  {
+   "beat": "speed",
+   "text": "freine,",
+   "start": 10.44,
+   "end": 10.78
+  },
+  {
+   "beat": "speed",
+   "text": "comme",
+   "start": 10.78,
+   "end": 11.68
+  },
+  {
+   "beat": "speed",
+   "text": "un",
+   "start": 11.68,
+   "end": 11.8
+  },
+  {
+   "beat": "speed",
+   "text": "parachutiste.",
+   "start": 11.8,
+   "end": 12.52
+  },
+  {
+   "beat": "speed",
+   "text": "Une",
+   "start": 13.12,
+   "end": 13.36
+  },
+  {
+   "beat": "speed",
+   "text": "minute",
+   "start": 13.36,
+   "end": 13.74
+  },
+  {
+   "beat": "speed",
+   "text": ":",
+   "start": 13.74,
+   "end": 14.38
+  },
+  {
+   "beat": "speed",
+   "text": "trois",
+   "start": 14.38,
+   "end": 14.74
+  },
+  {
+   "beat": "speed",
+   "text": "kilomètres.",
+   "start": 14.74,
+   "end": 15.3
+  },
+  {
+   "beat": "half",
+   "text": "Cinq",
+   "start": 15.8,
+   "end": 16.14
+  },
+  {
+   "beat": "half",
+   "text": "kilomètres",
+   "start": 16.14,
+   "end": 16.62
+  },
+  {
+   "beat": "half",
+   "text": "et",
+   "start": 16.62,
+   "end": 16.7
+  },
+  {
+   "beat": "half",
+   "text": "demi",
+   "start": 16.7,
+   "end": 16.92
+  },
+  {
+   "beat": "half",
+   "text": ":",
+   "start": 16.92,
+   "end": 17.7
+  },
+  {
+   "beat": "half",
+   "text": "la",
+   "start": 17.7,
+   "end": 17.94
+  },
+  {
+   "beat": "half",
+   "text": "moitié",
+   "start": 17.94,
+   "end": 18.26
+  },
+  {
+   "beat": "half",
+   "text": "de",
+   "start": 18.26,
+   "end": 18.4
+  },
+  {
+   "beat": "half",
+   "text": "l'air",
+   "start": 18.4,
+   "end": 18.8
+  },
+  {
+   "beat": "half",
+   "text": "est",
+   "start": 18.8,
+   "end": 19.4
+  },
+  {
+   "beat": "half",
+   "text": "sous",
+   "start": 19.4,
+   "end": 19.52
+  },
+  {
+   "beat": "half",
+   "text": "ses",
+   "start": 19.52,
+   "end": 19.68
+  },
+  {
+   "beat": "half",
+   "text": "pieds.",
+   "start": 19.68,
+   "end": 19.88
+  },
+  {
+   "beat": "everest",
+   "text": "Plus",
+   "start": 21.2,
+   "end": 21.32
+  },
+  {
+   "beat": "everest",
+   "text": "haut",
+   "start": 21.32,
+   "end": 21.5
+  },
+  {
+   "beat": "everest",
+   "text": "que",
+   "start": 21.5,
+   "end": 21.64
+  },
+  {
+   "beat": "everest",
+   "text": "le",
+   "start": 21.64,
+   "end": 21.74
+  },
+  {
+   "beat": "everest",
+   "text": "mont",
+   "start": 21.74,
+   "end": 21.92
+  },
+  {
+   "beat": "everest",
+   "text": "Everest.",
+   "start": 21.92,
+   "end": 23.08
+  },
+  {
+   "beat": "everest",
+   "text": "Sans",
+   "start": 23.08,
+   "end": 23.42
+  },
+  {
+   "beat": "everest",
+   "text": "oxygène,",
+   "start": 23.42,
+   "end": 24.06
+  },
+  {
+   "beat": "everest",
+   "text": "il",
+   "start": 24.68,
+   "end": 24.94
+  },
+  {
+   "beat": "everest",
+   "text": "lui",
+   "start": 24.94,
+   "end": 25.04
+  },
+  {
+   "beat": "everest",
+   "text": "reste",
+   "start": 25.04,
+   "end": 25.26
+  },
+  {
+   "beat": "everest",
+   "text": "deux",
+   "start": 25.26,
+   "end": 25.48
+  },
+  {
+   "beat": "everest",
+   "text": "minutes.",
+   "start": 25.48,
+   "end": 25.68
+  },
+  {
+   "beat": "plane",
+   "text": "Dix",
+   "start": 26.6,
+   "end": 26.78
+  },
+  {
+   "beat": "plane",
+   "text": "kilomètres,",
+   "start": 26.78,
+   "end": 27.3
+  },
+  {
+   "beat": "plane",
+   "text": "moins",
+   "start": 27.88,
+   "end": 28.28
+  },
+  {
+   "beat": "plane",
+   "text": "cinquante",
+   "start": 28.28,
+   "end": 28.72
+  },
+  {
+   "beat": "plane",
+   "text": "degrés,",
+   "start": 28.72,
+   "end": 29.76
+  },
+  {
+   "beat": "plane",
+   "text": "il",
+   "start": 29.76,
+   "end": 29.96
+  },
+  {
+   "beat": "plane",
+   "text": "croise",
+   "start": 29.96,
+   "end": 30.46
+  },
+  {
+   "beat": "plane",
+   "text": "un",
+   "start": 30.46,
+   "end": 30.7
+  },
+  {
+   "beat": "plane",
+   "text": "avion",
+   "start": 30.7,
+   "end": 31.0
+  },
+  {
+   "beat": "plane",
+   "text": "de",
+   "start": 31.0,
+   "end": 31.12
+  },
+  {
+   "beat": "plane",
+   "text": "ligne.",
+   "start": 31.12,
+   "end": 31.28
+  },
+  {
+   "beat": "armstrong",
+   "text": "Dix-neuf",
+   "start": 31.8,
+   "end": 32.55
+  },
+  {
+   "beat": "armstrong",
+   "text": "kilomètres,",
+   "start": 32.55,
+   "end": 33.3
+  },
+  {
+   "beat": "armstrong",
+   "text": "la",
+   "start": 33.3,
+   "end": 33.48
+  },
+  {
+   "beat": "armstrong",
+   "text": "limite",
+   "start": 33.48,
+   "end": 33.72
+  },
+  {
+   "beat": "armstrong",
+   "text": "d'Armstrong",
+   "start": 33.72,
+   "end": 34.32
+  },
+  {
+   "beat": "armstrong",
+   "text": ":",
+   "start": 34.32,
+   "end": 34.92
+  },
+  {
+   "beat": "armstrong",
+   "text": "sa",
+   "start": 34.92,
+   "end": 35.32
+  },
+  {
+   "beat": "armstrong",
+   "text": "salive",
+   "start": 35.32,
+   "end": 35.74
+  },
+  {
+   "beat": "armstrong",
+   "text": "se",
+   "start": 35.74,
+   "end": 35.92
+  },
+  {
+   "beat": "armstrong",
+   "text": "met",
+   "start": 35.92,
+   "end": 36.04
+  },
+  {
+   "beat": "armstrong",
+   "text": "à",
+   "start": 36.04,
+   "end": 36.18
+  },
+  {
+   "beat": "armstrong",
+   "text": "bouillir.",
+   "start": 36.18,
+   "end": 36.54
+  },
+  {
+   "beat": "space",
+   "text": "Cent",
+   "start": 37.2,
+   "end": 37.8
+  },
+  {
+   "beat": "space",
+   "text": "kilomètres,",
+   "start": 37.8,
+   "end": 38.4
+  },
+  {
+   "beat": "space",
+   "text": "l'espace",
+   "start": 38.4,
+   "end": 39.0
+  },
+  {
+   "beat": "space",
+   "text": ";",
+   "start": 39.0,
+   "end": 39.6
+  },
+  {
+   "beat": "space",
+   "text": "plus",
+   "start": 39.6,
+   "end": 39.82
+  },
+  {
+   "beat": "space",
+   "text": "rien",
+   "start": 39.82,
+   "end": 39.98
+  },
+  {
+   "beat": "space",
+   "text": "ne",
+   "start": 39.98,
+   "end": 40.1
+  },
+  {
+   "beat": "space",
+   "text": "le",
+   "start": 40.1,
+   "end": 40.16
+  },
+  {
+   "beat": "space",
+   "text": "retient,",
+   "start": 40.16,
+   "end": 40.52
+  },
+  {
+   "beat": "space",
+   "text": "il",
+   "start": 41.08,
+   "end": 41.16
+  },
+  {
+   "beat": "space",
+   "text": "ne",
+   "start": 41.16,
+   "end": 41.28
+  },
+  {
+   "beat": "space",
+   "text": "redescendra",
+   "start": 41.28,
+   "end": 41.76
+  },
+  {
+   "beat": "space",
+   "text": "jamais.",
+   "start": 41.76,
+   "end": 41.86
+  },
+  {
+   "beat": "end",
+   "text": "Toi,",
+   "start": 42.4,
+   "end": 42.76
+  },
+  {
+   "beat": "end",
+   "text": "tu",
+   "start": 43.06,
+   "end": 43.6
+  },
+  {
+   "beat": "end",
+   "text": "aurais",
+   "start": 43.6,
+   "end": 43.8
+  },
+  {
+   "beat": "end",
+   "text": "lâché",
+   "start": 43.8,
+   "end": 44.08
+  },
+  {
+   "beat": "end",
+   "text": "?",
+   "start": 44.08,
+   "end": 44.12
+  }
+ ]
+}

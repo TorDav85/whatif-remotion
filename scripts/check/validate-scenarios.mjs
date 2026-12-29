@@ -5,6 +5,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {spawnSync} from 'node:child_process';
+import {
+  timingSchema, narrationSchema, voiceSchema, publicationSchema, describeIssues,
+} from '../../src/core/schemas.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const catalog = JSON.parse(fs.readFileSync(path.join(root, 'src/videos/catalog.json'), 'utf8'));
@@ -121,6 +124,44 @@ for (const item of catalog) {
   if (verify) warn(slug, `${verify.length} affirmation(s) "verify": true à contrôler avant publication`);
 }
 
+// Forme des JSON d'épisode (contrats partagés src/core/schemas.mjs) : timing, narration, voice,
+// publication. Les contrôles sémantiques existants (durées WAV, créneaux, chevauchements…) restent
+// ci-dessous ; on ajoute ici la validation de forme et la cohérence narration.json ↔ timing.json.
+const SHAPE_SCHEMAS = [
+  ['timing.json', timingSchema],
+  ['narration.json', narrationSchema],
+  ['voice.json', voiceSchema],
+  ['publication.json', publicationSchema],
+];
+for (const dir of fs.readdirSync(path.join(root, 'src/videos'))) {
+  if (only && dir !== only) continue;
+  const base = path.join(root, 'src/videos', dir);
+  if (!fs.statSync(base).isDirectory()) continue;
+  const parsed = {};
+  for (const [name, schema] of SHAPE_SCHEMAS) {
+    const file = path.join(base, name);
+    if (!fs.existsSync(file)) continue;
+    try {
+      parsed[name] = JSON.parse(fs.readFileSync(file, 'utf8'));
+    } catch (e) {
+      err(dir, `${name} illisible : ${e.message}`);
+      continue;
+    }
+    const result = schema.safeParse(parsed[name]);
+    if (!result.success) {
+      for (const message of describeIssues(result.error)) err(dir, `forme ${name} invalide · ${message}`);
+    }
+  }
+  const narration = parsed['narration.json'];
+  const timing = parsed['timing.json'];
+  if (narration !== undefined && timing !== undefined && num(timing.duration)) {
+    if (!num(narration.duration)) err(dir, `narration.duration manquante (timing.json annonce ${timing.duration} s)`);
+    else if (Math.abs(narration.duration - timing.duration) > 1e-6) {
+      err(dir, `narration.duration (${narration.duration} s) ≠ timing.json (${timing.duration} s)`);
+    }
+  }
+}
+
 // Vidéos à narration fixe (narration.json + voice.json : série Marc, bus, café, polar…) :
 // chaque piste doit exister et tenir dans son créneau sans chevaucher la suivante.
 for (const dir of fs.readdirSync(path.join(root, 'src/videos'))) {
@@ -129,8 +170,14 @@ for (const dir of fs.readdirSync(path.join(root, 'src/videos'))) {
   const narrationFile = path.join(base, 'narration.json');
   const voiceFile = path.join(base, 'voice.json');
   if (!fs.existsSync(narrationFile) || !fs.existsSync(voiceFile)) continue;
-  const narration = JSON.parse(fs.readFileSync(narrationFile, 'utf8'));
-  const voice = JSON.parse(fs.readFileSync(voiceFile, 'utf8'));
+  let narration;
+  let voice;
+  try {
+    narration = JSON.parse(fs.readFileSync(narrationFile, 'utf8'));
+    voice = JSON.parse(fs.readFileSync(voiceFile, 'utf8'));
+  } catch {
+    continue; // JSON illisible : déjà signalé par la validation de forme ci-dessus.
+  }
   const slots = Object.fromEntries((narration.beats ?? []).filter((b) => Array.isArray(b.slot)).map((b) => [b.id, b.slot]));
   const files = [voice.ambience, ...(voice.beats ?? []).map((b) => b.audio)].filter(Boolean);
   const missing = files.filter((f) => wavSeconds(path.join(root, 'public', f)) === null);

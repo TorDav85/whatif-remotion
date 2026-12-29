@@ -1,0 +1,32 @@
+{
+  "slug": "poule-oeuf",
+  "title": "Et si on regardait un œuf se former dans la poule ?",
+  "composition": "PouleOeuf",
+  "source": "out/poule-oeuf/poule-oeuf-31s.mp4",
+  "coverTime": 1.0,
+  "coverHighlight": [
+    "ŒUF",
+    "POULE"
+  ],
+  "description": "25 heures pour un œuf, même sans coq 🥚 Jaune, blanc, membranes, coquille : tout se passe dans un seul tube. Et toi : l'œuf ou la poule ?",
+  "hashtags": "#poule #oeuf #science #apprendresurtiktok #animaux",
+  "notice": "",
+  "hookVariant": "chiffre choc",
+  "editVariant": "tiktok-31s",
+  "durationSeconds": 31,
+  "publications": [
+    {
+      "platform": "youtube-shorts",
+      "url": null,
+      "publishedAt": null,
+      "metrics": {}
+    },
+    {
+      "platform": "tiktok",
+      "url": null,
+      "publishedAt": null,
+      "metrics": {}
+    }
+  ],
+  "dropOffs": []
+}

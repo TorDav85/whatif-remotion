@@ -7,9 +7,13 @@ import {Scene3D as InternetOff} from '../videos/internet-off/Scene3D';
 import {Scene3D as MarcCongel} from '../videos/marc-congel/Scene3D';
 import {Scene3D as MarcDeuxLunes} from '../videos/marc-deux-lunes/Scene3D';
 import {Scene3D as MarcBranchies} from '../videos/marc-branchies/Scene3D';
+import {Scene3D as MarcPercer} from '../videos/marc-percer/Scene3D';
+import {Scene3D as PorteConteneurs} from '../videos/porte-conteneurs/Scene3D';
+import {Scene3D as PouleOeuf} from '../videos/poule-oeuf/Scene3D';
 import {Scene3D as MarcNoix} from '../videos/marc-noix/Scene3D';
 import {Scene3D as MarcInsomnie} from '../videos/marc-insomnie/Scene3D';
 import {Scene3D as MarcInvisible} from '../videos/marc-invisible/Scene3D';
+import {Scene3D as MarcNoir} from '../videos/marc-noir/Scene3D';
 import {Scene3D as MarcFour} from '../videos/marc-four/Scene3D';
 import {Scene3D as MarcGeant} from '../videos/marc-geant/Scene3D';
 import {Scene3D as MarcMini} from '../videos/marc-mini/Scene3D';
@@ -20,6 +24,10 @@ import {Scene3D as MarcSoif} from '../videos/marc-soif/Scene3D';
 import {Scene3D as OiseauHauteTension} from '../videos/oiseau-haute-tension/Scene3D';
 import {Scene3D as AvionPortance} from '../videos/avion-portance/Scene3D';
 import {Scene3D as Tunnelier} from '../videos/tunnelier/Scene3D';
+import {Scene3D as FoudreAvion} from '../videos/foudre-avion/Scene3D';
+import {Scene3D as Helicoptere} from '../videos/helicoptere/Scene3D';
+import {Scene3D as MarcGravite} from '../videos/marc-gravite/Scene3D';
+import {Scene3D as MarcIaOui} from '../videos/marc-ia-oui/Scene3D';
 import {checkTitle} from '../core/publication-names.mjs';
 import {SAFE} from '../shared/ui/PlatformSafeArea';
 
@@ -32,9 +40,13 @@ const SCENES: Record<string, {Scene: React.FC<{t: number}>; logDepth?: boolean; 
   'marc-congel': {Scene: MarcCongel},
   'marc-deux-lunes': {Scene: MarcDeuxLunes},
   'marc-branchies': {Scene: MarcBranchies},
+  'marc-percer': {Scene: (p) => <MarcPercer {...p} cover />},
+  'porte-conteneurs': {Scene: (p) => <PorteConteneurs {...p} frame={Math.round(p.t * 30)} />, flat: true},
+  'poule-oeuf': {Scene: (p) => <PouleOeuf {...p} frame={Math.round(p.t * 30)} />, flat: true},
   'marc-noix': {Scene: (p) => <MarcNoix {...p} cover />},
   'marc-insomnie': {Scene: MarcInsomnie},
   'marc-invisible': {Scene: MarcInvisible},
+  'marc-noir': {Scene: MarcNoir},
   'marc-four': {Scene: MarcFour},
   'marc-geant': {Scene: (p) => <MarcGeant {...p} clearStreet />, logDepth: true},
   'marc-geant-court': {Scene: (p) => <MarcGeant {...p} clearStreet />, logDepth: true},
@@ -46,6 +58,10 @@ const SCENES: Record<string, {Scene: React.FC<{t: number}>; logDepth?: boolean; 
   'oiseau-haute-tension': {Scene: ({t}) => <OiseauHauteTension t={t} frame={Math.round(t * 30)} />, flat: true},
   'avion-portance': {Scene: ({t}) => <AvionPortance t={t} frame={Math.round(t * 30)} />, flat: true},
   'tunnelier': {Scene: ({t}) => <Tunnelier t={t} frame={Math.round(t * 30)} />, flat: true},
+  'foudre-avion': {Scene: ({t}) => <FoudreAvion t={t} frame={Math.round(t * 30)} />, flat: true},
+  'helicoptere': {Scene: ({t}) => <Helicoptere t={t} frame={Math.round(t * 30)} />, flat: true},
+  'marc-gravite': {Scene: MarcGravite},
+  'marc-ia-oui': {Scene: MarcIaOui},
 };
 export const COVER_SLUGS = Object.keys(SCENES);
 

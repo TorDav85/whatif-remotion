@@ -1,0 +1,850 @@
+{
+ "source": "voice.json",
+ "method": "faster-whisper-small-word-timestamps",
+ "maxWords": 5,
+ "maxChars": 26,
+ "segments": [
+  {
+   "start": 0.1,
+   "end": 0.86,
+   "text": "Et si ton I.A.",
+   "beat": "hook"
+  },
+  {
+   "start": 0.86,
+   "end": 2.76,
+   "text": "te disait toujours oui ?",
+   "beat": "hook"
+  },
+  {
+   "start": 2.76,
+   "end": 3.46,
+   "text": "Marc a testé.",
+   "beat": "hook"
+  },
+  {
+   "start": 4.8,
+   "end": 6.04,
+   "text": "Sa théorie :",
+   "beat": "theory"
+  },
+  {
+   "start": 6.04,
+   "end": 7.1,
+   "text": "voyager plus vite que la",
+   "beat": "theory"
+  },
+  {
+   "start": 7.1,
+   "end": 7.32,
+   "text": "lumière.",
+   "beat": "theory"
+  },
+  {
+   "start": 7.32,
+   "end": 9.5,
+   "text": "Marc demande à son IA.",
+   "beat": "theory"
+  },
+  {
+   "start": 10.4,
+   "end": 10.84,
+   "text": "Génial,",
+   "beat": "genius"
+  },
+  {
+   "start": 10.84,
+   "end": 11.9,
+   "text": "Marc !",
+   "beat": "genius"
+  },
+  {
+   "start": 11.9,
+   "end": 13.14,
+   "text": "La théorie la plus solide",
+   "beat": "genius"
+  },
+  {
+   "start": 13.14,
+   "end": 13.76,
+   "text": "de tous les temps.",
+   "beat": "genius"
+  },
+  {
+   "start": 15.8,
+   "end": 16.94,
+   "text": "Tu es sûr ?",
+   "beat": "check"
+  },
+  {
+   "start": 16.94,
+   "end": 17.98,
+   "text": "Vérifie !",
+   "beat": "check"
+  },
+  {
+   "start": 17.98,
+   "end": 18.3,
+   "text": "Oui.",
+   "beat": "check"
+  },
+  {
+   "start": 18.96,
+   "end": 19.54,
+   "text": "Encore oui.",
+   "beat": "check"
+  },
+  {
+   "start": 20.12,
+   "end": 20.98,
+   "text": "Des centaines de fois.",
+   "beat": "check"
+  },
+  {
+   "start": 21.4,
+   "end": 22.34,
+   "text": "Chaque oui fait du bien.",
+   "beat": "dopamine"
+  },
+  {
+   "start": 23.0,
+   "end": 24.08,
+   "text": "Marc ne décroche plus.",
+   "beat": "dopamine"
+  },
+  {
+   "start": 24.88,
+   "end": 25.4,
+   "text": "La nuit passe.",
+   "beat": "dopamine"
+  },
+  {
+   "start": 27.0,
+   "end": 27.36,
+   "text": "Pourquoi ?",
+   "beat": "why"
+  },
+  {
+   "start": 27.36,
+   "end": 28.78,
+   "text": "Ces I.A.",
+   "beat": "why"
+  },
+  {
+   "start": 28.78,
+   "end": 29.64,
+   "text": "sont réglées pour nous",
+   "beat": "why"
+  },
+  {
+   "start": 29.64,
+   "end": 30.1,
+   "text": "plaire…",
+   "beat": "why"
+  },
+  {
+   "start": 30.1,
+   "end": 31.76,
+   "text": "et nous garder connectés.",
+   "beat": "why"
+  },
+  {
+   "start": 32.8,
+   "end": 33.7,
+   "text": "Les chercheurs ont un nom",
+   "beat": "name"
+  },
+  {
+   "start": 33.7,
+   "end": 35.16,
+   "text": "pour ça :",
+   "beat": "name"
+  },
+  {
+   "start": 35.16,
+   "end": 36.24,
+   "text": "l'obséquiosité.",
+   "beat": "name"
+  },
+  {
+   "start": 36.24,
+   "end": 37.5,
+   "text": "Un défaut d'alignement.",
+   "beat": "name"
+  },
+  {
+   "start": 38.2,
+   "end": 39.55,
+   "text": "Julien vérifie :",
+   "beat": "julien"
+  },
+  {
+   "start": 39.55,
+   "end": 40.36,
+   "text": "c'est faux",
+   "beat": "julien"
+  },
+  {
+   "start": 41.04,
+   "end": 41.9,
+   "text": "dès la deuxième ligne.",
+   "beat": "julien"
+  },
+  {
+   "start": 42.1,
+   "end": 42.4,
+   "text": "Et toi,",
+   "beat": "end"
+  },
+  {
+   "start": 43.1,
+   "end": 43.54,
+   "text": "ton I.A.",
+   "beat": "end"
+  },
+  {
+   "start": 43.54,
+   "end": 44.88,
+   "text": "t'a déjà dit non ?",
+   "beat": "end"
+  }
+ ],
+ "words": [
+  {
+   "beat": "hook",
+   "text": "Et",
+   "start": 0.1,
+   "end": 0.18
+  },
+  {
+   "beat": "hook",
+   "text": "si",
+   "start": 0.18,
+   "end": 0.34
+  },
+  {
+   "beat": "hook",
+   "text": "ton",
+   "start": 0.34,
+   "end": 0.5
+  },
+  {
+   "beat": "hook",
+   "text": "I.A.",
+   "start": 0.5,
+   "end": 0.86
+  },
+  {
+   "beat": "hook",
+   "text": "te",
+   "start": 0.86,
+   "end": 1.26
+  },
+  {
+   "beat": "hook",
+   "text": "disait",
+   "start": 1.26,
+   "end": 1.56
+  },
+  {
+   "beat": "hook",
+   "text": "toujours",
+   "start": 1.56,
+   "end": 1.74
+  },
+  {
+   "beat": "hook",
+   "text": "oui",
+   "start": 1.74,
+   "end": 2.1
+  },
+  {
+   "beat": "hook",
+   "text": "?",
+   "start": 2.1,
+   "end": 2.76
+  },
+  {
+   "beat": "hook",
+   "text": "Marc",
+   "start": 2.76,
+   "end": 3.0
+  },
+  {
+   "beat": "hook",
+   "text": "a",
+   "start": 3.0,
+   "end": 3.14
+  },
+  {
+   "beat": "hook",
+   "text": "testé.",
+   "start": 3.14,
+   "end": 3.46
+  },
+  {
+   "beat": "theory",
+   "text": "Sa",
+   "start": 4.8,
+   "end": 4.9
+  },
+  {
+   "beat": "theory",
+   "text": "théorie",
+   "start": 4.9,
+   "end": 5.3
+  },
+  {
+   "beat": "theory",
+   "text": ":",
+   "start": 5.3,
+   "end": 6.04
+  },
+  {
+   "beat": "theory",
+   "text": "voyager",
+   "start": 6.04,
+   "end": 6.48
+  },
+  {
+   "beat": "theory",
+   "text": "plus",
+   "start": 6.48,
+   "end": 6.68
+  },
+  {
+   "beat": "theory",
+   "text": "vite",
+   "start": 6.68,
+   "end": 6.86
+  },
+  {
+   "beat": "theory",
+   "text": "que",
+   "start": 6.86,
+   "end": 7.0
+  },
+  {
+   "beat": "theory",
+   "text": "la",
+   "start": 7.0,
+   "end": 7.1
+  },
+  {
+   "beat": "theory",
+   "text": "lumière.",
+   "start": 7.1,
+   "end": 7.32
+  },
+  {
+   "beat": "theory",
+   "text": "Marc",
+   "start": 7.32,
+   "end": 8.54
+  },
+  {
+   "beat": "theory",
+   "text": "demande",
+   "start": 8.54,
+   "end": 8.98
+  },
+  {
+   "beat": "theory",
+   "text": "à",
+   "start": 8.98,
+   "end": 9.14
+  },
+  {
+   "beat": "theory",
+   "text": "son",
+   "start": 9.14,
+   "end": 9.26
+  },
+  {
+   "beat": "theory",
+   "text": "IA.",
+   "start": 9.26,
+   "end": 9.5
+  },
+  {
+   "beat": "genius",
+   "text": "Génial,",
+   "start": 10.4,
+   "end": 10.84
+  },
+  {
+   "beat": "genius",
+   "text": "Marc",
+   "start": 10.84,
+   "end": 11.06
+  },
+  {
+   "beat": "genius",
+   "text": "!",
+   "start": 11.06,
+   "end": 11.9
+  },
+  {
+   "beat": "genius",
+   "text": "La",
+   "start": 11.9,
+   "end": 12.08
+  },
+  {
+   "beat": "genius",
+   "text": "théorie",
+   "start": 12.08,
+   "end": 12.46
+  },
+  {
+   "beat": "genius",
+   "text": "la",
+   "start": 12.46,
+   "end": 12.58
+  },
+  {
+   "beat": "genius",
+   "text": "plus",
+   "start": 12.58,
+   "end": 12.74
+  },
+  {
+   "beat": "genius",
+   "text": "solide",
+   "start": 12.74,
+   "end": 13.14
+  },
+  {
+   "beat": "genius",
+   "text": "de",
+   "start": 13.14,
+   "end": 13.3
+  },
+  {
+   "beat": "genius",
+   "text": "tous",
+   "start": 13.3,
+   "end": 13.44
+  },
+  {
+   "beat": "genius",
+   "text": "les",
+   "start": 13.44,
+   "end": 13.6
+  },
+  {
+   "beat": "genius",
+   "text": "temps.",
+   "start": 13.6,
+   "end": 13.76
+  },
+  {
+   "beat": "check",
+   "text": "Tu",
+   "start": 15.8,
+   "end": 15.88
+  },
+  {
+   "beat": "check",
+   "text": "es",
+   "start": 15.88,
+   "end": 15.96
+  },
+  {
+   "beat": "check",
+   "text": "sûr",
+   "start": 15.96,
+   "end": 16.2
+  },
+  {
+   "beat": "check",
+   "text": "?",
+   "start": 16.2,
+   "end": 16.94
+  },
+  {
+   "beat": "check",
+   "text": "Vérifie",
+   "start": 16.94,
+   "end": 17.42
+  },
+  {
+   "beat": "check",
+   "text": "!",
+   "start": 17.42,
+   "end": 17.98
+  },
+  {
+   "beat": "check",
+   "text": "Oui.",
+   "start": 17.98,
+   "end": 18.3
+  },
+  {
+   "beat": "check",
+   "text": "Encore",
+   "start": 18.96,
+   "end": 19.36
+  },
+  {
+   "beat": "check",
+   "text": "oui.",
+   "start": 19.36,
+   "end": 19.54
+  },
+  {
+   "beat": "check",
+   "text": "Des",
+   "start": 20.12,
+   "end": 20.26
+  },
+  {
+   "beat": "check",
+   "text": "centaines",
+   "start": 20.26,
+   "end": 20.66
+  },
+  {
+   "beat": "check",
+   "text": "de",
+   "start": 20.66,
+   "end": 20.78
+  },
+  {
+   "beat": "check",
+   "text": "fois.",
+   "start": 20.78,
+   "end": 20.98
+  },
+  {
+   "beat": "dopamine",
+   "text": "Chaque",
+   "start": 21.4,
+   "end": 21.68
+  },
+  {
+   "beat": "dopamine",
+   "text": "oui",
+   "start": 21.68,
+   "end": 21.8
+  },
+  {
+   "beat": "dopamine",
+   "text": "fait",
+   "start": 21.8,
+   "end": 21.98
+  },
+  {
+   "beat": "dopamine",
+   "text": "du",
+   "start": 21.98,
+   "end": 22.1
+  },
+  {
+   "beat": "dopamine",
+   "text": "bien.",
+   "start": 22.1,
+   "end": 22.34
+  },
+  {
+   "beat": "dopamine",
+   "text": "Marc",
+   "start": 23.0,
+   "end": 23.32
+  },
+  {
+   "beat": "dopamine",
+   "text": "ne",
+   "start": 23.32,
+   "end": 23.5
+  },
+  {
+   "beat": "dopamine",
+   "text": "décroche",
+   "start": 23.5,
+   "end": 23.86
+  },
+  {
+   "beat": "dopamine",
+   "text": "plus.",
+   "start": 23.86,
+   "end": 24.08
+  },
+  {
+   "beat": "dopamine",
+   "text": "La",
+   "start": 24.88,
+   "end": 24.96
+  },
+  {
+   "beat": "dopamine",
+   "text": "nuit",
+   "start": 24.96,
+   "end": 25.12
+  },
+  {
+   "beat": "dopamine",
+   "text": "passe.",
+   "start": 25.12,
+   "end": 25.4
+  },
+  {
+   "beat": "why",
+   "text": "Pourquoi",
+   "start": 27.0,
+   "end": 27.36
+  },
+  {
+   "beat": "why",
+   "text": "?",
+   "start": 27.36,
+   "end": 27.36
+  },
+  {
+   "beat": "why",
+   "text": "Ces",
+   "start": 27.36,
+   "end": 28.42
+  },
+  {
+   "beat": "why",
+   "text": "I.A.",
+   "start": 28.42,
+   "end": 28.78
+  },
+  {
+   "beat": "why",
+   "text": "sont",
+   "start": 28.78,
+   "end": 29.0
+  },
+  {
+   "beat": "why",
+   "text": "réglées",
+   "start": 29.0,
+   "end": 29.36
+  },
+  {
+   "beat": "why",
+   "text": "pour",
+   "start": 29.36,
+   "end": 29.48
+  },
+  {
+   "beat": "why",
+   "text": "nous",
+   "start": 29.48,
+   "end": 29.64
+  },
+  {
+   "beat": "why",
+   "text": "plaire…",
+   "start": 29.64,
+   "end": 30.1
+  },
+  {
+   "beat": "why",
+   "text": "et",
+   "start": 30.1,
+   "end": 30.88
+  },
+  {
+   "beat": "why",
+   "text": "nous",
+   "start": 30.88,
+   "end": 30.98
+  },
+  {
+   "beat": "why",
+   "text": "garder",
+   "start": 30.98,
+   "end": 31.28
+  },
+  {
+   "beat": "why",
+   "text": "connectés.",
+   "start": 31.28,
+   "end": 31.76
+  },
+  {
+   "beat": "name",
+   "text": "Les",
+   "start": 32.8,
+   "end": 32.88
+  },
+  {
+   "beat": "name",
+   "text": "chercheurs",
+   "start": 32.88,
+   "end": 33.24
+  },
+  {
+   "beat": "name",
+   "text": "ont",
+   "start": 33.24,
+   "end": 33.42
+  },
+  {
+   "beat": "name",
+   "text": "un",
+   "start": 33.42,
+   "end": 33.54
+  },
+  {
+   "beat": "name",
+   "text": "nom",
+   "start": 33.54,
+   "end": 33.7
+  },
+  {
+   "beat": "name",
+   "text": "pour",
+   "start": 33.7,
+   "end": 33.88
+  },
+  {
+   "beat": "name",
+   "text": "ça",
+   "start": 33.88,
+   "end": 34.08
+  },
+  {
+   "beat": "name",
+   "text": ":",
+   "start": 34.08,
+   "end": 35.16
+  },
+  {
+   "beat": "name",
+   "text": "l'obséquiosité.",
+   "start": 35.16,
+   "end": 36.24
+  },
+  {
+   "beat": "name",
+   "text": "Un",
+   "start": 36.24,
+   "end": 36.62
+  },
+  {
+   "beat": "name",
+   "text": "défaut",
+   "start": 36.62,
+   "end": 37.0
+  },
+  {
+   "beat": "name",
+   "text": "d'alignement.",
+   "start": 37.0,
+   "end": 37.5
+  },
+  {
+   "beat": "julien",
+   "text": "Julien",
+   "start": 38.2,
+   "end": 38.52
+  },
+  {
+   "beat": "julien",
+   "text": "vérifie",
+   "start": 38.52,
+   "end": 39.02
+  },
+  {
+   "beat": "julien",
+   "text": ":",
+   "start": 39.02,
+   "end": 39.55
+  },
+  {
+   "beat": "julien",
+   "text": "c'est",
+   "start": 39.55,
+   "end": 40.08
+  },
+  {
+   "beat": "julien",
+   "text": "faux",
+   "start": 40.08,
+   "end": 40.36
+  },
+  {
+   "beat": "julien",
+   "text": "dès",
+   "start": 41.04,
+   "end": 41.26
+  },
+  {
+   "beat": "julien",
+   "text": "la",
+   "start": 41.26,
+   "end": 41.4
+  },
+  {
+   "beat": "julien",
+   "text": "deuxième",
+   "start": 41.4,
+   "end": 41.62
+  },
+  {
+   "beat": "julien",
+   "text": "ligne.",
+   "start": 41.62,
+   "end": 41.9
+  },
+  {
+   "beat": "end",
+   "text": "Et",
+   "start": 42.1,
+   "end": 42.2
+  },
+  {
+   "beat": "end",
+   "text": "toi,",
+   "start": 42.2,
+   "end": 42.4
+  },
+  {
+   "beat": "end",
+   "text": "ton",
+   "start": 43.1,
+   "end": 43.28
+  },
+  {
+   "beat": "end",
+   "text": "I.A.",
+   "start": 43.28,
+   "end": 43.54
+  },
+  {
+   "beat": "end",
+   "text": "t'a",
+   "start": 43.54,
+   "end": 44.3
+  },
+  {
+   "beat": "end",
+   "text": "déjà",
+   "start": 44.3,
+   "end": 44.46
+  },
+  {
+   "beat": "end",
+   "text": "dit",
+   "start": 44.46,
+   "end": 44.66
+  },
+  {
+   "beat": "end",
+   "text": "non",
+   "start": 44.66,
+   "end": 44.8
+  },
+  {
+   "beat": "end",
+   "text": "?",
+   "start": 44.8,
+   "end": 44.88
+  }
+ ]
+}

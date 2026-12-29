@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vidéo avec Qwen local"
+  short_description: "Nouvel épisode « Et si… ? » dont Qwen 3.5 écrit les fichiers"
+  default_prompt: "Utilise $video-qwen pour créer un épisode « Et si… » sur ce sujet en déléguant à Qwen."

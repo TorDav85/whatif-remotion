@@ -31,8 +31,17 @@ jobs:
       - name: Valider les scénarios
         run: npm run validate
 
+      - name: Parité du catalogue
+        run: npm run check:catalog
+
       - name: Typage
         run: npm run typecheck
+
+      - name: Typage des tests
+        run: npm run typecheck:tests
+
+      - name: Lint
+        run: npm run lint
 
       - name: Tests caméra, ville et release
         run: npm run test:city

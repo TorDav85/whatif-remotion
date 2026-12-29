@@ -1,0 +1,85 @@
+{
+  "duration": 45,
+  "beats": [
+    {
+      "id": "hook",
+      "slot": [
+        0.1,
+        4.4
+      ],
+      "text": "Et si la gravité de Marc s'inversait ? Direction : le ciel.",
+      "seed": 34101
+    },
+    {
+      "id": "let",
+      "slot": [
+        4.8,
+        9.8
+      ],
+      "text": "Il lâche. Dix secondes plus tard, il dépasse déjà la tour Eiffel.",
+      "source": "h(10 s) = vt²/g · ln cosh(g·t/vt) ≈ 344 m avec vt = 55 m/s ; tour Eiffel 330 m"
+    },
+    {
+      "id": "speed",
+      "slot": [
+        10.2,
+        15.4
+      ],
+      "text": "L'air le freine, comme un parachutiste. Une minute : trois kilomètres.",
+      "source": "Vitesse limite d'un parachutiste à plat ≈ 200 km/h (55 m/s) ; h(60 s) ≈ 3,1 km"
+    },
+    {
+      "id": "half",
+      "slot": [
+        15.8,
+        20.8
+      ],
+      "text": "Cinq kilomètres et demi : la moitié de l'air est sous ses pieds.",
+      "source": "Atmosphère type : pression ≈ 505 hPa à 5,5 km, la moitié de la pression au sol"
+    },
+    {
+      "id": "everest",
+      "slot": [
+        21.2,
+        26.2
+      ],
+      "text": "Plus haut que le mont Everest. Sans oxygène, il lui reste deux minutes.",
+      "source": "Everest 8 849 m ; temps de conscience utile ≈ 2 à 3 min vers 8 500 m, 1 à 2 min à 9 100 m (FAA, AC 61-107B)"
+    },
+    {
+      "id": "plane",
+      "slot": [
+        26.6,
+        31.4
+      ],
+      "text": "Dix kilomètres, moins cinquante degrés, il croise un avion de ligne.",
+      "source": "Atmosphère type : −50 °C à 10 km ; altitude de croisière des avions de ligne 10–12 km"
+    },
+    {
+      "id": "armstrong",
+      "slot": [
+        31.8,
+        36.8
+      ],
+      "text": "Dix-neuf kilomètres, la limite d'Armstrong : sa salive se met à bouillir.",
+      "source": "Limite d'Armstrong ≈ 18–19 km : pression 6,3 kPa, l'eau bout à 37 °C"
+    },
+    {
+      "id": "space",
+      "slot": [
+        37.2,
+        42
+      ],
+      "text": "Cent kilomètres, l'espace ; plus rien ne le retient, il ne redescendra jamais.",
+      "source": "Ligne de Kármán, 100 km ; sa gravité inversée l'éloigne de la Terre"
+    },
+    {
+      "id": "end",
+      "slot": [
+        42.4,
+        44.8
+      ],
+      "text": "Toi, tu aurais lâché ?"
+    }
+  ]
+}

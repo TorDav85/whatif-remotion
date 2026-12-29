@@ -31,6 +31,17 @@ Chaque section renvoie au **skill** qui détaille la méthode (`.claude/skills/`
 
 ## 1. Démarrer
 
+### Brainrot Studio · Dans cette ville…
+
+Double-clique sur [Brainrot.cmd](Brainrot.cmd) sous Windows ou lance `npm run brainrot` après installation des dépendances.
+Ouvre [le studio local](http://127.0.0.1:4317) et garde le terminal ouvert. Ctrl+C arrête le studio.
+
+- **Pour essayer le suspense**, choisis « Le dernier bus », « La course » ou « La photo », puis génère une version de 45 s, 1 min 20 ou 2 min 40. Relance la même histoire à la même durée pour lire la seconde fin. Le mode comédie propose quatre autres histoires en 45 s et 1 min 20.
+- **Pour retravailler le rythme**, coche « Afficher le fil du suspense ». Lis la question sous chaque scène, puis vérifie où la suite y répond. Tu peux modifier ces notes de mise en scène. Elles accompagnent les prompts et restent hors de la voix off.
+- **Pour une idée libre**, écris la règle en entier, par exemple « Dans cette ville, les parapluies choisissent leur propriétaire ». Ajoute éventuellement un détail. Le studio utilise alors Ollama et `qwen3.5:4b` sur cette machine. Prévois quelques minutes sur CPU et relis le résultat. Tu peux aussi ouvrir « Utiliser un autre assistant », copier le prompt et importer la réponse JSON.
+- **Pour retravailler le résultat**, écris directement dans les séquences du script, une réplique par ligne. Modifie le décor et l’action dans « Prompts vidéo ». Les 20 derniers épisodes sont enregistrés dans le navigateur.
+- **Pour produire**, exporte le ZIP. Il contient le texte, le prompt d’écriture, les prompts vidéo, le découpage estimatif, le prompt de réalisation Remotion et `recit.json`. Ce dernier est compatible avec [la chaîne de voix blocs](scripts/blocs/voix.py) dans un nouveau dossier `src/videos/<slug>/`. Seul l’assemblage de la voix donne les vrais repères temporels. XTTS v2 est réservé à un usage non commercial.
+
 Prérequis : Node 20+ (la CI utilise Node 22), Git LFS pour les MP4 de `review/` ; pour la voix,
 Python 3.12 et idéalement une carte NVIDIA.
 
@@ -77,13 +88,15 @@ Chaque vidéo a son dossier dans `src/videos/<slug>/`, sa composition dans `src/
 | `MarcNoix` | `marc-noix` | 70 s | Et si le cerveau de Marc tenait dans une noix ? — neurones, corneille, cas de Marseille 2007 |
 | `MarcBranchies` | `marc-branchies` | 75 s | Et si Marc respirait sous l'eau ? — oxygène dissous, 50 L/min, refroidissement par les branchies |
 
-### Style hologramme (45 s chacune)
+### Style hologramme (45 à 49 s)
 
 | Composition | Slug | Titre public |
 | --- | --- | --- |
 | `OiseauHauteTension` | `oiseau-haute-tension` | Et si l'oiseau touchait le pylône ? |
 | `AvionPortance` | `avion-portance` | Et si l'avion ralentissait trop ? |
 | `Tunnelier` | `tunnelier` | Et si la terre n'était plus retenue ? |
+| `FoudreAvion` | `foudre-avion` | Et si la foudre frappait un avion ? (49 s) |
+| `Helicoptere` | `helicoptere` | Et si le moteur de l'hélicoptère s'arrêtait ? |
 
 ### Autres épisodes et bases
 
@@ -101,7 +114,7 @@ Rendus contrôlés et mesures : `review/1.10/` (tous les MP4) et `review/1.11/` 
 
 ## 3. D'un scénario à une vidéo
 
-Réserve d'idées : [50scenariomarc.txt](50scenariomarc.txt), 50 scénarios « Et si Marc… ? » au format
+Réserve d'idées : [50-scenarios-marc.txt](docs/idees/50-scenarios-marc.txt), 50 scénarios « Et si Marc… ? » au format
 `narration.json` (cinq catégories). Ce sont des **brouillons** : sur les quatre premiers produits, chacun
 contenait des erreurs factuelles ou des créneaux trop longs pour le texte. Avant de construire :
 
@@ -189,8 +202,10 @@ npm run audio:levels -- marc-noix out/marc-noix/marc-noix-70s.mp4
   les répliques de moins de 3 s).
 - Cibles : écart ≤ 3 LU entre répliques, ambiance baissée d'au moins 4 dB sous la voix, mix ≈ −16 LUFS.
 - GPU de 6 Go : si XTTS échoue au chargement, vérifier l'espace disque, puis `CUDA_VISIBLE_DEVICES=-1` force le CPU.
-- Les références vocales (`voice-samples/`) ne sont jamais versionnées ; les pistes des vidéos (`public/<slug>/`)
-  le sont, celles des anciennes bases se reconstruisent.
+- Audio généré **jamais versionné** : les prises et l'ambiance d'un épisode (`public/<slug>/*.wav`) se
+  reconstruisent avec `npm run voice:<slug>`, les références vocales (`voice-samples/`) restent locales. Seules
+  les entrées figées (`public/sfx-demo/`, `public/audio-first/bridge-demo/`) sont commitées — politique unique
+  et mesures dans [docs/nettoyage-depot.md](docs/nettoyage-depot.md).
 - Bruitages : 38 effets synthétisés en code (`npm run sfx -- --list`, feuille `{duration, cues: [{t, sfx}]}` → WAV).
   Transitions `whip`, `zoom`, `flash` avec leurs sons : [docs/transitions-et-effets-sonores.md](docs/transitions-et-effets-sonores.md),
   démo **Transitions**.
@@ -368,6 +383,13 @@ pour Codex, invocation `$<nom>`).
 | [refactor-sans-regression](.claude/skills/refactor-sans-regression/SKILL.md) | déplacer du code partagé sans changer une image |
 | [whatif-asset-expert](.claude/skills/whatif-asset-expert/SKILL.md) | assets 3D procéduraux détaillés et déterministes |
 | [editeur-ville](.claude/skills/editeur-ville/SKILL.md) | ajouter un asset, faire évoluer le générateur ou l'éditeur |
+| [delegation-qwen](.claude/skills/delegation-qwen/SKILL.md) | faire écrire un fichier par Qwen 3.5 en local (Ollama), contrôlé puis relu |
+| [video-qwen](.claude/skills/video-qwen/SKILL.md) | nouvel épisode dont Qwen écrit les fichiers ; Claude découpe, écrit Scene3D, relit |
+
+**Délégation locale** : `npm run qwen:doctor` (Ollama + modèles `qwen3.5:*`), puis
+`npm run qwen -- --out <fichier> --task-file <brief.md> --context <références>` ou
+`npm run qwen -- batch <plan.json>`. Contrôle tsc strict / lint / JSON / py_compile avec corrections
+automatiques ; journal dans `.cache/qwen/`. Détails : [scripts/qwen/delegate.mjs](scripts/qwen/delegate.mjs).
 
 ## 15. Branches, CI et versions
 
@@ -393,5 +415,5 @@ une branche dans ce dossier ; un worktree se retire avec `git worktree remove` u
 Finition 2.01 : `npm run stills:2.01`, `npm run render:2.01` (MP4 dans `out/2.01/`, cadrages conservés).
 
 **Prochaines étapes** ([détail](AMELIORATIONS.md)) : publier les épisodes prêts et comparer leur rétention par
-plateforme ; produire la suite de [50scenariomarc.txt](50scenariomarc.txt) en vérifiant chaque fait ; choisir une voix
+plateforme ; produire la suite de [50-scenarios-marc.txt](docs/idees/50-scenarios-marc.txt) en vérifiant chaque fait ; choisir une voix
 compatible avec la monétisation ; donner un titre public à Salaire 2 et 3 ; fusionner `1.12` dans `main` par Pull Request.

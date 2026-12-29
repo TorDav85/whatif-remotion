@@ -1,5 +1,6 @@
 {
   "title": "Le prochain bus",
+  "duration": 67.03333333333333,
   "beats": [
     {"id":"hook","text":"Et si la température baissait de dix degrés chaque minute ?","caption":"−10 °C chaque minute ?","pause":0.2},
     {"id":"normal","text":"À vingt degrés, Maya attend son bus, son sac jaune sur les genoux.","caption":"Une attente ordinaire.","pause":0.2},

@@ -1,0 +1,658 @@
+{
+ "source": "voice.json",
+ "method": "faster-whisper-small-word-timestamps",
+ "maxWords": 5,
+ "maxChars": 26,
+ "segments": [
+  {
+   "start": 0.05,
+   "end": 1.13,
+   "text": "Cette poule fabrique un",
+   "beat": "hook"
+  },
+  {
+   "start": 1.13,
+   "end": 2.11,
+   "text": "œuf en vingt-cinq heures.",
+   "beat": "hook"
+  },
+  {
+   "start": 2.59,
+   "end": 3.59,
+   "text": "Même sans coq.",
+   "beat": "hook"
+  },
+  {
+   "start": 3.9,
+   "end": 5.0,
+   "text": "Tout commence par le",
+   "beat": "yolk"
+  },
+  {
+   "start": 5.0,
+   "end": 5.88,
+   "text": "jaune.",
+   "beat": "yolk"
+  },
+  {
+   "start": 5.96,
+   "end": 7.28,
+   "text": "Il plonge dans un long",
+   "beat": "yolk"
+  },
+  {
+   "start": 7.28,
+   "end": 7.52,
+   "text": "tube.",
+   "beat": "yolk"
+  },
+  {
+   "start": 8.3,
+   "end": 9.0,
+   "text": "Trois heures pour le",
+   "beat": "white"
+  },
+  {
+   "start": 9.0,
+   "end": 9.26,
+   "text": "blanc.",
+   "beat": "white"
+  },
+  {
+   "start": 9.26,
+   "end": 11.44,
+   "text": "L'œuf tourne sur lui-même,",
+   "beat": "white"
+  },
+  {
+   "start": 11.44,
+   "end": 12.42,
+   "text": "comme une pelote.",
+   "beat": "white"
+  },
+  {
+   "start": 12.9,
+   "end": 13.9,
+   "text": "Une heure pour deux fines",
+   "beat": "membranes"
+  },
+  {
+   "start": 13.9,
+   "end": 14.44,
+   "text": "membranes.",
+   "beat": "membranes"
+  },
+  {
+   "start": 16.5,
+   "end": 17.28,
+   "text": "Puis vingt heures pour la",
+   "beat": "shell"
+  },
+  {
+   "start": 17.28,
+   "end": 17.7,
+   "text": "coquille.",
+   "beat": "shell"
+  },
+  {
+   "start": 18.22,
+   "end": 19.28,
+   "text": "Environ un tiers du",
+   "beat": "shell"
+  },
+  {
+   "start": 19.28,
+   "end": 20.28,
+   "text": "calcium vient de ses",
+   "beat": "shell"
+  },
+  {
+   "start": 20.28,
+   "end": 20.9,
+   "text": "propres os.",
+   "beat": "shell"
+  },
+  {
+   "start": 22.7,
+   "end": 23.24,
+   "text": "L'œuf sort.",
+   "beat": "laid"
+  },
+  {
+   "start": 23.86,
+   "end": 24.48,
+   "text": "Et moins d'une heure",
+   "beat": "laid"
+  },
+  {
+   "start": 24.48,
+   "end": 24.74,
+   "text": "après,",
+   "beat": "laid"
+  },
+  {
+   "start": 25.42,
+   "end": 26.5,
+   "text": "le jaune suivant est déjà",
+   "beat": "laid"
+  },
+  {
+   "start": 26.5,
+   "end": 26.7,
+   "text": "parti.",
+   "beat": "laid"
+  },
+  {
+   "start": 27.1,
+   "end": 27.32,
+   "text": "Alors,",
+   "beat": "end"
+  },
+  {
+   "start": 27.32,
+   "end": 29.66,
+   "text": "l'œuf ou la poule :",
+   "beat": "end"
+  },
+  {
+   "start": 29.66,
+   "end": 30.52,
+   "text": "qui était là en premier",
+   "beat": "end"
+  },
+  {
+   "start": 30.52,
+   "end": 30.58,
+   "text": "?",
+   "beat": "end"
+  }
+ ],
+ "words": [
+  {
+   "beat": "hook",
+   "text": "Cette",
+   "start": 0.05,
+   "end": 0.23
+  },
+  {
+   "beat": "hook",
+   "text": "poule",
+   "start": 0.23,
+   "end": 0.65
+  },
+  {
+   "beat": "hook",
+   "text": "fabrique",
+   "start": 0.65,
+   "end": 1.03
+  },
+  {
+   "beat": "hook",
+   "text": "un",
+   "start": 1.03,
+   "end": 1.13
+  },
+  {
+   "beat": "hook",
+   "text": "œuf",
+   "start": 1.13,
+   "end": 1.39
+  },
+  {
+   "beat": "hook",
+   "text": "en",
+   "start": 1.39,
+   "end": 1.45
+  },
+  {
+   "beat": "hook",
+   "text": "vingt-cinq",
+   "start": 1.45,
+   "end": 1.73
+  },
+  {
+   "beat": "hook",
+   "text": "heures.",
+   "start": 1.73,
+   "end": 2.11
+  },
+  {
+   "beat": "hook",
+   "text": "Même",
+   "start": 2.59,
+   "end": 2.95
+  },
+  {
+   "beat": "hook",
+   "text": "sans",
+   "start": 2.95,
+   "end": 3.23
+  },
+  {
+   "beat": "hook",
+   "text": "coq.",
+   "start": 3.23,
+   "end": 3.59
+  },
+  {
+   "beat": "yolk",
+   "text": "Tout",
+   "start": 3.9,
+   "end": 4.04
+  },
+  {
+   "beat": "yolk",
+   "text": "commence",
+   "start": 4.04,
+   "end": 4.48
+  },
+  {
+   "beat": "yolk",
+   "text": "par",
+   "start": 4.48,
+   "end": 4.82
+  },
+  {
+   "beat": "yolk",
+   "text": "le",
+   "start": 4.82,
+   "end": 5.0
+  },
+  {
+   "beat": "yolk",
+   "text": "jaune.",
+   "start": 5.0,
+   "end": 5.88
+  },
+  {
+   "beat": "yolk",
+   "text": "Il",
+   "start": 5.96,
+   "end": 6.28
+  },
+  {
+   "beat": "yolk",
+   "text": "plonge",
+   "start": 6.28,
+   "end": 6.76
+  },
+  {
+   "beat": "yolk",
+   "text": "dans",
+   "start": 6.76,
+   "end": 6.94
+  },
+  {
+   "beat": "yolk",
+   "text": "un",
+   "start": 6.94,
+   "end": 7.12
+  },
+  {
+   "beat": "yolk",
+   "text": "long",
+   "start": 7.12,
+   "end": 7.28
+  },
+  {
+   "beat": "yolk",
+   "text": "tube.",
+   "start": 7.28,
+   "end": 7.52
+  },
+  {
+   "beat": "white",
+   "text": "Trois",
+   "start": 8.3,
+   "end": 8.58
+  },
+  {
+   "beat": "white",
+   "text": "heures",
+   "start": 8.58,
+   "end": 8.72
+  },
+  {
+   "beat": "white",
+   "text": "pour",
+   "start": 8.72,
+   "end": 8.9
+  },
+  {
+   "beat": "white",
+   "text": "le",
+   "start": 8.9,
+   "end": 9.0
+  },
+  {
+   "beat": "white",
+   "text": "blanc.",
+   "start": 9.0,
+   "end": 9.26
+  },
+  {
+   "beat": "white",
+   "text": "L'œuf",
+   "start": 9.26,
+   "end": 10.34
+  },
+  {
+   "beat": "white",
+   "text": "tourne",
+   "start": 10.34,
+   "end": 10.74
+  },
+  {
+   "beat": "white",
+   "text": "sur",
+   "start": 10.74,
+   "end": 10.92
+  },
+  {
+   "beat": "white",
+   "text": "lui-même,",
+   "start": 10.92,
+   "end": 11.44
+  },
+  {
+   "beat": "white",
+   "text": "comme",
+   "start": 11.44,
+   "end": 11.88
+  },
+  {
+   "beat": "white",
+   "text": "une",
+   "start": 11.88,
+   "end": 12.04
+  },
+  {
+   "beat": "white",
+   "text": "pelote.",
+   "start": 12.04,
+   "end": 12.42
+  },
+  {
+   "beat": "membranes",
+   "text": "Une",
+   "start": 12.9,
+   "end": 13.02
+  },
+  {
+   "beat": "membranes",
+   "text": "heure",
+   "start": 13.02,
+   "end": 13.22
+  },
+  {
+   "beat": "membranes",
+   "text": "pour",
+   "start": 13.22,
+   "end": 13.4
+  },
+  {
+   "beat": "membranes",
+   "text": "deux",
+   "start": 13.4,
+   "end": 13.6
+  },
+  {
+   "beat": "membranes",
+   "text": "fines",
+   "start": 13.6,
+   "end": 13.9
+  },
+  {
+   "beat": "membranes",
+   "text": "membranes.",
+   "start": 13.9,
+   "end": 14.44
+  },
+  {
+   "beat": "shell",
+   "text": "Puis",
+   "start": 16.5,
+   "end": 16.6
+  },
+  {
+   "beat": "shell",
+   "text": "vingt",
+   "start": 16.6,
+   "end": 16.8
+  },
+  {
+   "beat": "shell",
+   "text": "heures",
+   "start": 16.8,
+   "end": 17.02
+  },
+  {
+   "beat": "shell",
+   "text": "pour",
+   "start": 17.02,
+   "end": 17.16
+  },
+  {
+   "beat": "shell",
+   "text": "la",
+   "start": 17.16,
+   "end": 17.28
+  },
+  {
+   "beat": "shell",
+   "text": "coquille.",
+   "start": 17.28,
+   "end": 17.7
+  },
+  {
+   "beat": "shell",
+   "text": "Environ",
+   "start": 18.22,
+   "end": 18.66
+  },
+  {
+   "beat": "shell",
+   "text": "un",
+   "start": 18.66,
+   "end": 18.96
+  },
+  {
+   "beat": "shell",
+   "text": "tiers",
+   "start": 18.96,
+   "end": 19.1
+  },
+  {
+   "beat": "shell",
+   "text": "du",
+   "start": 19.1,
+   "end": 19.28
+  },
+  {
+   "beat": "shell",
+   "text": "calcium",
+   "start": 19.28,
+   "end": 19.66
+  },
+  {
+   "beat": "shell",
+   "text": "vient",
+   "start": 19.66,
+   "end": 19.96
+  },
+  {
+   "beat": "shell",
+   "text": "de",
+   "start": 19.96,
+   "end": 20.1
+  },
+  {
+   "beat": "shell",
+   "text": "ses",
+   "start": 20.1,
+   "end": 20.28
+  },
+  {
+   "beat": "shell",
+   "text": "propres",
+   "start": 20.28,
+   "end": 20.68
+  },
+  {
+   "beat": "shell",
+   "text": "os.",
+   "start": 20.68,
+   "end": 20.9
+  },
+  {
+   "beat": "laid",
+   "text": "L'œuf",
+   "start": 22.7,
+   "end": 22.94
+  },
+  {
+   "beat": "laid",
+   "text": "sort.",
+   "start": 22.94,
+   "end": 23.24
+  },
+  {
+   "beat": "laid",
+   "text": "Et",
+   "start": 23.86,
+   "end": 24.02
+  },
+  {
+   "beat": "laid",
+   "text": "moins",
+   "start": 24.02,
+   "end": 24.16
+  },
+  {
+   "beat": "laid",
+   "text": "d'une",
+   "start": 24.16,
+   "end": 24.34
+  },
+  {
+   "beat": "laid",
+   "text": "heure",
+   "start": 24.34,
+   "end": 24.48
+  },
+  {
+   "beat": "laid",
+   "text": "après,",
+   "start": 24.48,
+   "end": 24.74
+  },
+  {
+   "beat": "laid",
+   "text": "le",
+   "start": 25.42,
+   "end": 25.5
+  },
+  {
+   "beat": "laid",
+   "text": "jaune",
+   "start": 25.5,
+   "end": 25.68
+  },
+  {
+   "beat": "laid",
+   "text": "suivant",
+   "start": 25.68,
+   "end": 26.12
+  },
+  {
+   "beat": "laid",
+   "text": "est",
+   "start": 26.12,
+   "end": 26.32
+  },
+  {
+   "beat": "laid",
+   "text": "déjà",
+   "start": 26.32,
+   "end": 26.5
+  },
+  {
+   "beat": "laid",
+   "text": "parti.",
+   "start": 26.5,
+   "end": 26.7
+  },
+  {
+   "beat": "end",
+   "text": "Alors,",
+   "start": 27.1,
+   "end": 27.32
+  },
+  {
+   "beat": "end",
+   "text": "l'œuf",
+   "start": 27.32,
+   "end": 28.4
+  },
+  {
+   "beat": "end",
+   "text": "ou",
+   "start": 28.4,
+   "end": 28.78
+  },
+  {
+   "beat": "end",
+   "text": "la",
+   "start": 28.78,
+   "end": 28.94
+  },
+  {
+   "beat": "end",
+   "text": "poule",
+   "start": 28.94,
+   "end": 29.56
+  },
+  {
+   "beat": "end",
+   "text": ":",
+   "start": 29.56,
+   "end": 29.66
+  },
+  {
+   "beat": "end",
+   "text": "qui",
+   "start": 29.66,
+   "end": 29.92
+  },
+  {
+   "beat": "end",
+   "text": "était",
+   "start": 29.92,
+   "end": 30.1
+  },
+  {
+   "beat": "end",
+   "text": "là",
+   "start": 30.1,
+   "end": 30.24
+  },
+  {
+   "beat": "end",
+   "text": "en",
+   "start": 30.24,
+   "end": 30.32
+  },
+  {
+   "beat": "end",
+   "text": "premier",
+   "start": 30.32,
+   "end": 30.52
+  },
+  {
+   "beat": "end",
+   "text": "?",
+   "start": 30.52,
+   "end": 30.58
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+WHATIF  /  VILLE
+Blender 5.2  •  unités métriques  •  axe Z vertical
+
+OUVRIR LA VILLE
+Ouvre Villes.blend. Le sélecteur de scènes en haut à droite permet de passer de Ma ville (651 placements) à Ville de référence (1 451 placements).
+Les objets sont classés par catégorie dans l’Outliner. La collection Horizon est masquée pour faciliter le travail. Active les icônes écran et caméra pour afficher et rendre les quartiers lointains. Leur palette est simplifiée.
+Dans la scène de référence, masque VR • haussmann-894 et active VR • Appartement de Marc pour voir son intérieur. Pour rendre l’intérieur, applique le même choix aux icônes caméra.
+
+UTILISER LES ASSETS
+Décompresse l’archive en conservant les fichiers blender_assets.cats.txt.
+Ouvre Bibliotheque/WhatIf.blend et choisis Navigateur d’assets puis Fichier actuel dans un éditeur. Tu y trouveras les 97 modèles de base, 54 variantes, l’appartement de Marc, l’Arc de triomphe et l’École militaire. Catalogue.png montre ces 154 objets sous forme de vignettes.
+Pour y accéder depuis tous tes projets, ajoute le dossier Bibliotheque dans Édition > Préférences > Chemins de fichiers > Bibliothèques d’assets.
+Pour les 909 configurations supplémentaires des villes, ouvre Villes.blend et choisis Fichier actuel dans le navigateur d’assets. Les vignettes représentent les modèles dans leur orientation locale. Chaque entrée correspond à un objet placé dans une des scènes. Les fichiers Inventaire.json et Variantes.json donnent les paramètres des modèles.
+Les textures d’enseignes sont embarquées. Utilise l’aperçu des matériaux ou le rendu pour voir leur lettrage et les éclairages de nuit.
+
+MODIFIER UN MODÈLE
+Chaque objet est un maillage éditable. Les placements identiques partagent les mêmes données de maillage. Pour modifier un seul exemplaire, clique sur le nombre d’utilisateurs du maillage dans les propriétés des données d’objet pour créer une copie indépendante.
+En mode Édition, désélectionne tout puis appuie sur L au-dessus d’une pièce pour sélectionner son îlot. Utilise P puis Sélection pour en faire un objet séparé.
+Les propriétés city_type, city_props et, dans les plans, city_id documentent la source. Elles ne pilotent pas la géométrie. Les personnages sont des poses fixes sans squelette.
+
+CAMÉRAS
+Ma ville et Démo réalisateur partagent la même disposition. Les collections Plans conservent leurs 19 plans sous forme de 38 caméras fixes, A au départ et B à l’arrivée. Les trajectoires ne sont pas animées. Les paramètres originaux figurent dans la propriété plan.
+Les vues aériennes sont rendues en mode Studio. Quartier.png utilise la caméra MV • Boulangerie avec Cycles au format 16/10.
+

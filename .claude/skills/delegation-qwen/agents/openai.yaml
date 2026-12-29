@@ -1,0 +1,4 @@
+interface:
+  display_name: "Délégation à Qwen local"
+  short_description: "Faire écrire un fichier par Qwen 3.5 (Ollama), contrôlé puis relu"
+  default_prompt: "Utilise $delegation-qwen pour faire écrire ce fichier par Qwen en local."

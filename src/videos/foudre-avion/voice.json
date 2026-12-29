@@ -1,0 +1,105 @@
+{
+  "voice": "morpheus",
+  "ambience": "foudre-avion/ambience.wav",
+  "beats": [
+    {
+      "id": "hook",
+      "text": "La foudre vient de frapper cet avion. À bord, personne n'est blessé.",
+      "start": 0.2,
+      "duration": 3.4994,
+      "end": 3.6994,
+      "speed": 1.0,
+      "seed": 84000,
+      "audio": "foudre-avion/hook.wav",
+      "sha256": "0a80555d601d57e861d36564a9967517e7dc303846c8fae07b0f941d90a7baa2"
+    },
+    {
+      "id": "freq",
+      "text": "Ça arrive à chaque avion de ligne, environ une fois par an.",
+      "start": 5.2,
+      "duration": 3.5564,
+      "end": 8.7564,
+      "speed": 1.0,
+      "seed": 84001,
+      "audio": "foudre-avion/freq.wav",
+      "sha256": "ae76ba947740dc066b6794c11d6ee1f56af9b942b5eeee16d5acf5344fa4325c"
+    },
+    {
+      "id": "power",
+      "text": "Un éclair, c'est trente mille ampères. Cinq fois plus chaud que la surface du Soleil.",
+      "start": 10.8,
+      "duration": 4.9342,
+      "end": 15.7342,
+      "speed": 1.0,
+      "seed": 84002,
+      "audio": "foudre-avion/power.wav",
+      "sha256": "2d34809247146a18ef29f09fa49af273cd7b53895aa7421d5fc30046f22723cf"
+    },
+    {
+      "id": "skin",
+      "text": "Mais le courant suit le chemin le plus facile : la peau en métal de l'avion.",
+      "start": 17.4,
+      "duration": 4.6428,
+      "end": 22.0427,
+      "speed": 1.0,
+      "seed": 84003,
+      "audio": "foudre-avion/skin.wav",
+      "sha256": "e21252e0c9a32a1b75d85316adaedd47067cfb8070f98792cab2c01c524b8702"
+    },
+    {
+      "id": "path",
+      "text": "Il entre par le nez, glisse autour de la cabine, et ressort par la queue.",
+      "start": 23.0,
+      "duration": 4.2587,
+      "end": 27.2587,
+      "speed": 1.0,
+      "seed": 84004,
+      "audio": "foudre-avion/path.wav",
+      "sha256": "7f22197761db2d7e07ed97569ac5cbede03a7fe950cd2ae9220fc2a05f2f88ff"
+    },
+    {
+      "id": "cage",
+      "text": "À l'intérieur, rien ne passe. C'est une cage de Faraday, comme dans une voiture.",
+      "start": 28.4,
+      "duration": 5.3919,
+      "end": 33.7919,
+      "speed": 1.0,
+      "seed": 84005,
+      "audio": "foudre-avion/cage.wav",
+      "sha256": "52139286d62264172e0ef563b5b3f7cc63351b2642fe3193b8b19e00f5f455a0"
+    },
+    {
+      "id": "fuel",
+      "text": "Le seul vrai danger, c'est le carburant. En mille neuf cent soixante-trois, un réservoir a explosé.",
+      "start": 34.4,
+      "duration": 5.5782,
+      "end": 39.9782,
+      "speed": 1.0,
+      "seed": 84006,
+      "audio": "foudre-avion/fuel.wav",
+      "sha256": "b8c2d08da90be1aef8897ef870b7c4d7df556a631f474b7c9770232c0d71d124"
+    },
+    {
+      "id": "fix",
+      "text": "Depuis, les réservoirs sont protégés.",
+      "start": 41.4,
+      "duration": 2.2655,
+      "end": 43.6655,
+      "speed": 1.0,
+      "seed": 84007,
+      "audio": "foudre-avion/fix.wav",
+      "sha256": "764ee8d7a3e2b56dfaaa1fafe6c8bf551a0fe71c598a11967ba7c3d2ac1379e3"
+    },
+    {
+      "id": "end",
+      "text": "Mais un avion en carbone, sans métal, il fait comment ?",
+      "start": 44.4,
+      "duration": 3.0512,
+      "end": 47.4512,
+      "speed": 1.0,
+      "seed": 84008,
+      "audio": "foudre-avion/end.wav",
+      "sha256": "b9edf634d752a6cef0e064d170084f2dc953687a0ab16c99d70373b13e557534"
+    }
+  ]
+}

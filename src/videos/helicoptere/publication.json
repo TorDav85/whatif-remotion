@@ -1,0 +1,19 @@
+{
+  "slug": "helicoptere",
+  "title": "Et si le moteur de l'hélicoptère s'arrêtait ?",
+  "composition": "Helicoptere",
+  "source": "out/helicoptere/helicoptere-45s.mp4",
+  "coverTime": 41.6,
+  "coverHighlight": ["MOTEUR", "L'HÉLICOPTÈRE"],
+  "description": "Deux tonnes et demie tenues par un toit qui tourne : pales, cyclique, rotor de queue, et l'autorotation qui sauve l'équipage.",
+  "hashtags": "#etsi #whatif #science #helicoptere #physique",
+  "notice": "",
+  "hookVariant": "paradox",
+  "editVariant": "short",
+  "durationSeconds": 45,
+  "publications": [
+    {"platform": "youtube-shorts", "url": null, "publishedAt": null, "metrics": {}},
+    {"platform": "tiktok", "url": null, "publishedAt": null, "metrics": {}}
+  ],
+  "dropOffs": []
+}

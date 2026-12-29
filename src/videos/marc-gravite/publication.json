@@ -1,0 +1,46 @@
+{
+  "slug": "marc-gravite",
+  "title": "Et si la gravité s'inversait pour Marc ?",
+  "composition": "MarcGravite",
+  "source": "out/marc-gravite/marc-gravite-45s.mp4",
+  "coverTime": 30,
+  "description": "Il lâche le lampadaire… et tombe vers le ciel. Jusqu'où montera-t-il ?",
+  "hashtags": "#etsi #whatif #science #gravite",
+  "hookVariant": null,
+  "editVariant": "original",
+  "durationSeconds": 45,
+  "publications": [
+    {
+      "platform": "youtube-shorts",
+      "url": null,
+      "publishedAt": null,
+      "metrics": {
+        "views": null,
+        "engagedViews": null,
+        "stayedToWatchPct": null,
+        "averageViewDurationSeconds": null,
+        "averagePercentageViewed": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "subscribersGained": null
+      }
+    },
+    {
+      "platform": "tiktok",
+      "url": null,
+      "publishedAt": null,
+      "metrics": {
+        "views": null,
+        "averageWatchTimeSeconds": null,
+        "watchedFullVideoPct": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
+        "newFollowers": null
+      }
+    }
+  ],
+  "dropOffs": []
+}

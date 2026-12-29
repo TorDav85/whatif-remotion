@@ -1,0 +1,15 @@
+{
+  "title": "Le bruit d’un trou noir",
+  "duration": 40,
+  "beats": [
+    {"id":"hook","slot":[0.12,4.35],"text":"Si un trou noir apparaissait dans ce parc, tu entendrais quoi ?","plan":"Paris. Dans le reflet d’une bille flottant au-dessus de l’allée, les arbres se courbent."},
+    {"id":"bille","slot":[4.55,8.35],"text":"Regarde bien. Il fait à peine deux centimètres de diamètre.","plan":"Macro sur l’horizon, graduations millimétriques."},
+    {"id":"masse","slot":[8.6,12.6],"text":"Pourtant, il pèse autant que la Terre entière.","plan":"Raccord circulaire sur la Terre. Le globe se contracte en conservant sa masse."},
+    {"id":"parc","slot":[13,16.75],"text":"Toi, tu es à cinquante mètres, au bout de l’allée.","plan":"Retour au parc, recul et repère de distance dans l’axe."},
+    {"id":"chute","slot":[17,20.8],"text":"On ralentit la scène un million de fois.","plan":"Le chronomètre part. La caméra suit la chute libre."},
+    {"id":"feuille","slot":[21,25.15],"text":"Tu vois cette feuille ? Elle tombe de côté. Et toi aussi.","plan":"Une feuille de platane pivote puis file vers le point de fuite."},
+    {"id":"maree","slot":[25.45,29.8],"text":"Le bord le plus proche tombe plus vite. La feuille se déchire.","plan":"Gros plan sur la nervure et séparation des fragments sous l’effet de marée."},
+    {"id":"chrono","slot":[30.05,34.4],"text":"En vingt microsecondes à peine, tu as traversé toute l’allée.","plan":"Accélération vers l’ombre puis coupe au noir. Arrêt du compteur."},
+    {"id":"bruit","slot":[34.65,39.75],"text":"Et le bruit ? Dans l’air, il aurait parcouru sept millimètres.","plan":"Une onde sur une règle graduée s’arrête à sept millimètres. Retour au silence."}
+  ]
+}

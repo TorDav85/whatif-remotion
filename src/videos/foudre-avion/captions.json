@@ -1,0 +1,916 @@
+{
+ "source": "voice.json",
+ "method": "faster-whisper-small-word-timestamps",
+ "maxWords": 5,
+ "maxChars": 26,
+ "segments": [
+  {
+   "start": 0.2,
+   "end": 1.2,
+   "text": "La foudre vient de frapper",
+   "beat": "hook"
+  },
+  {
+   "start": 1.2,
+   "end": 1.7,
+   "text": "cet avion.",
+   "beat": "hook"
+  },
+  {
+   "start": 2.24,
+   "end": 2.72,
+   "text": "À bord,",
+   "beat": "hook"
+  },
+  {
+   "start": 2.84,
+   "end": 3.66,
+   "text": "personne n'est blessé.",
+   "beat": "hook"
+  },
+  {
+   "start": 5.2,
+   "end": 6.36,
+   "text": "Ça arrive à chaque avion",
+   "beat": "freq"
+  },
+  {
+   "start": 6.36,
+   "end": 6.72,
+   "text": "de ligne,",
+   "beat": "freq"
+  },
+  {
+   "start": 7.38,
+   "end": 8.72,
+   "text": "environ une fois par an.",
+   "beat": "freq"
+  },
+  {
+   "start": 10.8,
+   "end": 11.32,
+   "text": "Un éclair,",
+   "beat": "power"
+  },
+  {
+   "start": 11.32,
+   "end": 12.988,
+   "text": "c'est trente mille",
+   "beat": "power"
+  },
+  {
+   "start": 12.988,
+   "end": 13.544,
+   "text": "ampères.",
+   "beat": "power"
+  },
+  {
+   "start": 13.544,
+   "end": 14.8,
+   "text": "Cinq fois plus chaud que",
+   "beat": "power"
+  },
+  {
+   "start": 14.8,
+   "end": 15.7,
+   "text": "la surface du Soleil.",
+   "beat": "power"
+  },
+  {
+   "start": 17.4,
+   "end": 18.12,
+   "text": "Mais le courant suit le",
+   "beat": "skin"
+  },
+  {
+   "start": 18.12,
+   "end": 20.06,
+   "text": "chemin le plus facile :",
+   "beat": "skin"
+  },
+  {
+   "start": 20.06,
+   "end": 21.7,
+   "text": "la peau en métal de",
+   "beat": "skin"
+  },
+  {
+   "start": 21.7,
+   "end": 22.02,
+   "text": "l'avion.",
+   "beat": "skin"
+  },
+  {
+   "start": 23.0,
+   "end": 24.44,
+   "text": "Il entre par le nez,",
+   "beat": "path"
+  },
+  {
+   "start": 24.52,
+   "end": 25.3,
+   "text": "glisse autour de la",
+   "beat": "path"
+  },
+  {
+   "start": 25.3,
+   "end": 25.76,
+   "text": "cabine,",
+   "beat": "path"
+  },
+  {
+   "start": 25.76,
+   "end": 27.22,
+   "text": "et ressort par la queue.",
+   "beat": "path"
+  },
+  {
+   "start": 28.4,
+   "end": 29.68,
+   "text": "À l'intérieur,",
+   "beat": "cage"
+  },
+  {
+   "start": 29.68,
+   "end": 30.44,
+   "text": "rien ne passe.",
+   "beat": "cage"
+  },
+  {
+   "start": 30.44,
+   "end": 32.62,
+   "text": "C'est une cage de Faraday,",
+   "beat": "cage"
+  },
+  {
+   "start": 32.68,
+   "end": 33.52,
+   "text": "comme dans une voiture.",
+   "beat": "cage"
+  },
+  {
+   "start": 34.4,
+   "end": 35.16,
+   "text": "Le seul vrai danger,",
+   "beat": "fuel"
+  },
+  {
+   "start": 35.16,
+   "end": 36.04,
+   "text": "c'est le carburant.",
+   "beat": "fuel"
+  },
+  {
+   "start": 36.46,
+   "end": 38.13,
+   "text": "En mille neuf cent",
+   "beat": "fuel"
+  },
+  {
+   "start": 38.13,
+   "end": 38.56,
+   "text": "soixante-trois,",
+   "beat": "fuel"
+  },
+  {
+   "start": 38.56,
+   "end": 39.94,
+   "text": "un réservoir a explosé.",
+   "beat": "fuel"
+  },
+  {
+   "start": 41.4,
+   "end": 41.74,
+   "text": "Depuis,",
+   "beat": "fix"
+  },
+  {
+   "start": 42.48,
+   "end": 43.2,
+   "text": "les réservoirs sont",
+   "beat": "fix"
+  },
+  {
+   "start": 43.2,
+   "end": 43.64,
+   "text": "protégés.",
+   "beat": "fix"
+  },
+  {
+   "start": 44.4,
+   "end": 45.6,
+   "text": "Mais un avion en carbone,",
+   "beat": "end"
+  },
+  {
+   "start": 45.6,
+   "end": 46.2,
+   "text": "sans métal,",
+   "beat": "end"
+  },
+  {
+   "start": 46.8,
+   "end": 47.42,
+   "text": "il fait comment ?",
+   "beat": "end"
+  }
+ ],
+ "words": [
+  {
+   "beat": "hook",
+   "text": "La",
+   "start": 0.2,
+   "end": 0.28
+  },
+  {
+   "beat": "hook",
+   "text": "foudre",
+   "start": 0.28,
+   "end": 0.6
+  },
+  {
+   "beat": "hook",
+   "text": "vient",
+   "start": 0.6,
+   "end": 0.76
+  },
+  {
+   "beat": "hook",
+   "text": "de",
+   "start": 0.76,
+   "end": 0.9
+  },
+  {
+   "beat": "hook",
+   "text": "frapper",
+   "start": 0.9,
+   "end": 1.2
+  },
+  {
+   "beat": "hook",
+   "text": "cet",
+   "start": 1.2,
+   "end": 1.36
+  },
+  {
+   "beat": "hook",
+   "text": "avion.",
+   "start": 1.36,
+   "end": 1.7
+  },
+  {
+   "beat": "hook",
+   "text": "À",
+   "start": 2.24,
+   "end": 2.52
+  },
+  {
+   "beat": "hook",
+   "text": "bord,",
+   "start": 2.52,
+   "end": 2.72
+  },
+  {
+   "beat": "hook",
+   "text": "personne",
+   "start": 2.84,
+   "end": 3.06
+  },
+  {
+   "beat": "hook",
+   "text": "n'est",
+   "start": 3.06,
+   "end": 3.32
+  },
+  {
+   "beat": "hook",
+   "text": "blessé.",
+   "start": 3.32,
+   "end": 3.66
+  },
+  {
+   "beat": "freq",
+   "text": "Ça",
+   "start": 5.2,
+   "end": 5.34
+  },
+  {
+   "beat": "freq",
+   "text": "arrive",
+   "start": 5.34,
+   "end": 5.62
+  },
+  {
+   "beat": "freq",
+   "text": "à",
+   "start": 5.62,
+   "end": 5.82
+  },
+  {
+   "beat": "freq",
+   "text": "chaque",
+   "start": 5.82,
+   "end": 6.0
+  },
+  {
+   "beat": "freq",
+   "text": "avion",
+   "start": 6.0,
+   "end": 6.36
+  },
+  {
+   "beat": "freq",
+   "text": "de",
+   "start": 6.36,
+   "end": 6.46
+  },
+  {
+   "beat": "freq",
+   "text": "ligne,",
+   "start": 6.46,
+   "end": 6.72
+  },
+  {
+   "beat": "freq",
+   "text": "environ",
+   "start": 7.38,
+   "end": 7.86
+  },
+  {
+   "beat": "freq",
+   "text": "une",
+   "start": 7.86,
+   "end": 8.14
+  },
+  {
+   "beat": "freq",
+   "text": "fois",
+   "start": 8.14,
+   "end": 8.42
+  },
+  {
+   "beat": "freq",
+   "text": "par",
+   "start": 8.42,
+   "end": 8.68
+  },
+  {
+   "beat": "freq",
+   "text": "an.",
+   "start": 8.68,
+   "end": 8.72
+  },
+  {
+   "beat": "power",
+   "text": "Un",
+   "start": 10.8,
+   "end": 10.88
+  },
+  {
+   "beat": "power",
+   "text": "éclair,",
+   "start": 10.88,
+   "end": 11.32
+  },
+  {
+   "beat": "power",
+   "text": "c'est",
+   "start": 11.32,
+   "end": 11.876
+  },
+  {
+   "beat": "power",
+   "text": "trente",
+   "start": 11.876,
+   "end": 12.432
+  },
+  {
+   "beat": "power",
+   "text": "mille",
+   "start": 12.432,
+   "end": 12.988
+  },
+  {
+   "beat": "power",
+   "text": "ampères.",
+   "start": 12.988,
+   "end": 13.544
+  },
+  {
+   "beat": "power",
+   "text": "Cinq",
+   "start": 13.544,
+   "end": 14.1
+  },
+  {
+   "beat": "power",
+   "text": "fois",
+   "start": 14.1,
+   "end": 14.3
+  },
+  {
+   "beat": "power",
+   "text": "plus",
+   "start": 14.3,
+   "end": 14.46
+  },
+  {
+   "beat": "power",
+   "text": "chaud",
+   "start": 14.46,
+   "end": 14.66
+  },
+  {
+   "beat": "power",
+   "text": "que",
+   "start": 14.66,
+   "end": 14.8
+  },
+  {
+   "beat": "power",
+   "text": "la",
+   "start": 14.8,
+   "end": 14.9
+  },
+  {
+   "beat": "power",
+   "text": "surface",
+   "start": 14.9,
+   "end": 15.12
+  },
+  {
+   "beat": "power",
+   "text": "du",
+   "start": 15.12,
+   "end": 15.36
+  },
+  {
+   "beat": "power",
+   "text": "Soleil.",
+   "start": 15.36,
+   "end": 15.7
+  },
+  {
+   "beat": "skin",
+   "text": "Mais",
+   "start": 17.4,
+   "end": 17.46
+  },
+  {
+   "beat": "skin",
+   "text": "le",
+   "start": 17.46,
+   "end": 17.56
+  },
+  {
+   "beat": "skin",
+   "text": "courant",
+   "start": 17.56,
+   "end": 17.86
+  },
+  {
+   "beat": "skin",
+   "text": "suit",
+   "start": 17.86,
+   "end": 18.0
+  },
+  {
+   "beat": "skin",
+   "text": "le",
+   "start": 18.0,
+   "end": 18.12
+  },
+  {
+   "beat": "skin",
+   "text": "chemin",
+   "start": 18.12,
+   "end": 18.3
+  },
+  {
+   "beat": "skin",
+   "text": "le",
+   "start": 18.3,
+   "end": 18.42
+  },
+  {
+   "beat": "skin",
+   "text": "plus",
+   "start": 18.42,
+   "end": 18.52
+  },
+  {
+   "beat": "skin",
+   "text": "facile",
+   "start": 18.52,
+   "end": 18.88
+  },
+  {
+   "beat": "skin",
+   "text": ":",
+   "start": 18.88,
+   "end": 20.06
+  },
+  {
+   "beat": "skin",
+   "text": "la",
+   "start": 20.06,
+   "end": 20.42
+  },
+  {
+   "beat": "skin",
+   "text": "peau",
+   "start": 20.42,
+   "end": 20.78
+  },
+  {
+   "beat": "skin",
+   "text": "en",
+   "start": 20.78,
+   "end": 21.18
+  },
+  {
+   "beat": "skin",
+   "text": "métal",
+   "start": 21.18,
+   "end": 21.6
+  },
+  {
+   "beat": "skin",
+   "text": "de",
+   "start": 21.6,
+   "end": 21.7
+  },
+  {
+   "beat": "skin",
+   "text": "l'avion.",
+   "start": 21.7,
+   "end": 22.02
+  },
+  {
+   "beat": "path",
+   "text": "Il",
+   "start": 23.0,
+   "end": 23.08
+  },
+  {
+   "beat": "path",
+   "text": "entre",
+   "start": 23.08,
+   "end": 23.24
+  },
+  {
+   "beat": "path",
+   "text": "par",
+   "start": 23.24,
+   "end": 23.44
+  },
+  {
+   "beat": "path",
+   "text": "le",
+   "start": 23.44,
+   "end": 23.56
+  },
+  {
+   "beat": "path",
+   "text": "nez,",
+   "start": 23.56,
+   "end": 24.44
+  },
+  {
+   "beat": "path",
+   "text": "glisse",
+   "start": 24.52,
+   "end": 24.9
+  },
+  {
+   "beat": "path",
+   "text": "autour",
+   "start": 24.9,
+   "end": 25.06
+  },
+  {
+   "beat": "path",
+   "text": "de",
+   "start": 25.06,
+   "end": 25.2
+  },
+  {
+   "beat": "path",
+   "text": "la",
+   "start": 25.2,
+   "end": 25.3
+  },
+  {
+   "beat": "path",
+   "text": "cabine,",
+   "start": 25.3,
+   "end": 25.76
+  },
+  {
+   "beat": "path",
+   "text": "et",
+   "start": 25.76,
+   "end": 26.42
+  },
+  {
+   "beat": "path",
+   "text": "ressort",
+   "start": 26.42,
+   "end": 26.76
+  },
+  {
+   "beat": "path",
+   "text": "par",
+   "start": 26.76,
+   "end": 26.92
+  },
+  {
+   "beat": "path",
+   "text": "la",
+   "start": 26.92,
+   "end": 27.06
+  },
+  {
+   "beat": "path",
+   "text": "queue.",
+   "start": 27.06,
+   "end": 27.22
+  },
+  {
+   "beat": "cage",
+   "text": "À",
+   "start": 28.4,
+   "end": 28.46
+  },
+  {
+   "beat": "cage",
+   "text": "l'intérieur,",
+   "start": 28.46,
+   "end": 29.68
+  },
+  {
+   "beat": "cage",
+   "text": "rien",
+   "start": 29.68,
+   "end": 30.0
+  },
+  {
+   "beat": "cage",
+   "text": "ne",
+   "start": 30.0,
+   "end": 30.14
+  },
+  {
+   "beat": "cage",
+   "text": "passe.",
+   "start": 30.14,
+   "end": 30.44
+  },
+  {
+   "beat": "cage",
+   "text": "C'est",
+   "start": 30.44,
+   "end": 31.42
+  },
+  {
+   "beat": "cage",
+   "text": "une",
+   "start": 31.42,
+   "end": 31.56
+  },
+  {
+   "beat": "cage",
+   "text": "cage",
+   "start": 31.56,
+   "end": 31.78
+  },
+  {
+   "beat": "cage",
+   "text": "de",
+   "start": 31.78,
+   "end": 31.94
+  },
+  {
+   "beat": "cage",
+   "text": "Faraday,",
+   "start": 31.94,
+   "end": 32.62
+  },
+  {
+   "beat": "cage",
+   "text": "comme",
+   "start": 32.68,
+   "end": 32.96
+  },
+  {
+   "beat": "cage",
+   "text": "dans",
+   "start": 32.96,
+   "end": 33.12
+  },
+  {
+   "beat": "cage",
+   "text": "une",
+   "start": 33.12,
+   "end": 33.28
+  },
+  {
+   "beat": "cage",
+   "text": "voiture.",
+   "start": 33.28,
+   "end": 33.52
+  },
+  {
+   "beat": "fuel",
+   "text": "Le",
+   "start": 34.4,
+   "end": 34.48
+  },
+  {
+   "beat": "fuel",
+   "text": "seul",
+   "start": 34.48,
+   "end": 34.66
+  },
+  {
+   "beat": "fuel",
+   "text": "vrai",
+   "start": 34.66,
+   "end": 34.86
+  },
+  {
+   "beat": "fuel",
+   "text": "danger,",
+   "start": 34.86,
+   "end": 35.16
+  },
+  {
+   "beat": "fuel",
+   "text": "c'est",
+   "start": 35.16,
+   "end": 35.38
+  },
+  {
+   "beat": "fuel",
+   "text": "le",
+   "start": 35.38,
+   "end": 35.48
+  },
+  {
+   "beat": "fuel",
+   "text": "carburant.",
+   "start": 35.48,
+   "end": 36.04
+  },
+  {
+   "beat": "fuel",
+   "text": "En",
+   "start": 36.46,
+   "end": 36.84
+  },
+  {
+   "beat": "fuel",
+   "text": "mille",
+   "start": 36.84,
+   "end": 37.27
+  },
+  {
+   "beat": "fuel",
+   "text": "neuf",
+   "start": 37.27,
+   "end": 37.7
+  },
+  {
+   "beat": "fuel",
+   "text": "cent",
+   "start": 37.7,
+   "end": 38.13
+  },
+  {
+   "beat": "fuel",
+   "text": "soixante-trois,",
+   "start": 38.13,
+   "end": 38.56
+  },
+  {
+   "beat": "fuel",
+   "text": "un",
+   "start": 38.56,
+   "end": 38.76
+  },
+  {
+   "beat": "fuel",
+   "text": "réservoir",
+   "start": 38.76,
+   "end": 39.34
+  },
+  {
+   "beat": "fuel",
+   "text": "a",
+   "start": 39.34,
+   "end": 39.42
+  },
+  {
+   "beat": "fuel",
+   "text": "explosé.",
+   "start": 39.42,
+   "end": 39.94
+  },
+  {
+   "beat": "fix",
+   "text": "Depuis,",
+   "start": 41.4,
+   "end": 41.74
+  },
+  {
+   "beat": "fix",
+   "text": "les",
+   "start": 42.48,
+   "end": 42.62
+  },
+  {
+   "beat": "fix",
+   "text": "réservoirs",
+   "start": 42.62,
+   "end": 43.2
+  },
+  {
+   "beat": "fix",
+   "text": "sont",
+   "start": 43.2,
+   "end": 43.2
+  },
+  {
+   "beat": "fix",
+   "text": "protégés.",
+   "start": 43.2,
+   "end": 43.64
+  },
+  {
+   "beat": "end",
+   "text": "Mais",
+   "start": 44.4,
+   "end": 44.5
+  },
+  {
+   "beat": "end",
+   "text": "un",
+   "start": 44.5,
+   "end": 44.62
+  },
+  {
+   "beat": "end",
+   "text": "avion",
+   "start": 44.62,
+   "end": 44.96
+  },
+  {
+   "beat": "end",
+   "text": "en",
+   "start": 44.96,
+   "end": 45.08
+  },
+  {
+   "beat": "end",
+   "text": "carbone,",
+   "start": 45.08,
+   "end": 45.6
+  },
+  {
+   "beat": "end",
+   "text": "sans",
+   "start": 45.6,
+   "end": 45.74
+  },
+  {
+   "beat": "end",
+   "text": "métal,",
+   "start": 45.74,
+   "end": 46.2
+  },
+  {
+   "beat": "end",
+   "text": "il",
+   "start": 46.8,
+   "end": 47.02
+  },
+  {
+   "beat": "end",
+   "text": "fait",
+   "start": 47.02,
+   "end": 47.18
+  },
+  {
+   "beat": "end",
+   "text": "comment",
+   "start": 47.18,
+   "end": 47.42
+  },
+  {
+   "beat": "end",
+   "text": "?",
+   "start": 47.42,
+   "end": 47.42
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+  "voice": "morpheus",
+  "ambience": "porte-conteneurs/ambience.wav",
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Deux cent mille tonnes à bord. Et pourtant, ce géant d'acier flotte.",
+      "start": 0.2,
+      "duration": 4.4105,
+      "end": 4.6105,
+      "speed": 1.0133,
+      "seed": 52100,
+      "audio": "porte-conteneurs/hook.wav",
+      "sha256": "95d6a320673fa5a5d855da81d29a97b7b8dcb68b9ed907b37de7131e44b496ae"
+    },
+    {
+      "id": "steel",
+      "text": "L'acier est près de huit fois plus dense que l'eau. Un bloc plein irait droit au fond.",
+      "start": 5.0,
+      "duration": 4.2622,
+      "end": 9.2622,
+      "speed": 1.0,
+      "seed": 52301,
+      "audio": "porte-conteneurs/steel.wav",
+      "sha256": "2dc9339dacd74312d032c4fbfb0c7189b876cf0f60b787c1b7884ec2af23a28e"
+    },
+    {
+      "id": "push",
+      "text": "Mais l'eau pousse vers le haut. Autant que le poids de l'eau écartée par la coque.",
+      "start": 10.8,
+      "duration": 4.8734,
+      "end": 15.6734,
+      "speed": 1.0,
+      "seed": 52002,
+      "audio": "porte-conteneurs/push.wav",
+      "sha256": "999c32fec0de342a53e72e22e0a75d95ae9b123ba6aad4b8164fe6534275c599"
+    },
+    {
+      "id": "air",
+      "text": "Le secret : sa coque est creuse, pleine d'air. Au total, il est moins dense que l'eau.",
+      "start": 16.4,
+      "duration": 6.2037,
+      "end": 22.6037,
+      "speed": 1.1574,
+      "seed": 52303,
+      "audio": "porte-conteneurs/air.wav",
+      "sha256": "73462bd7bbdd5e0cdad1fffae499b275264675af03aa967e442cfcfa786aad46"
+    },
+    {
+      "id": "load",
+      "text": "Chaque conteneur l'enfonce un peu. Deux cents tonnes de plus : un centimètre.",
+      "start": 22.8,
+      "duration": 4.6272,
+      "end": 27.4272,
+      "speed": 1.0,
+      "seed": 52004,
+      "audio": "porte-conteneurs/load.wav",
+      "sha256": "54bb92e91091ce135e96e7d2561e067c09e173f3dd30519a5efc4aaf202b14a1"
+    },
+    {
+      "id": "line",
+      "text": "Jusqu'à une marque sur la coque : la ligne de charge. Au-delà, c'est interdit.",
+      "start": 29.0,
+      "duration": 4.587,
+      "end": 33.587,
+      "speed": 1.0,
+      "seed": 52305,
+      "audio": "porte-conteneurs/line.wav",
+      "sha256": "8423b9c84950bd7bc977d33b29b519516ecacbaea447a2cbbd5897e5ce766149"
+    },
+    {
+      "id": "leak",
+      "text": "Mais si la coque se perce, l'eau prend la place de l'air. Et là, il coule.",
+      "start": 34.8,
+      "duration": 4.9835,
+      "end": 39.7835,
+      "speed": 1.0,
+      "seed": 52006,
+      "audio": "porte-conteneurs/leak.wav",
+      "sha256": "bbc2ac7aa3cf4006fe7a7c6f2c646c447d09edfbd86f669ae1fc726197d8d6c5"
+    },
+    {
+      "id": "end",
+      "text": "Et un bateau en béton, il flotterait ?",
+      "start": 41.0,
+      "duration": 2.1247,
+      "end": 43.1247,
+      "speed": 1.0,
+      "seed": 52007,
+      "audio": "porte-conteneurs/end.wav",
+      "sha256": "32603e96be8426fe75525b25c710db8d6fc680797f3696989f68220e6577399e"
+    }
+  ]
+}

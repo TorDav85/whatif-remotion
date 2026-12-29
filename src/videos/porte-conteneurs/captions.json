@@ -1,0 +1,910 @@
+{
+ "source": "voice.json",
+ "method": "faster-whisper-small-word-timestamps",
+ "maxWords": 5,
+ "maxChars": 26,
+ "segments": [
+  {
+   "start": 0.2,
+   "end": 1.1,
+   "text": "Deux cent mille tonnes à",
+   "beat": "hook"
+  },
+  {
+   "start": 1.1,
+   "end": 1.38,
+   "text": "bord.",
+   "beat": "hook"
+  },
+  {
+   "start": 2.14,
+   "end": 2.52,
+   "text": "Et pourtant,",
+   "beat": "hook"
+  },
+  {
+   "start": 3.22,
+   "end": 4.5,
+   "text": "ce géant d'acier flotte.",
+   "beat": "hook"
+  },
+  {
+   "start": 5.0,
+   "end": 6.04,
+   "text": "L'acier est près de huit",
+   "beat": "steel"
+  },
+  {
+   "start": 6.04,
+   "end": 7.44,
+   "text": "fois plus dense que l'eau.",
+   "beat": "steel"
+  },
+  {
+   "start": 7.44,
+   "end": 8.9,
+   "text": "Un bloc plein irait droit",
+   "beat": "steel"
+  },
+  {
+   "start": 8.9,
+   "end": 9.24,
+   "text": "au fond.",
+   "beat": "steel"
+  },
+  {
+   "start": 10.8,
+   "end": 12.48,
+   "text": "Mais l'eau pousse vers le",
+   "beat": "push"
+  },
+  {
+   "start": 12.48,
+   "end": 12.78,
+   "text": "haut.",
+   "beat": "push"
+  },
+  {
+   "start": 13.24,
+   "end": 14.36,
+   "text": "Autant que le poids de",
+   "beat": "push"
+  },
+  {
+   "start": 14.36,
+   "end": 15.28,
+   "text": "l'eau écartée par la",
+   "beat": "push"
+  },
+  {
+   "start": 15.28,
+   "end": 15.64,
+   "text": "coque.",
+   "beat": "push"
+  },
+  {
+   "start": 16.4,
+   "end": 17.54,
+   "text": "Le secret :",
+   "beat": "air"
+  },
+  {
+   "start": 17.54,
+   "end": 18.64,
+   "text": "sa coque est creuse,",
+   "beat": "air"
+  },
+  {
+   "start": 19.1,
+   "end": 20.4,
+   "text": "pleine d'air.",
+   "beat": "air"
+  },
+  {
+   "start": 20.4,
+   "end": 20.86,
+   "text": "Au total,",
+   "beat": "air"
+  },
+  {
+   "start": 21.6,
+   "end": 22.48,
+   "text": "il est moins dense que",
+   "beat": "air"
+  },
+  {
+   "start": 22.48,
+   "end": 22.58,
+   "text": "l'eau.",
+   "beat": "air"
+  },
+  {
+   "start": 22.8,
+   "end": 23.9,
+   "text": "Chaque conteneur l'enfonce",
+   "beat": "load"
+  },
+  {
+   "start": 23.9,
+   "end": 24.22,
+   "text": "un peu.",
+   "beat": "load"
+  },
+  {
+   "start": 24.22,
+   "end": 25.94,
+   "text": "Deux cents tonnes de plus",
+   "beat": "load"
+  },
+  {
+   "start": 25.94,
+   "end": 26.82,
+   "text": ":",
+   "beat": "load"
+  },
+  {
+   "start": 26.82,
+   "end": 27.4,
+   "text": "un centimètre.",
+   "beat": "load"
+  },
+  {
+   "start": 29.0,
+   "end": 29.88,
+   "text": "Jusqu'à une marque sur la",
+   "beat": "line"
+  },
+  {
+   "start": 29.88,
+   "end": 30.62,
+   "text": "coque :",
+   "beat": "line"
+  },
+  {
+   "start": 30.62,
+   "end": 31.74,
+   "text": "la ligne de charge.",
+   "beat": "line"
+  },
+  {
+   "start": 31.74,
+   "end": 32.45,
+   "text": "Au-delà,",
+   "beat": "line"
+  },
+  {
+   "start": 32.45,
+   "end": 33.56,
+   "text": "c'est interdit.",
+   "beat": "line"
+  },
+  {
+   "start": 34.8,
+   "end": 35.46,
+   "text": "Mais si la coque se",
+   "beat": "leak"
+  },
+  {
+   "start": 35.46,
+   "end": 35.74,
+   "text": "perce,",
+   "beat": "leak"
+  },
+  {
+   "start": 35.74,
+   "end": 37.4,
+   "text": "l'eau prend la place de",
+   "beat": "leak"
+  },
+  {
+   "start": 37.4,
+   "end": 38.3,
+   "text": "l'air.",
+   "beat": "leak"
+  },
+  {
+   "start": 38.3,
+   "end": 38.72,
+   "text": "Et là,",
+   "beat": "leak"
+  },
+  {
+   "start": 39.24,
+   "end": 39.62,
+   "text": "il coule.",
+   "beat": "leak"
+  },
+  {
+   "start": 41.0,
+   "end": 41.8,
+   "text": "Et un bateau en béton,",
+   "beat": "end"
+  },
+  {
+   "start": 41.8,
+   "end": 42.62,
+   "text": "il flotterait ?",
+   "beat": "end"
+  }
+ ],
+ "words": [
+  {
+   "beat": "hook",
+   "text": "Deux",
+   "start": 0.2,
+   "end": 0.353
+  },
+  {
+   "beat": "hook",
+   "text": "cent",
+   "start": 0.353,
+   "end": 0.507
+  },
+  {
+   "beat": "hook",
+   "text": "mille",
+   "start": 0.507,
+   "end": 0.66
+  },
+  {
+   "beat": "hook",
+   "text": "tonnes",
+   "start": 0.66,
+   "end": 0.9
+  },
+  {
+   "beat": "hook",
+   "text": "à",
+   "start": 0.9,
+   "end": 1.1
+  },
+  {
+   "beat": "hook",
+   "text": "bord.",
+   "start": 1.1,
+   "end": 1.38
+  },
+  {
+   "beat": "hook",
+   "text": "Et",
+   "start": 2.14,
+   "end": 2.22
+  },
+  {
+   "beat": "hook",
+   "text": "pourtant,",
+   "start": 2.22,
+   "end": 2.52
+  },
+  {
+   "beat": "hook",
+   "text": "ce",
+   "start": 3.22,
+   "end": 3.52
+  },
+  {
+   "beat": "hook",
+   "text": "géant",
+   "start": 3.52,
+   "end": 3.82
+  },
+  {
+   "beat": "hook",
+   "text": "d'acier",
+   "start": 3.82,
+   "end": 4.16
+  },
+  {
+   "beat": "hook",
+   "text": "flotte.",
+   "start": 4.16,
+   "end": 4.5
+  },
+  {
+   "beat": "steel",
+   "text": "L'acier",
+   "start": 5.0,
+   "end": 5.34
+  },
+  {
+   "beat": "steel",
+   "text": "est",
+   "start": 5.34,
+   "end": 5.54
+  },
+  {
+   "beat": "steel",
+   "text": "près",
+   "start": 5.54,
+   "end": 5.68
+  },
+  {
+   "beat": "steel",
+   "text": "de",
+   "start": 5.68,
+   "end": 5.82
+  },
+  {
+   "beat": "steel",
+   "text": "huit",
+   "start": 5.82,
+   "end": 6.04
+  },
+  {
+   "beat": "steel",
+   "text": "fois",
+   "start": 6.04,
+   "end": 6.22
+  },
+  {
+   "beat": "steel",
+   "text": "plus",
+   "start": 6.22,
+   "end": 6.42
+  },
+  {
+   "beat": "steel",
+   "text": "dense",
+   "start": 6.42,
+   "end": 6.6
+  },
+  {
+   "beat": "steel",
+   "text": "que",
+   "start": 6.6,
+   "end": 6.82
+  },
+  {
+   "beat": "steel",
+   "text": "l'eau.",
+   "start": 6.82,
+   "end": 7.44
+  },
+  {
+   "beat": "steel",
+   "text": "Un",
+   "start": 7.44,
+   "end": 7.82
+  },
+  {
+   "beat": "steel",
+   "text": "bloc",
+   "start": 7.82,
+   "end": 8.12
+  },
+  {
+   "beat": "steel",
+   "text": "plein",
+   "start": 8.12,
+   "end": 8.42
+  },
+  {
+   "beat": "steel",
+   "text": "irait",
+   "start": 8.42,
+   "end": 8.74
+  },
+  {
+   "beat": "steel",
+   "text": "droit",
+   "start": 8.74,
+   "end": 8.9
+  },
+  {
+   "beat": "steel",
+   "text": "au",
+   "start": 8.9,
+   "end": 9.08
+  },
+  {
+   "beat": "steel",
+   "text": "fond.",
+   "start": 9.08,
+   "end": 9.24
+  },
+  {
+   "beat": "push",
+   "text": "Mais",
+   "start": 10.8,
+   "end": 10.92
+  },
+  {
+   "beat": "push",
+   "text": "l'eau",
+   "start": 10.92,
+   "end": 11.2
+  },
+  {
+   "beat": "push",
+   "text": "pousse",
+   "start": 11.2,
+   "end": 12.1
+  },
+  {
+   "beat": "push",
+   "text": "vers",
+   "start": 12.1,
+   "end": 12.3
+  },
+  {
+   "beat": "push",
+   "text": "le",
+   "start": 12.3,
+   "end": 12.48
+  },
+  {
+   "beat": "push",
+   "text": "haut.",
+   "start": 12.48,
+   "end": 12.78
+  },
+  {
+   "beat": "push",
+   "text": "Autant",
+   "start": 13.24,
+   "end": 13.74
+  },
+  {
+   "beat": "push",
+   "text": "que",
+   "start": 13.74,
+   "end": 13.92
+  },
+  {
+   "beat": "push",
+   "text": "le",
+   "start": 13.92,
+   "end": 14.04
+  },
+  {
+   "beat": "push",
+   "text": "poids",
+   "start": 14.04,
+   "end": 14.28
+  },
+  {
+   "beat": "push",
+   "text": "de",
+   "start": 14.28,
+   "end": 14.36
+  },
+  {
+   "beat": "push",
+   "text": "l'eau",
+   "start": 14.36,
+   "end": 14.67
+  },
+  {
+   "beat": "push",
+   "text": "écartée",
+   "start": 14.67,
+   "end": 14.98
+  },
+  {
+   "beat": "push",
+   "text": "par",
+   "start": 14.98,
+   "end": 15.12
+  },
+  {
+   "beat": "push",
+   "text": "la",
+   "start": 15.12,
+   "end": 15.28
+  },
+  {
+   "beat": "push",
+   "text": "coque.",
+   "start": 15.28,
+   "end": 15.64
+  },
+  {
+   "beat": "air",
+   "text": "Le",
+   "start": 16.4,
+   "end": 16.48
+  },
+  {
+   "beat": "air",
+   "text": "secret",
+   "start": 16.48,
+   "end": 16.8
+  },
+  {
+   "beat": "air",
+   "text": ":",
+   "start": 16.8,
+   "end": 17.54
+  },
+  {
+   "beat": "air",
+   "text": "sa",
+   "start": 17.54,
+   "end": 17.7
+  },
+  {
+   "beat": "air",
+   "text": "coque",
+   "start": 17.7,
+   "end": 18.04
+  },
+  {
+   "beat": "air",
+   "text": "est",
+   "start": 18.04,
+   "end": 18.18
+  },
+  {
+   "beat": "air",
+   "text": "creuse,",
+   "start": 18.18,
+   "end": 18.64
+  },
+  {
+   "beat": "air",
+   "text": "pleine",
+   "start": 19.1,
+   "end": 19.42
+  },
+  {
+   "beat": "air",
+   "text": "d'air.",
+   "start": 19.42,
+   "end": 20.4
+  },
+  {
+   "beat": "air",
+   "text": "Au",
+   "start": 20.4,
+   "end": 20.5
+  },
+  {
+   "beat": "air",
+   "text": "total,",
+   "start": 20.5,
+   "end": 20.86
+  },
+  {
+   "beat": "air",
+   "text": "il",
+   "start": 21.6,
+   "end": 21.66
+  },
+  {
+   "beat": "air",
+   "text": "est",
+   "start": 21.66,
+   "end": 21.76
+  },
+  {
+   "beat": "air",
+   "text": "moins",
+   "start": 21.76,
+   "end": 21.9
+  },
+  {
+   "beat": "air",
+   "text": "dense",
+   "start": 21.9,
+   "end": 22.16
+  },
+  {
+   "beat": "air",
+   "text": "que",
+   "start": 22.16,
+   "end": 22.48
+  },
+  {
+   "beat": "air",
+   "text": "l'eau.",
+   "start": 22.48,
+   "end": 22.58
+  },
+  {
+   "beat": "load",
+   "text": "Chaque",
+   "start": 22.8,
+   "end": 23.06
+  },
+  {
+   "beat": "load",
+   "text": "conteneur",
+   "start": 23.06,
+   "end": 23.46
+  },
+  {
+   "beat": "load",
+   "text": "l'enfonce",
+   "start": 23.46,
+   "end": 23.9
+  },
+  {
+   "beat": "load",
+   "text": "un",
+   "start": 23.9,
+   "end": 24.04
+  },
+  {
+   "beat": "load",
+   "text": "peu.",
+   "start": 24.04,
+   "end": 24.22
+  },
+  {
+   "beat": "load",
+   "text": "Deux",
+   "start": 24.22,
+   "end": 24.73
+  },
+  {
+   "beat": "load",
+   "text": "cents",
+   "start": 24.73,
+   "end": 25.24
+  },
+  {
+   "beat": "load",
+   "text": "tonnes",
+   "start": 25.24,
+   "end": 25.54
+  },
+  {
+   "beat": "load",
+   "text": "de",
+   "start": 25.54,
+   "end": 25.7
+  },
+  {
+   "beat": "load",
+   "text": "plus",
+   "start": 25.7,
+   "end": 25.94
+  },
+  {
+   "beat": "load",
+   "text": ":",
+   "start": 25.94,
+   "end": 26.82
+  },
+  {
+   "beat": "load",
+   "text": "un",
+   "start": 26.82,
+   "end": 27.0
+  },
+  {
+   "beat": "load",
+   "text": "centimètre.",
+   "start": 27.0,
+   "end": 27.4
+  },
+  {
+   "beat": "line",
+   "text": "Jusqu'à",
+   "start": 29.0,
+   "end": 29.3
+  },
+  {
+   "beat": "line",
+   "text": "une",
+   "start": 29.3,
+   "end": 29.4
+  },
+  {
+   "beat": "line",
+   "text": "marque",
+   "start": 29.4,
+   "end": 29.58
+  },
+  {
+   "beat": "line",
+   "text": "sur",
+   "start": 29.58,
+   "end": 29.74
+  },
+  {
+   "beat": "line",
+   "text": "la",
+   "start": 29.74,
+   "end": 29.88
+  },
+  {
+   "beat": "line",
+   "text": "coque",
+   "start": 29.88,
+   "end": 30.28
+  },
+  {
+   "beat": "line",
+   "text": ":",
+   "start": 30.28,
+   "end": 30.62
+  },
+  {
+   "beat": "line",
+   "text": "la",
+   "start": 30.62,
+   "end": 31.12
+  },
+  {
+   "beat": "line",
+   "text": "ligne",
+   "start": 31.12,
+   "end": 31.32
+  },
+  {
+   "beat": "line",
+   "text": "de",
+   "start": 31.32,
+   "end": 31.44
+  },
+  {
+   "beat": "line",
+   "text": "charge.",
+   "start": 31.44,
+   "end": 31.74
+  },
+  {
+   "beat": "line",
+   "text": "Au-delà,",
+   "start": 31.74,
+   "end": 32.45
+  },
+  {
+   "beat": "line",
+   "text": "c'est",
+   "start": 32.45,
+   "end": 33.16
+  },
+  {
+   "beat": "line",
+   "text": "interdit.",
+   "start": 33.16,
+   "end": 33.56
+  },
+  {
+   "beat": "leak",
+   "text": "Mais",
+   "start": 34.8,
+   "end": 34.8
+  },
+  {
+   "beat": "leak",
+   "text": "si",
+   "start": 34.8,
+   "end": 34.94
+  },
+  {
+   "beat": "leak",
+   "text": "la",
+   "start": 34.94,
+   "end": 35.1
+  },
+  {
+   "beat": "leak",
+   "text": "coque",
+   "start": 35.1,
+   "end": 35.36
+  },
+  {
+   "beat": "leak",
+   "text": "se",
+   "start": 35.36,
+   "end": 35.46
+  },
+  {
+   "beat": "leak",
+   "text": "perce,",
+   "start": 35.46,
+   "end": 35.74
+  },
+  {
+   "beat": "leak",
+   "text": "l'eau",
+   "start": 35.74,
+   "end": 36.8
+  },
+  {
+   "beat": "leak",
+   "text": "prend",
+   "start": 36.8,
+   "end": 36.94
+  },
+  {
+   "beat": "leak",
+   "text": "la",
+   "start": 36.94,
+   "end": 37.04
+  },
+  {
+   "beat": "leak",
+   "text": "place",
+   "start": 37.04,
+   "end": 37.24
+  },
+  {
+   "beat": "leak",
+   "text": "de",
+   "start": 37.24,
+   "end": 37.4
+  },
+  {
+   "beat": "leak",
+   "text": "l'air.",
+   "start": 37.4,
+   "end": 38.3
+  },
+  {
+   "beat": "leak",
+   "text": "Et",
+   "start": 38.3,
+   "end": 38.56
+  },
+  {
+   "beat": "leak",
+   "text": "là,",
+   "start": 38.56,
+   "end": 38.72
+  },
+  {
+   "beat": "leak",
+   "text": "il",
+   "start": 39.24,
+   "end": 39.46
+  },
+  {
+   "beat": "leak",
+   "text": "coule.",
+   "start": 39.46,
+   "end": 39.62
+  },
+  {
+   "beat": "end",
+   "text": "Et",
+   "start": 41.0,
+   "end": 41.06
+  },
+  {
+   "beat": "end",
+   "text": "un",
+   "start": 41.06,
+   "end": 41.18
+  },
+  {
+   "beat": "end",
+   "text": "bateau",
+   "start": 41.18,
+   "end": 41.44
+  },
+  {
+   "beat": "end",
+   "text": "en",
+   "start": 41.44,
+   "end": 41.52
+  },
+  {
+   "beat": "end",
+   "text": "béton,",
+   "start": 41.52,
+   "end": 41.8
+  },
+  {
+   "beat": "end",
+   "text": "il",
+   "start": 41.8,
+   "end": 41.8
+  },
+  {
+   "beat": "end",
+   "text": "flotterait",
+   "start": 41.8,
+   "end": 42.32
+  },
+  {
+   "beat": "end",
+   "text": "?",
+   "start": 42.32,
+   "end": 42.62
+  }
+ ]
+}

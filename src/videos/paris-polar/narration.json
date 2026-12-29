@@ -1,5 +1,6 @@
 {
   "title": "Paris, six minutes",
+  "duration": 65.9,
   "beats": [
     {"id":"hook","text":"Et si Paris perdait dix degrés chaque minute ?","caption":"−10 °C chaque minute ?","pause":0.15},
     {"id":"normal","text":"Au Trocadéro, Léa pose devant la tour Eiffel.","caption":"Une photo à Paris.","pause":0.15},

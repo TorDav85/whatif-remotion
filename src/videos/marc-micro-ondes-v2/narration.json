@@ -1,0 +1,17 @@
+{
+  "title": "Marc au micro-ondes — Le café de Julien",
+  "duration": 48,
+  "beats": [
+    {"id":"hook","slot":[0.12,3.8],"text":"Et si Julien enfermait Marc dans un micro-ondes géant ?","plan":"La porte se rabat sur Marc. Gros plan sur son regard."},
+    {"id":"cafe","slot":[4,7.65],"text":"Trente secondes. Juste le temps de réchauffer son café.","plan":"Julien presse le bouton. Le compteur démarre."},
+    {"id":"tour","slot":[7.95,11.8],"text":"Le plateau se met à tourner. Marc aussi.","plan":"Marc écarte les bras pour garder son équilibre."},
+    {"id":"ondes","slot":[12,16.3],"text":"Les ondes rebondissent sur les parois en métal.","plan":"Trajectoire lumineuse dans la cavité."},
+    {"id":"eau","slot":[16.55,21.15],"text":"Elles agitent les molécules d’eau. Et ça chauffe.","plan":"Plongée dans une goutte, vibration des molécules."},
+    {"id":"chaud","slot":[21.45,25.85],"text":"Le problème, c’est que Marc aussi contient beaucoup d’eau.","plan":"Marc rougit et s’évente."},
+    {"id":"poches","slot":[26.05,29.9],"text":"Et dans sa poche, il a oublié un truc.","plan":"La caméra descend vers la poche. Un anneau métallique apparaît."},
+    {"id":"cles","seed":61432,"slot":[30.05,33.45],"text":"Ses clés ! Ça fait des étincelles !","plan":"Gros plan sur le trousseau et ses arcs électriques."},
+    {"id":"porte","seed":61916,"slot":[33.7,38.85],"text":"Marc pousse la porte. Dès qu’elle s’ouvre, la sécurité coupe les ondes.","plan":"Marc pousse la vitre. Le compteur s’arrête à une seconde."},
+    {"id":"sortie","slot":[39.1,42.85],"text":"Marc sort, regarde Julien, et lui demande…","plan":"Marc fait un pas hors de la machine, voit la tasse et se tourne vers Julien."},
+    {"id":"chute","slot":[43.05,47.85],"text":"Ton café… tu comptais le mettre quand ?","plan":"Le café est encore dans la main de Julien. Gros plan sur la tasse."}
+  ]
+}

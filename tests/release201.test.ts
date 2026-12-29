@@ -12,7 +12,9 @@ test('la 2.01 couvre vingt films avec des ids et des sorties séparés', () => {
   assert.equal(new Set(release.videos.map((v) => v.slug)).size, 20);
   for (const video of release.videos) {
     const source = JSON.parse(fs.readFileSync(video.config, 'utf8'));
-    for (const key of ['fps', 'width', 'height', 'duration']) assert.equal(video[key], source[key], `${video.slug}.${key}`);
+    // `as const` keeps the keys literal: the catalog entries form a union of two shapes,
+    // which strict mode refuses to index with a plain string (TS7053).
+    for (const key of ['fps', 'width', 'height', 'duration'] as const) assert.equal(video[key], source[key], `${video.slug}.${key}`);
     assert.notEqual(video.id, video.sourceId);
   }
 });
@@ -31,7 +33,8 @@ test('le verrou autorise une retouche de lumière et refuse un changement de cam
     fs.writeFileSync(file, source.replace('[1,2,3]', '[3,2,1]'));
     assert.throws(() => assertCamerasLocked(base, lock), /Caméras modifiées/);
   } finally {
-    const target = path.resolve(base), allowed = path.resolve(os.tmpdir()) + path.sep;
+    const target = path.resolve(base),
+      allowed = path.resolve(os.tmpdir()) + path.sep;
     assert.ok(target.startsWith(allowed) && path.basename(target).startsWith('remotion-release-201-'));
     fs.rmSync(target, {recursive: true, force: true});
   }

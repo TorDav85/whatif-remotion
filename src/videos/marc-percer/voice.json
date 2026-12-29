@@ -1,0 +1,149 @@
+{
+  "voice": "morpheus",
+  "ambience": "marc-percer/ambience.wav",
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Marc poste une vidéo par jour depuis un an. Toujours douze vues.",
+      "start": 0.2,
+      "duration": 3.9852,
+      "end": 4.1852,
+      "speed": 1.0,
+      "seed": 41000,
+      "audio": "marc-percer/hook.wav",
+      "sha256": "7b22a008c7fe3210abefa26785ca605689852b74b0857242409d486f4241ef87"
+    },
+    {
+      "id": "blame",
+      "text": "Il accuse l'algorithme, l'heure de publication, et même la couleur de son tee-shirt.",
+      "start": 5.0,
+      "duration": 5.1683,
+      "end": 10.1683,
+      "speed": 1.0,
+      "seed": 41001,
+      "audio": "marc-percer/blame.wav",
+      "sha256": "be2e2ba731d048ce89af1137bc94fdb6bbe0f737b4b27c0f9523eff60a22d03a"
+    },
+    {
+      "id": "open",
+      "text": "Regarde comment commence sa vidéo : salut tout le monde, alors aujourd'hui...",
+      "start": 10.6,
+      "duration": 4.4141,
+      "end": 15.0141,
+      "speed": 1.0729,
+      "seed": 41202,
+      "audio": "marc-percer/open.wav",
+      "sha256": "b7bfb23272a6984b513e7e6259c1424c684c446ec9e26b4017ce29bb1d0ba7c6"
+    },
+    {
+      "id": "swipe",
+      "text": "Trop tard. Sur un fil, on décide en quelques secondes si on reste, ou si on fait défiler.",
+      "start": 15.4,
+      "duration": 6.0152,
+      "end": 21.4152,
+      "speed": 1.1898,
+      "seed": 41003,
+      "audio": "marc-percer/swipe.wav",
+      "sha256": "3b4c675b00c177e81f816548b6bc0958f02dc39cd6da8a377ed19710b4b37558"
+    },
+    {
+      "id": "signal",
+      "text": "Et c'est ce que la plateforme observe : est-ce qu'on reste ? Est-ce qu'on regarde jusqu'au bout ?",
+      "start": 21.8,
+      "duration": 5.4012,
+      "end": 27.2012,
+      "speed": 1.1446,
+      "seed": 41004,
+      "audio": "marc-percer/signal.wav",
+      "sha256": "268a0b8026df77e811c7c09ab7e49cfdd80d12c2f521783b493bb817c0bc6c30"
+    },
+    {
+      "id": "buy",
+      "text": "Alors Marc a une idée : il achète dix mille abonnés.",
+      "start": 27.6,
+      "duration": 3.0204,
+      "end": 30.6204,
+      "speed": 1.0,
+      "seed": 41005,
+      "audio": "marc-percer/buy.wav",
+      "sha256": "03738e1fcc1a8603a260322ccf0526d22bc7cea21c119ef492e3cee5b5c7a969"
+    },
+    {
+      "id": "nothing",
+      "text": "Résultat : rien. TikTok l'écrit noir sur blanc : le nombre d'abonnés n'est pas un critère direct.",
+      "start": 31.2,
+      "duration": 6.4144,
+      "end": 37.6144,
+      "speed": 1.0933,
+      "seed": 41306,
+      "audio": "marc-percer/nothing.wav",
+      "sha256": "32a81742ede017b50dd85872db7419964f5a35ce738c21baee8daf6e9de24d51"
+    },
+    {
+      "id": "fake",
+      "text": "Pire : ces faux comptes ne regardent jamais ses vidéos. Et c'est interdit par le règlement.",
+      "start": 38.0,
+      "duration": 5.4152,
+      "end": 43.4152,
+      "speed": 1.1342,
+      "seed": 41307,
+      "audio": "marc-percer/fake.wav",
+      "sha256": "32b22ac2d20d03b37270118db1f300a61892c1584004bd9eca44cd2df56351e5"
+    },
+    {
+      "id": "julien",
+      "text": "Julien regarde sa vidéo trois secondes, puis lui dit : commence par la fin.",
+      "start": 43.8,
+      "duration": 4.5741,
+      "end": 48.3741,
+      "speed": 1.0,
+      "seed": 41008,
+      "audio": "marc-percer/julien.wav",
+      "sha256": "d6950a664711dbe8609ee5b2626b3bdc3ddf1d5c88ce8ae788c7aa9875c8b157"
+    },
+    {
+      "id": "redo",
+      "text": "Marc refait sa vidéo. Première seconde : les dominos tombent. Il explique après.",
+      "start": 48.8,
+      "duration": 5.7216,
+      "end": 54.5216,
+      "speed": 1.0,
+      "seed": 41009,
+      "audio": "marc-percer/redo.wav",
+      "sha256": "cc16294456b9879e63c971610246f536f9adf612a0a5e051d64d484cb2c7acf0"
+    },
+    {
+      "id": "climb",
+      "text": "Les gens restent. La plateforme la montre à d'autres. Puis à d'autres encore.",
+      "start": 56.0,
+      "duration": 5.4821,
+      "end": 61.4821,
+      "speed": 1.0,
+      "seed": 41010,
+      "audio": "marc-percer/climb.wav",
+      "sha256": "a5e5b204941c21cdf6036942cbb44cdb98ba00a0d8bc4da2a8cf82e97f6ca0b9"
+    },
+    {
+      "id": "punch",
+      "text": "Le problème, ce n'était pas l'algorithme. C'était ses trois premières secondes.",
+      "start": 62.0,
+      "duration": 4.8343,
+      "end": 66.8343,
+      "speed": 1.0,
+      "seed": 41011,
+      "audio": "marc-percer/punch.wav",
+      "sha256": "85e867327dbf666ca3b746da76ce4ba752a4e406c13afb6cfcfa2903ac1b24a2"
+    },
+    {
+      "id": "cta",
+      "text": "Et toi, au bout de combien de secondes tu fais défiler ?",
+      "start": 67.6,
+      "duration": 3.1615,
+      "end": 70.7615,
+      "speed": 1.0,
+      "seed": 41012,
+      "audio": "marc-percer/cta.wav",
+      "sha256": "ed76790ec0f0ac6990f77616b59dd3db64ff4047da6ec6a0d29b2b6d00d36884"
+    }
+  ]
+}

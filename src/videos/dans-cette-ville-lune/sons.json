@@ -1,0 +1,27 @@
+{
+  "musique": {"fichier": "src/blocs/musique/last-bus.flac", "gain": -13, "coupes": [["saute:4", "lune", 0.1], ["qui", "rouge", 0], ["gravite", "piscine", 0], ["seule:4", "tous", 0.35], ["enfin:2", "enfin:3", 0], ["regard-singe", "fin>0.35", 0], ["fin>0.9", "fin>9", 0.4]]},
+  "effets": [
+    ["regle:3", "whoosh_quick", -13], ["regle:8", "sfx:sparkle", -14], ["soir:4+-0.2", "whoosh_short", -14], ["soir:4+-0.05", "sfx:thud", -13],
+    ["maire", "whoosh_quick", -12], ["maire+0.45", "sfx:clink", -14],
+    ["boulangere", "whoosh_quick", -12], ["boulangere+0.1", "syn:pas", -17, {"d": 0.8}], ["boulangere+0.95", "sfx:gong", -7], ["boulangere+0.95", "sfx:hit", -11],
+    ["pigeons+0.1", "syn:roucoule", -14, {"d": 0.8}], ["pigeons>0.02", "pop_soft_in", -13], ["pourquoi", "syn:vent", -22, {"d": 1.8}],
+    ["marc", "sfx:pop", -10], ["marc:3+0.1", "sfx:sizzle", -15, {"n": 3, "pas": 0.92}], ["marc:3+0.62", "pop_soft", -14, {"n": 2, "pas": 0.92}],
+    ["saute+0.42", "whoosh_air", -7], ["saute:4+0.2", "syn:vent", -15, {"d": 2.0}], ["tete+0.25", "sfx:tick", -16],
+    ["lune+0.2", "pop_b", -13], ["lune:4+0.3", "syn:soupir", -11, {"d": 1.1}], ["lune:4+0.7", "sfx:chime", -17],
+    ["cinq", "transition", -13], ["pres+0.05", "syn:grondement", -4, {"d": 1.4}], ["pres+0.5", "sfx:hit", -6],
+    ["singe", "sfx:ding", -10], ["singe:4", "syn:roulettes", -9, {"d": 1.2}],
+    ["bravo:4", "sfx:soft-swell", -15], ["bravo>0", "syn:soupir", -13, {"d": 0.9}], ["qui>0.05", "sfx:scratch", -13],
+    ["rouge+0.15", "whoosh_short", -15], ["rouge+1.4", "syn:bisou", -5], ["rouge+1.55", "sfx:sparkle", -13],
+    ["leger:4", "sfx:bubbles", -13], ["leger:4", "syn:vent", -19, {"d": 2.4}], ["voitures", "syn:grondement", -9, {"d": 1.6}], ["voitures+0.4", "sfx:buzz", -19, {"n": 3, "pas": 0.4}],
+    ["vole", "whoosh_air", -10], ["quitte", "pop_c", -12], ["tour", "transition", -14], ["tour:4", "syn:vent", -17, {"d": 3.0}],
+    ["gravite", "syn:vent", -23, {"d": 3.0}], ["gravite>0.05", "sfx:crack", -6], ["gravite>0.1", "sfx:gong", -15],
+    ["pleure+0.1", "syn:sanglot", -9, {"d": 1.3}], ["pleure:3", "sfx:drip", -9], ["pleure:3+0.15", "whoosh_air", -12],
+    ["piscine", "sfx:splash", -2], ["piscine", "sfx:hit", -7], ["piscine+0.5", "sfx:bubbles", -12, {"n": 3, "pas": 0.6}], ["piscine>0.05", "syn:roucoule", -15, {"d": 0.35}],
+    ["compris", "sfx:drip", -14], ["seule", "syn:sanglot", -14, {"d": 0.8}], ["seule:4", "sfx:soft-swell", -13], ["mille", "syn:vent", -20, {"d": 2.8}],
+    ["tous+0.3", "syn:foule", -17, {"d": 1.0}], ["leve:5", "whoosh_quick", -12], ["leve:5+0.12", "sfx:clink", -10], ["leve>0.12", "syn:soupir", -10, {"d": 0.8}],
+    ["rougit+0.3", "sfx:chime", -13], ["rougit>0", "syn:foule", -14, {"d": 1.3}], ["remonte", "whoosh_air", -10], ["remonte>0", "sfx:end-chime", -17],
+    ["depuis:4", "whoosh_air", -8], ["depuis:4+0.08", "whoosh_quick", -12, {"n": 4, "pas": 0.07}], ["depuis:7", "pop_soft", -9, {"n": 5, "pas": 0.29}],
+    ["enfin", "sfx:door", -12], ["enfin+0.1", "sfx:birds", -14], ["enfin:3+0.2", "syn:grondement", -6, {"d": 1.4}], ["enfin>0", "syn:soupir", -12, {"d": 0.9}],
+    ["regard-singe+0.4", "sfx:tick", -15], ["fin", "whoosh_quick", -14], ["fin:3", "pop_c", -13], ["fin>0.35", "transition", -17], ["fin>0.48", "syn:bisou", -3], ["fin>0.6", "sfx:hit", -5]
+  ]
+}
